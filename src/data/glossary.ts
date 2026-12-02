@@ -67,5 +67,62 @@ export const glossary: Record<string, GlossaryEntry> = {
     title: "Counter",
     definition: "A Card Effect that generally throws a Counterable Effect back at the Player that Targeted You. Some Counter Effects prevent certain Game Conditions.",
     example: '<strong>"Anti-Fun"</strong> allows You to cancel a Player\'s Win.'
+  },
+  "deactivate": {
+    title: "Deactivate",
+    definition: "A sub-stage of certain Card Effects that sits between Their Activation and Finalisation. These Chaos Card Effects stay in Play, then, when certain Conditions have been fulfilled, They Deactivate. At which point They are Finalised and placed on the Discards."
+  },
+  "finalise": {
+    title: "Finalise",
+    definition: "The resolution of Card Effects."
+  },
+  "what-are-the-coloured-boxes": {
+    title: "What are the Coloured Boxes?",
+    definition: "Please note that each Box represents part of the Soloverse, that is to say, different Games You can Play with this one Deck. Soloverse allows you to focus on a Game Style that Suits Your Group the Most. Here at Soloverse, however, we recommend beginning with [01-A] Crazy 8's [Tutorial] as that's the Game Everyone knows."
+  },
+  "how-to-use-the-rulebook-hub": {
+    title: "How to Use the Rulebook Hub",
+    definition: "Once a Game has been selected from the Coloured Boxes below, You will find 2 specific Rulebook Types split across the Screenn:",
+    subtypes: [
+      {
+        name: "Rulebook Types",
+        description: "",
+        nested: [
+          '<strong>On the Left/Top:</strong> XX Soloverse - GAME NAME [Game Rulebook]. This Rulebook explains how to Play the Chosen Game.',
+          '<strong>On the Right/Bottom:</strong> XX Soloverse - GAME NAME [Definitions Rulebook]. This Rulebook explains what each Card in the Game does.'
+        ]
+      },
+      {
+        name: "Further Notes",
+        description: "",
+        nested: [
+          'Since my Card Rules are Digital, I am able to alter their Definitions, both allowing me to Balance them & allow Me to add more Game Modes over Time, expanding how much fun You can have in the Soloverse!',
+          'Also know that each additional Game that has been added to the Game, has kept the Card Definitions as close to the Originals in Crazy 8\'s as possible.'
+        ]
+      }
+    ]
+  },
+  "how-to-use-the-search-function": {
+    title: "How to Use the Search Function",
+    definition: "We have also added 2 \"SEARCH\" Bars, one above the Coloured Boxes and one below the Coloured Boxes [but also above the Rulebooks themselves]. This allows You to Search for any Glossary Term or Card Definition across all of the Soloverse Games. You can even filter these results by the specific Game that You are Playing without needing to use the Rulebook itself."
+  },
+  "how-to-use-the-modal-windows": {
+    title: "Popup Window Reference Links",
+    definition: "Just like these Introductory Notes, Inside these Rulebooks are Links to Glossary Terms and Card Definitions. Clicking on these Links will open a Popup Window with the Definition of the Glossary Term or full Definition Rules for the Card Name You Clicked on."
+  },
+  "how-to-use-the-split-screen-function": {
+    title: "How to Use the Split Screen Rulebook Function",
+    definition: "Finally, You'll also find a \"VIEW OPTIONS\" Button on the Top Right of each Rulebook Title. This Button will allow you to choose a variety of Rulebook View Layouts, including:",
+    subtypes: [
+      {
+        name: "Rulebook Types",
+        description: "",
+        nested: [
+          '<strong>Standard: Game Rules and Card Rules</strong> This is the Default Layout, and is the most useful for referencing both the Game Rules and the Card Definitions at the same time while learning the Game Basics.',
+          '<strong>Only Game Rules:</strong> Just the Specific Game\'s Rules.',
+          '<strong>Only Card Definitions:</strong> Just the Specific Game\'s Card Definitions. You will mostly likely end up only needing this Rulebook after You\'ve Learned the Game Rules.'
+        ]
+      },
+    ]
   }
 };

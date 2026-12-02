@@ -81,10 +81,10 @@ type: "cards"
 <a href="#tutorial-reverse-stun" class="matrix-link">REVERSE STUN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#tutorial-steal-turn" class="matrix-link">STEAL TURN</a>
+<a href="#tutorial-stun" class="matrix-link">STUN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#tutorial-stun" class="matrix-link">STUN</a>
+<a href="#tutorial-super-stun" class="matrix-link">SUPER STUN</a>
 </li>
 </ul>
 </nav>
@@ -161,6 +161,58 @@ type: "cards"
 </div>
 </div>
 
+<div id="tutorial-draw-2">
+<div class="rules-box">
+<div class="card-top-section">
+<div class="rules-box">
+<h4 class="card-title">"COLOURED" DRAW +2 [x2 Per Colour]:</h4>
+<ul>
+<li><strong><span style="color: var(--color-card-class);">Core Game, Core Extension & Coloured Extensions</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Next Targeting</span></strong></li>
+</ul>
+</div>
+<div class="image-container">
+<img src="/assets/images/cards/000-1-steel-draw-2.png">
+</div>
+</div>
+<div class="discards-box">
+<ul>
+<li>Acts as Draw +2.</li>
+</ul>
+</div>
+<div class="rules-box">
+<ol type="1">
+<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+</ol>
+</div>
+<div class="compatibility-box">
+<strong>COMPATIBILITY NOTES:</strong>
+<ul>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured Draw +2.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:stackable">Stacked</a> with <a href="#tutorial-chaos-draw-4">Chaos Draw +4</a>.
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>The Apocalypse Expansion can give You options here once You have a feel for the Game.</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="return-link-wrapper">
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+</div>
+</div>
+</div>
+
 <div id="tutorial-reverse">
 <div class="rules-box">
 <div class="card-top-section">
@@ -184,13 +236,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Compatible with all Reverse Symbol Cards [e.g.: the <a href="#tutorial-pure-chaos-reverse">Pure Chaos Reverse</a> or <a href="#tutorial-chaos-draw-4">Chaos Draw +4 Reverse</a> (after the Primary <a href="#glossary:draw">Draw Effect</a> has been Resolved) ].</li>
+<li>Compatible with all Reverse Symbol Cards [e.g.: the <a href="#tutorial-pure-chaos-reverse">Pure Chaos Reverse</a> or <a href="#tutorial-chaos-draw-4">Chaos Draw +4 Reverse</a> (after the Primary Effect has been <a href="#glossary:finalise">Finalised</a>) ].</li>
 </ul>
 </div>
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+<li>Reverse’s Effect no longer works; however, You can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -229,7 +281,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Compatible with all Skip Symbol Cards [e.g.: the Pure Chaos Skip or Chaos Draw +4 Skip Chaos Cards (after the Primary Effects has been Resolved) ].</li>
+<li>Compatible with all Skip Symbol Cards [e.g.: the Pure Chaos Skip or Chaos Draw +4 Skip Chaos Cards (after the Primary Effect has been <a href="#glossary:finalise">Finalised</a>) ].</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -309,7 +361,7 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>The Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+<li>The Reverse’s Effect no longer works; however, You can still match its Symbol.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -443,11 +495,11 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>You Can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
+<li>You can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
+<li>The Card in Play is a Blue 2. The User cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -460,7 +512,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>You Can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
+<li>You can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
 </ul>
 </div>
 </li>
@@ -514,18 +566,18 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Also Compatible with <a href="#tutorial-reverse">Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li>Also Compatible with <a href="#tutorial-reverse">Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>You Can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
+<li>You can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
+<li>The Card in Play is a Blue 2. The User cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -538,7 +590,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>You Can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
+<li>You can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
 </ul>
 </div>
 </li>
@@ -592,18 +644,18 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Also Compatible with <a href="#tutorial-skip">Skip</a> Action Class Cards after the Draw Effect is Resolved.</li>
+<li>Also Compatible with <a href="#tutorial-skip">Skip</a> Action Class Cards after the Draw Effect is <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>You Can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
+<li>You can only play this Card legally if You do NOT have a playable Coloured Card that matches what's in play, or by <a href="#glossary:respond-in-kind">Responding in Kind</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
+<li>The Card in Play is a Blue 2. The User cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -616,7 +668,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>You Can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
+<li>You can only Challenge or <a href="#glossary:respond-in-kind">Respond in Kind</a>… NOT both.</li>
 </ul>
 </div>
 </li>
@@ -650,18 +702,24 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Activate on Another Player's Turn to use this Card's Effect [but not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose One:
 <ol type="a">
 <li>Anti-Fun's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Activate on Another Player's Turn to use this Card's Effect.</li>
+</ul>
+</div>
 <li>On another Player’s Turn, when they place Their last Card to win, play this Card to Counter That Player's Win and force them to Deal 5 New Cards; ending Their Turn.</li>
+<div class="discards-box">
+<ul>
+<li>Play Order Continues Normally.</li>
+<li>Choose a Colour to Continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#tutorial-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -669,16 +727,10 @@ type: "cards"
 </li>
 </ol>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play Order Continues Normally.</li>
-<li>Choose a Colour to Continue.</li>
-</ul>
-</div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can be Pre-Emptively Countered, Officially, if <a href="#tutorial-nou">NOU</a> is Played Last.</li>
+<li>This can be Pre-Emptively Countered, Officially, if <a href="#tutorial-nou">NOU</a> is Played Last.</li>
 <li>But, there might be other, unofficial ways around it…</li>
 </ul>
 </div>
@@ -709,32 +761,25 @@ type: "cards"
 <li>NOU's Effect:
 <ol type="i">
 <li><strong><span style="color: #3b82f6;">NEXT, SPECIFIC OR COUNTER TARGETED:</span></strong> Play this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
+<div class="discards-box">
+<ul>
+<li>Choose a Colour to continue.</li>
+</ul>
+</div>
 <li><strong><span style="color: #3b82f6;">GROUP TARGETED:</span></strong> Reveal this Card to be shielded from the Effects.</li>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#tutorial-pure-chaos-any">Pure Chaos Card</a>.
-<div class="tip-box">
-<strong>TIP:</strong>
-<ul>
-<li>Play this Card Last as a Pure Chaos Card [Any Type] to perform an Official Undefeatable Victory!</li>
-</ul>
-</div>
-</li>
-</ol>
-</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Reverse play from the Chaos Card’s User.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
-<div class=compatibility-box>
+<div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can Counter <a href="#tutorial-anti-fun">Anti-Fun</a> if played as Your Last Card.</li>
+<li>Play this Card Last as a <a href="#tutorial-pure-chaos">Pure Chaos Card</a> to pre-emptively <a href="#glossary:counter">Counter</a> <a href="#tutorial-anti-fun">Anti-Fun</a> and perform an Official Undefeatable Victory!</li>
 </ul>
+</div>
+</li>
+</ol>
+</li>
+</ol>
 </div>
 <div class=restriction-box>
 <strong>RESTRICTION NOTES:</strong>
@@ -780,7 +825,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>When copying another Clone Chaos Card, redirect to the first non-Clone Chaos Card on the Discards. Can even copy the <a href="#tutorial-reverse-stun">Reverse Stun</a>, <a href="#tutorial-stun">Stun</a> and <a href="#tutorial-steal-turn">Steal Turn</a> Chaos Cards.</li>
+<li>When copying another Clone Chaos Card, redirect to the first non-Clone Chaos Card on the Discards.</li>
+<li>Can even copy the <a href="#tutorial-reverse-stun">Reverse Stun</a>, <a href="#tutorial-stun">Stun</a> and <a href="#tutorial-super-stun">Super Stun</a> Chaos Cards by:
+<ul>
+<li>Either Copying one that's been Deactivated and has been placed on the Discards</li>
+<li>Or by Stacking Clone on top of one of them in front of another Player.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -805,30 +856,30 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-discard-colour.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards to use this Card's Effect [not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
 <li>Choose one:
 <ol type="a">
 <li>Discard Colour's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>Name a Colour used in the game; all Players in Play Order Discard every Card in Their Hand they have of that Colour.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+<li>Choose a Colour to continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#tutorial-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="return-link-wrapper">
 <a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
@@ -852,30 +903,30 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-discard-chaos-cards.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
 <li>Choose one:
 <ol type="a">
 <li>Discard Chaos Card's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>All Players in Turn Order Discard every Chaos Card in Their Hand.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+<li>Choose a Colour to continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#tutorial-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="return-link-wrapper">
 <a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
@@ -898,46 +949,46 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-reverse-stun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play in front of the Player You are Targeting.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:targeted">Specific Target</a> any Player. When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card deactivates, and the Direction of Play will instantly Reverse, returning to the previous Player.
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When Stacking Chaos Cards Like Reverse Stun, <a href="#tutorial-stun">Stun</a> and <a href="#tutorial-steal-turn">Steal Turn</a>, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
-<li>Then when Their Turn arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#tutorial-stun">Stun</a> and <a href="#tutorial-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, They <a href="#glossary:miss-their-turn">Miss Their Turn</a> and the Direction of Play will instantly Reverse.
 <div class="discards-box">
 <ul>
-<li>After the <a href="#glossary:targeted">Targeted</a> Player has <a href="#glossary:miss-their-turn">Missed Their Turn</a> due to this Card’s Effect, place this Card on top of the Discards.</li>
+<li>Place this Card on top of the Discards.</li>
+<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
 </ul>
 </div>
-<div class="rules-box">
-<ol start="2">
-<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
+</li>
+<li>Play continues from the previous Player.</li>
 </ol>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Reverse Stun Stack with itself, but it also Stacks with <a href="#tutorial-stun">Stun</a>, <a href="#tutorial-steal-turn">Steal Turn</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/games/01-a-crazy-8s-tutorial-rules#tutorial-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#tutorial-stun">Stun</a>, <a href="#tutorial-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-tutorial-rules#tutorial-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a Skip or Draw Effect Card used on them before Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a Skip or Draw Effect Card used on them before Reverse Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once Resolved, and a Colour is Chosen, the Next Player May Play any Coloured Reverse Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-reverse">Reverse Card</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -950,7 +1001,8 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> by continuing the Stack, but Cannot use Counter Class Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -974,62 +1026,69 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-stun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play in front of the Player You are Targeting.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
-<li>Target any Player. When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card deactivates, and the <a href="#glossary:targeted">Targeted</a> Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When Stacking Chaos Cards Like Stun, <a href="#tutorial-reverse-stun">Reverse Stun</a> and <a href="#tutorial-reverse-stun">Steal Turn</a>, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
-<li>Then when Their Turn arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#tutorial-reverse-stun">Reverse Stun</a>, Stun and <a href="#tutorial-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a> and They <a href="#glossary:miss-their-turn">Miss Their Turn</a>.
 <div class="discards-box">
 <ul>
-<li>After the <a href="#glossary:targeted">Targeted</a> Player has <a href="#glossary:miss-their-turn">Missed Their Turn</a> due to this Card’s Effect, place this Card on top of the Discards.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol start="2">
+<li>Place this Card on top of the Discards.</li>
 <li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
-</ol>
-</div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
-<ul>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> by continuing the <a href="#glossary:stack">Stack</a>, but Cannot use Counter Class Chaos Cards.</li>
 </ul>
+</div>
+</li>
+<li>Play continues from the next Player.</li>
+</ol>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Stun Stack with itself, but it also Stacks with Reverse Stun, Steal Turn and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/games/01-a-crazy-8s-tutorial-rules#tutorial-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#tutorial-reverse-stun">Reverse Stun</a>, <a href="#tutorial-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-tutorial-rules#tutorial-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a Skip or Draw Effect Card used on them before Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a Skip or Draw Effect Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once Resolved, and a Colour is Chosen, the Next Player May Play any Coloured Skip Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-skip">Skip</a> Card.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-super-stun">
+<div id="tutorial-super-stun">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1041,56 +1100,67 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-super-stun.png">
+<img src="/assets/images/cards/00-core-game-stun.png">
 </div>
 </div>
 <div class="rules-box">
-<ol start="1">
-<li><a href="#glossary:targeted">Target</a> any Player.
+<ol>
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and Super Stun, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted Player</a>.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#tutorial-reverse-stun">Reverse Stun</a>, <a href="#tutorial-stun">Stun</a> and <a href="#tutorial-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</span></strong></a> arrives, this Card deactivates, and You Skip Everyone's Turns between Them and You.</li>
-</ol>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, not only do They <a href="#glossary:miss-their-turn">Miss Their Turn</a> but You now take Your Turn as normal.
 <div class="discards-box">
 <ul>
-<li>After this Card Deactivates, place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted Player</a> chooses a Colour to continue.</li>
+<li>Place this Card on top of the Discards.</li>
+<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
 </ul>
 </div>
-<ol start="3">
-<li>Take Your Turn as normal.</li>
-<li>Play Continues normally from You.</li>
+</li>
+<li>Play continues from You.</li>
 </ol>
-</div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
-<ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</span></strong></a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</span></strong></a> by continuing the <a href="#glossary:stackable">Stack</a>, but Cannot use Counter Class Chaos Cards.</li>
-</ul>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Steal Turn <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with Reverse Stun, Stun and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/00-a-universal-game-notes#important-notes-03" class="matrix-link">Universal Game Notes: Important Notes: Rule 3</a>].
+<li>Not only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#tutorial-reverse-stun">Reverse Stun</a>, <a href="#tutorial-stun">Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-tutorial-rules#tutorial-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted Player</a> has a Skip or <a href="#glossary:draw">Draw Effect</span></strong></a> Card used on them before Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a Skip or Draw Effect Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-skip">Skip</a> Card.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>

@@ -2826,7 +2826,7 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">"COLOURED" <a href="#glossary:draw">Draw</span></strong></a> +2 [x2 Per Colour]:</h4>
+<h4 class="card-title">"COLOURED" DRAW +2 [x2 Per Colour]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game, Core Extension & Coloured Extensions</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>

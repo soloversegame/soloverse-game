@@ -421,7 +421,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <li>All are Reshuffled back into the Deck after all Effects have been resolved.</li>
 <li>If any are revealed while <a href="#glossary:deal">Dealing</span></strong></a> [including during the initial Flip to form the Discards], return them randomly to the Deck.</li>
 <li>Some have Instant Effects that must be Finalised before continuing [e.g.: <strong>"Mercy"</strong>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
-<li>All Trap Class Chaos Cards CANNOT be <a href="#glossary:counter">Countered</span></strong></a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
+<li>All Trap Class Chaos Cards cannot be <a href="#glossary:counter">Countered</span></strong></a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
 </ul>
 </li>
 </div>
@@ -455,13 +455,13 @@ The more Players you have the longer the game takes, but the more points you’l
 <li><strong>Counter Class Chaos Card Levels:</strong>
 <ul>
 <li>Each Counter Class Chaos Card will have its own Level [e.g.: Lv1, Lv3, etc]. </li>
-<li>With some exceptions, any Counter Class Chaos Card CAN be <a href="#glossary:counter">Countered</span></strong></a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
+<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</span></strong></a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
 <li>Compare <strong>"Nou"</strong> [a Lv2 Counter Class Chaos Card from the Core Game] and <strong>"Not Me"</strong> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
-<li><strong>"Not Me"</strong> [Lv3] CAN Counter Itself &amp; <strong>"Nou"</strong> [Lv2].</li>
-<li>Whereas <strong>"Nou"</strong> [Lv2] CAN Counter Itself but CANNOT Counter <strong>"Not Me"</strong> [Lv3].</li>
+<li><strong>"Not Me"</strong> [Lv3] can Counter Itself &amp; <strong>"Nou"</strong> [Lv2].</li>
+<li>Whereas <strong>"Nou"</strong> [Lv2] can Counter Itself but cannot Counter <strong>"Not Me"</strong> [Lv3].</li>
 </ul>
 </div>
 <div class="advanced-box">
