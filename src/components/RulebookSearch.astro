@@ -43,6 +43,7 @@
 
     // 1. Index all Glossary terms from glossary.ts
     for (const [key, entry] of Object.entries(glossary)) {
+      if (entry.searchable === false) continue; // Skip non-searchable help entries
       const plainDef = entry.definition.replace(/<[^>]*>/g, " ");
       const subText = entry.subtypes
         ? entry.subtypes.map((s) => `${s.name} ${s.description} ${(s.nested || []).join(" ")}`).join(" ")

@@ -19,13 +19,17 @@
 <script>
   import { glossary } from "../data/glossary";
 
-  type HistoryItem = { type: "glossary" | "section"; key: string; label?: string };
+  type HistoryItem =
+    | { type: "glossary"; key: string }
+    | { type: "section"; key: string; label?: string }
+    | { type: "multi-card"; keys: string[]; label?: string };
+
   let popupHistory: HistoryItem[] = [];
   let currentItem: HistoryItem | null = null;
 
   function styleRulebookLinks() {
     document
-      .querySelectorAll('a[href^="#glossary:"], a[href^="#card:"], a[href^="/games/"]')
+      .querySelectorAll('a[href^="#glossary:"], a[href^="#card:"], a[href^="#cards:"], a[href^="/games/"]')
       .forEach((link) => {
         if (
           !link.classList.contains("matrix-link") &&
@@ -37,10 +41,9 @@
       });
   }
 
-  function extractTargetContent(targetEl: HTMLElement): { title: string; content: HTMLElement } {
+  function extractTargetContent(targetEl: HTMLElement, keepFirstHeading = false): { title: string; content: HTMLElement } {
     const wrapper = document.createElement("div");
 
-    // Case A: The ID is on a heading (h2, h3, h4) -> grab everything until the next heading of same/higher level
     if (/^H[1-6]$/.test(targetEl.tagName)) {
       const headingLevel = parseInt(targetEl.tagName[1], 10);
       const title = targetEl.textContent?.trim() || "Rule Reference";
@@ -58,13 +61,14 @@
       return { title, content: wrapper };
     }
 
-    // Case B: The ID is on a container <div> (like a card or callout box)
     const clone = targetEl.cloneNode(true) as HTMLElement;
     clone.removeAttribute("id");
 
     const heading = clone.querySelector("h2, h3, h4");
     const title = heading?.textContent?.trim() || "Rule Reference";
-    if (heading) heading.remove();
+    if (heading && !keepFirstHeading) {
+      heading.remove();
+    }
 
     clone.querySelectorAll(".return-link-wrapper").forEach((el) => el.remove());
     wrapper.appendChild(clone);
@@ -83,19 +87,29 @@
 
     if (!modal || !titleEl || !defEl || !subtypesEl || !exampleEl || !cardBodyEl || !backBtn) return;
 
+    // 1. Validate before clearing existing modal content
+    if (item.type === "glossary" && !glossary[item.key]) {
+      console.warn(`Glossary term not found: "${item.key}"`);
+      return;
+    }
+    if (item.type === "section" && !document.getElementById(item.key)) {
+      console.warn(`Target section not found: "#${item.key}"`);
+      return;
+    }
+    if (item.type === "multi-card" && item.keys.length === 0) {
+      return;
+    }
+
+    // 2. Reset modal sections
     defEl.style.display = "none";
     subtypesEl.style.display = "none";
     exampleEl.style.display = "none";
     cardBodyEl.style.display = "none";
     cardBodyEl.innerHTML = "";
 
+    // 3. Render requested type
     if (item.type === "glossary") {
       const entry = glossary[item.key];
-      if (!entry) {
-        console.warn(`Glossary term not found: "${item.key}"`);
-        return;
-      }
-
       titleEl.textContent = entry.title;
       defEl.style.display = "block";
       defEl.innerHTML = entry.definition;
@@ -118,24 +132,35 @@
         exampleEl.innerHTML = `<em>Example:</em> ${entry.example}`;
       }
     } else if (item.type === "section") {
-      const targetEl = document.getElementById(item.key);
-      if (!targetEl) {
-        console.warn(`Target section not found: "#${item.key}"`);
-        return;
-      }
-
-      const { title, content } = extractTargetContent(targetEl);
+      const targetEl = document.getElementById(item.key)!;
+      const { title, content } = extractTargetContent(targetEl, false);
       titleEl.textContent = item.label && title === "Rule Reference" ? item.label : title;
       cardBodyEl.style.display = "block";
       cardBodyEl.appendChild(content);
+    } else if (item.type === "multi-card") {
+      titleEl.textContent = item.label || "Card Group Reference";
+      cardBodyEl.style.display = "block";
+
+      item.keys.forEach((cardId) => {
+        const targetEl = document.getElementById(cardId);
+        if (!targetEl) {
+          console.warn(`Multi-card ID not found: "#${cardId}"`);
+          return;
+        }
+        // Keep each card's <h4> heading intact so each card in the list has its title
+        const { content } = extractTargetContent(targetEl, true);
+        content.classList.add("multi-card-item");
+        cardBodyEl.appendChild(content);
+      });
     }
 
-    if (
-      !isBackNavigation &&
-      modal.open &&
+    // 4. Track history
+    const isSameItem =
       currentItem &&
-      (currentItem.key !== item.key || currentItem.type !== item.type)
-    ) {
+      currentItem.type === item.type &&
+      JSON.stringify(currentItem) === JSON.stringify(item);
+
+    if (!isBackNavigation && modal.open && currentItem && !isSameItem) {
       popupHistory.push(currentItem);
     } else if (!modal.open) {
       popupHistory = [];
@@ -176,7 +201,23 @@
       return;
     }
 
-    // 2. Cross-game referral link (/games/some-rulebook#section-id)
+    // 2. Multi-card cherry-picked popup link (#cards:id1,id2,id3)
+    if (href.startsWith("#cards:")) {
+      e.preventDefault();
+      const keys = href
+        .replace("#cards:", "")
+        .split(",")
+        .map((id) => id.trim())
+        .filter(Boolean);
+      openPopup({
+        type: "multi-card",
+        keys,
+        label: link.textContent?.trim() || "Card Reference",
+      });
+      return;
+    }
+
+    // 3. Cross-game referral link (/games/some-rulebook#section-id)
     if (href.startsWith("/games/") && href.includes("#")) {
       const hashId = href.split("#")[1];
       if (hashId && document.getElementById(hashId)) {
@@ -190,7 +231,7 @@
       return;
     }
 
-    // 3. Same-file card/rule popup link (#card:id OR #id)
+    // 4. Same-file card/rule popup link (#card:id OR #id)
     const rawId = href.startsWith("#card:") ? href.replace("#card:", "") : href.replace("#", "");
     const targetEl = rawId ? document.getElementById(rawId) : null;
 

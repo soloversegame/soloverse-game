@@ -291,7 +291,7 @@ const finalizedGames = renderedGames.map((game) => {
             <p class="subtitle">
                 <a href="#glossary:how-to-use-the-rulebook-hub"><strong>How to Use the Rulebook Hub</strong></a>
             </p>
-            <p>
+            <p class="subtitle">
                 <a href="#glossary:how-to-use-the-search-function"><strong>The Search Function Shortcut</strong></a>
             </p>
             <p class="subtitle">
@@ -550,35 +550,61 @@ const finalizedGames = renderedGames.map((game) => {
     <!-- ==================== UNIFIED SOLOVERSE PLATFORM ARCHITECTURE ENGINE ==================== -->
     <script is:inline>
         // ==========================================
-        // 1. VISUAL INTERFACE INTERACTIVE SWITCHER
+        // 1. VISUAL INTERFACE INTERACTIVE SWITCHER (WITH LAST-GAME MEMORY)
         // ==========================================
         const triggers = document.querySelectorAll('.selector-trigger');
         const panels = document.querySelectorAll('.game-panel');
 
+        function activateGamePanel(targetId, shouldScroll = false) {
+            const targetPanel = document.getElementById(targetId);
+            if (!targetPanel) return;
+
+            panels.forEach(panel => {
+                if (panel.id === targetId) {
+                    panel.classList.remove('hidden');
+                    if (shouldScroll) {
+                        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                } else {
+                    panel.classList.add('hidden');
+                }
+            });
+
+            localStorage.setItem('soloverse-active-game', targetId);
+        }
+
+        // Restore previously opened game on load (falls back to Tutorial on first visit)
+        const savedGameId = localStorage.getItem('soloverse-active-game');
+        if (savedGameId && document.getElementById(savedGameId)) {
+            activateGamePanel(savedGameId, false);
+        }
+
         triggers.forEach(trigger => {
             trigger.addEventListener('click', () => {
                 const targetId = trigger.getAttribute('data-target');
-            
-                panels.forEach(panel => {
-                    if (panel.id === targetId) {
-                        panel.classList.remove('hidden');
-                        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    } else {
-                        panel.classList.add('hidden');
-                    }
-                });
+                if (targetId) {
+                    activateGamePanel(targetId, true);
+                }
             });
         });
 
         // ==========================================
-        // 2. DROPDOWN LAYOUT MANAGEMENT LIFECYCLE
+        // 2. DROPDOWN LAYOUT MANAGEMENT LIFECYCLE (WITH VIEW MEMORY)
         // ==========================================
+        // Restore each game's saved view layout (only if that view button exists for that game)
+        panels.forEach(panel => {
+            const savedView = localStorage.getItem(`soloverse-layout-${panel.id}`);
+            if (savedView && panel.querySelector(`.layout-opt-btn[data-view="${savedView}"]`)) {
+                panel.setAttribute('data-active-layout', savedView);
+            }
+        });
+
         document.querySelectorAll('.layout-trigger-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 const targetMenu = btn.nextElementSibling;
                 document.querySelectorAll('.layout-dropdown').forEach(m => {
-                    if(m !== targetMenu) m.classList.add('hidden');
+                    if (m !== targetMenu) m.classList.add('hidden');
                 });
                 if (targetMenu) targetMenu.classList.remove('hidden');
             });
@@ -588,8 +614,9 @@ const finalizedGames = renderedGames.map((game) => {
             opt.addEventListener('click', () => {
                 const targetPanel = opt.closest('.game-panel');
                 const targetViewMode = opt.getAttribute('data-view');
-                if (targetPanel) {
+                if (targetPanel && targetViewMode) {
                     targetPanel.setAttribute('data-active-layout', targetViewMode);
+                    localStorage.setItem(`soloverse-layout-${targetPanel.id}`, targetViewMode);
                 }
                 const parentDropdown = opt.closest('.layout-dropdown');
                 if (parentDropdown) parentDropdown.classList.add('hidden');

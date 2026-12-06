@@ -9,6 +9,7 @@ export interface GlossaryEntry {
   definition: string;
   subtypes?: Subtype[]; // The '?' means other terms don't need this field at all
   example?: string; // Optional field—no nulls needed on other terms
+  searchable?: boolean; // Optional field to indicate if the term should be searchable
 }
 
 export const glossary: Record<string, GlossaryEntry> = {
@@ -78,11 +79,12 @@ export const glossary: Record<string, GlossaryEntry> = {
   },
   "what-are-the-coloured-boxes": {
     title: "What are the Coloured Boxes?",
-    definition: "Please note that each Box represents part of the Soloverse, that is to say, different Games You can Play with this one Deck. Soloverse allows you to focus on a Game Style that Suits Your Group the Most. Here at Soloverse, however, we recommend beginning with [01-A] Crazy 8's [Tutorial] as that's the Game Everyone knows."
+    definition: "Please note that each Box represents part of the Soloverse, that is to say, different Games You can Play with this one Deck. Soloverse allows you to focus on a Game Style that Suits Your Group the Most. Here at Soloverse, however, we recommend beginning with [01-A] Crazy 8's [Tutorial] as that's the Game Everyone knows.",
+    searchable: false
   },
   "how-to-use-the-rulebook-hub": {
     title: "How to Use the Rulebook Hub",
-    definition: "Once a Game has been selected from the Coloured Boxes below, You will find 2 specific Rulebook Types split across the Screenn:",
+    definition: "Once a Game has been selected from the Coloured Boxes below, You will find 2 specific Rulebook Types split across the Screen:",
     subtypes: [
       {
         name: "Rulebook Types",
@@ -100,15 +102,18 @@ export const glossary: Record<string, GlossaryEntry> = {
           'Also know that each additional Game that has been added to the Game, has kept the Card Definitions as close to the Originals in Crazy 8\'s as possible.'
         ]
       }
-    ]
+    ],
+    searchable: false
   },
   "how-to-use-the-search-function": {
     title: "How to Use the Search Function",
-    definition: "We have also added 2 \"SEARCH\" Bars, one above the Coloured Boxes and one below the Coloured Boxes [but also above the Rulebooks themselves]. This allows You to Search for any Glossary Term or Card Definition across all of the Soloverse Games. You can even filter these results by the specific Game that You are Playing without needing to use the Rulebook itself."
+    definition: "We have also added 2 \"SEARCH\" Bars, one above the Coloured Boxes and one below the Coloured Boxes [but also above the Rulebooks themselves]. This allows You to Search for any Glossary Term or Card Definition across all of the Soloverse Games. You can even filter these results by the specific Game that You are Playing without needing to use the Rulebook itself.",
+    searchable: false
   },
   "how-to-use-the-modal-windows": {
     title: "Popup Window Reference Links",
-    definition: "Just like these Introductory Notes, Inside these Rulebooks are Links to Glossary Terms and Card Definitions. Clicking on these Links will open a Popup Window with the Definition of the Glossary Term or full Definition Rules for the Card Name You Clicked on."
+    definition: "Just like these Introductory Notes, Inside these Rulebooks are Links to Glossary Terms and Card Definitions. Clicking on these Links will open a Popup Window with the Definition of the Glossary Term or full Definition Rules for the Card Name You Clicked on.",
+    searchable: false
   },
   "how-to-use-the-split-screen-function": {
     title: "How to Use the Split Screen Rulebook Function",
@@ -123,6 +128,7 @@ export const glossary: Record<string, GlossaryEntry> = {
           '<strong>Only Card Definitions:</strong> Just the Specific Game\'s Card Definitions. You will mostly likely end up only needing this Rulebook after You\'ve Learned the Game Rules.'
         ]
       },
-    ]
+    ],
+    searchable: false
   }
 };

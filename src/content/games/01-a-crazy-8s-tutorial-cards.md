@@ -12,7 +12,7 @@ type: "cards"
 <a href="/" class="hub-link-button">📂 Return to Rulebook Hub</a>
 </nav>
 
-<div id="tutorial-card-definitions-contents"></div>
+<div id="tutorial-cards-contents"></div>
 <div class="matrix-toc-box">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - SETUP CARDS:</span></h2>
 <ul class="matrix-toc-sub-grid">
@@ -115,7 +115,14 @@ type: "cards"
 <ol type="1">
 <li>Shows the Current Direction of Play.</li>
 <li>When You Activate a Reverse Effect, You must Flip this Card over.
-<div class="tip-box">
+<div class="example-box">
+<strong>EXAMPLES:</strong>
+<ul>
+<li><a href="#tutorial-reverse">Reverse</a>.</li>
+<li><a href="#tutorial-pure-chaos-reverse">Pure Chaos Reverse</a>.</li>
+<li><a href="#tutorial-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a>.</li>
+</ul>
+</div><div class="tip-box">
 <strong>TIP:</strong>
 <ul>
 <li>It helps with keeping track of whose Turn it is.</li>
@@ -252,7 +259,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -291,7 +298,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -318,7 +325,7 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -365,7 +372,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -406,7 +413,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -448,7 +455,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -526,7 +533,7 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -604,7 +611,7 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -682,7 +689,7 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -735,7 +742,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -789,7 +796,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -835,7 +842,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#tutorial-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#tutorial-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -988,7 +995,7 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-reverse">Reverse Card</a>.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any <a href="#tutorial-reverse">Coloured Reverse</a> Card.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -1065,7 +1072,7 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-skip">Skip</a> Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any <a href="#tutorial-skip">Coloured Skip</a> Card.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -1100,7 +1107,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-stun.png">
+<img src="/assets/images/cards/00-core-game-super-stun.png">
 </div>
 </div>
 <div class="rules-box">
@@ -1142,7 +1149,7 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/tutorial-skip">Skip</a> Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any <a href="#tutorial-skip">Coloured Skip</a> Card.</li>
 </ul>
 </div>
 <div class="two-player-note-box">

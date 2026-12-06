@@ -670,7 +670,7 @@ loading="lazy"
 <li>DEACTIVATE:
 <ul>
 <li>A sub-stage of certain Card Effects that sits between Their Activation and Finalisation.</li>
-<li>These Chaos Card Effects stay in Play, then, when certain Conditions have been fulfilled, They <a href="#glossary:deactivate">Deactivate</a>.</li>
+<li>These Chaos Card Effects stay in Play, then, when certain Conditions have been fulfilled, They Deactivate.</li>
 <li>At which point They are Finalised and placed on the Discards.</li>
 </ul>
 </li>

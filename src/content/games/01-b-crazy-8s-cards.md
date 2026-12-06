@@ -839,6 +839,14 @@ type: "cards"
 <ol type="1">
 <li>Shows the Current Direction of Play.</li>
 <li>When You Activate a Reverse Effect, You must Flip this Card over.
+<div class="example-box">
+<strong>EXAMPLES:</strong>
+<ul>
+<li><a href="#crazy-8s-reverse">Reverse</a>.</li>
+<li><a href="#crazy-8s-pure-chaos-reverse">Pure Chaos Reverse</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a>.</li>
+</ul>
+</div>
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
@@ -875,7 +883,11 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When various Card Effects direct You to, Play Them on top of this Card beside the Discards instead of on top of the Discards.</li>
+<li>When various Card Effects direct You to, Play Them on top of this Card beside the Discards instead of on top of the Discards.
+<div class="example-box">
+<strong>EXAMPLES:</strong>
+<ul>
+<li>
 <li>This is due to these Card Effects allowing You to Discard one or more other Cards, and the Card You Played must be the last Card Played/Discarded in order to Change the Colour.</li>
 </ol>
 </div>
@@ -907,21 +919,21 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>On any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>, a Player Can choose to Activate the Recycle Chaos Card by Flipping it face-down.</li>
+<li>On any <a href="#glossary:playable-turn">Playable Turn</a>, a Player Can choose to Activate the Recycle Setup Card by Flipping it face-down.</li>
 <li>When they do so, they Must take the top half of the Discards [“No need to be exact, rough enough is good enough”] and Shuffle it back into the Deck and proceeds with Their Turn as normal.</li>
 </ol>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>This Can only be done once per Game [as indicated by Turning the Recycle Chaos Card face-down. The Scavenger Chaos Card from the Core Game Can give You Options here].</li>
+<li>This Can only be done once per Game [as indicated by Turning the Recycle Setup Card face-down. The <a href="#crazy-8s-scavenger">Scavenger</a> Chaos Card from the Core Game Can give You Options here].</li>
 <li>If an Action Class or Chaos Card is revealed, they have no Effect [however all Chaos Cards allow the user of Recycle to Choose a Colour to Continue].</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -950,11 +962,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -962,14 +974,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="a">
-<li>For Yourself:</span></strong> Pure Chaos Cards become any Chaos Card in the Game You want when Played for the Rest of the Game.</li>
-<li>Once per Game for each other Player:</span></strong> Any Chaos Card Played by any other Player is Played as a Pure Chaos Card for the that Turn.</li> 
+<li><strong><span style="color: #3b82f6;">For Yourself:</span></strong> <a href="#crazy-8s-pure-chaos-any">Pure Chaos</a> Cards become any Chaos Card in the Game You want when Played for the Rest of the Game.</li>
+<li><strong><span style="color: #3b82f6;">Once per Game for each other Player:</span></strong> Any Chaos Card Played by any other Player is Played as a <a href="#crazy-8s-pure-chaos-any">Pure Chaos</a> Card for that Turn.</li> 
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1007,11 +1019,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1019,13 +1031,13 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>All <a href="#glossary:counter">Counter Effect</span></strong></a> Chaos Cards Cannot be Played for the Rest of the Game.</li>
+<li>All <a href="#glossary:counter">Counter Effect</a> Chaos Cards Cannot be Played for the Rest of the Game.</li>
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1067,7 +1079,7 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>This Card Can be Used Two Times in Any Game.</li>
 <li>The First Time You Use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Second Time You Use this Card, resolve it's Effects then Remove this Card from the Game.</li>
@@ -1079,8 +1091,8 @@ type: "cards"
 <li>Discard the Top card of the Deck until a Number Card [0-9] is Revealed.</li>
 <li>The Number that is Revealed determines one of the following Effects:
 <ol type="a">
-<li>Any Other Number:</span></strong> The Number of Cards all other Players <a href="#glossary:draw">Draw</span></strong></a>.</li>
-<li>The Number You Declared:</span></strong> You Win Instantly.</li>
+<li><strong><span style="color: #3b82f6;">Any Other Number:</span></strong> The Number of Cards all other Players <a href="#glossary:draw">Draw</a>.</li>
+<li><strong><span style="color: #3b82f6;">The Number You Declared:</span></strong> You Win Instantly.</li>
 </ol>
 </li>
 </ol>
@@ -1088,7 +1100,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation or the Moment of it's Special Victory Condition Activating***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation or the Moment of it's Special Victory Condition Activating***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1131,11 +1143,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1152,11 +1164,11 @@ type: "cards"
 <li>All Players Must have 1 Card instead in Their Hand to Win.</li>
 <li>All Players Must have 20 Cards instead in Their Hand to Win.</li>
 <li>All Players Must Discard more than 7 Cards from Their Hand at any time to Win.</li>
-<li>Prevent a Certain Player from Winning, regardless of existing Victory Conditions. They are not removed from the Game, They Must still Play and <a href="#glossary:draw">Draw</span></strong></a> a Card if They Cannot Play one.</li>
+<li>Prevent a Certain Player from Winning, regardless of existing Victory Conditions. They are not removed from the Game, They Must still Play and <a href="#glossary:draw">Draw</a> a Card if They Cannot Play one.</li>
 </ol>
 </li>
 <li>You could Prevent Certain Numbered Cards, a Certain Coloured Set of Cards or even Certain Classes of Cards from being Played.</li>
-<li>What about forcing Players to <a href="#glossary:draw">Draw</span></strong></a> a Card before Starting Every Turn?</li>
+<li>What about forcing Players to <a href="#glossary:draw">Draw</a> a Card before Starting Every Turn?</li>
 <li>Now you have the Source Code of the Soloverse at Your Fingertips, You have Unlimited Access to change the Game's Rules as You see fit.</li>
 <li>No Restrictions in What you Can Change in the Game's Rules, except for This Card's Rules, They Must all be Followed.</li>
 </ol>
@@ -1167,7 +1179,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1219,7 +1231,7 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a Turn facing <a href="#glossary:draw">Draw Effects</span></strong></a>.</li>
+<li>Activate before You Start a Turn facing <a href="#glossary:draw">Draw Effects</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.</li>
 <li>Remove this Card from the Game once it has been Resolved.</li>
@@ -1227,14 +1239,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>Any time You are <a href="#glossary:targeted">Targeted</span></strong></a> with a <a href="#glossary:draw">Draw Effect</span></strong></a>, force all other Players to <a href="#glossary:draw">Draw</span></strong></a> 3 Cards in Play Order.</li>
+<li>Any time You are <a href="#glossary:targeted">Targeted</a> with a <a href="#glossary:draw">Draw Effect</a>, force all other Players to <a href="#glossary:draw">Draw</a> 3 Cards in Play Order.</li>
 <li>Then proceed with Your Turn as normal.</li>
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1278,7 +1290,7 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start Your Turn, while facing a <a href="#glossary:draw">Draw Effect</span></strong></a>.</li>
+<li>Activate before You Start Your Turn, while facing a <a href="#glossary:draw">Draw Effect</a>.</li>
 <li>This Card Can be Used Two Times in Any Game.</li>
 <li>The First Time You Use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Second Time You Use this Card, resolve it's Effects then Remove this Card from the Game.</li>
@@ -1286,14 +1298,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>Anytime You are <a href="#glossary:targeted">Targeted</span></strong></a> with a <a href="#glossary:draw">Draw Effect</span></strong></a>, reveal this Card to Change the <a href="#glossary:draw">Draw Effect</span></strong></a> to a Group Targeting Effect instead.</li>
-<li>In Play Order, all Players Must now <a href="#glossary:draw">Draw</span></strong></a> the same number of Cards as This Card's User.</li>
+<li>Anytime You are <a href="#glossary:targeted">Targeted</a> with a <a href="#glossary:draw">Draw Effect</a>, reveal this Card to Change the <a href="#glossary:draw">Draw Effect</a> to a Group Targeting Effect instead.</li>
+<li>In Play Order, all Players Must now <a href="#glossary:draw">Draw</a> the same number of Cards as This Card's User.</li>
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1337,11 +1349,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1361,7 +1373,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1405,11 +1417,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1422,10 +1434,10 @@ type: "cards"
 <li>All Players Cannot Play Action Class Cards for the Rest of the Game.</li>
 <li>All Players Cannot Play Normal Class Chaos Cards for the Rest of the Game.</li>
 <li>All Players Cannot Play Offensive Class Chaos Cards for the Rest of the Game.</li>
-<li>All Players Cannot Play <a href="#glossary:counter">Counter</span></strong></a> Class Chaos Cards for the Rest of the Game.</li>
+<li>All Players Cannot Play <a href="#glossary:counter">Counter</a> Class Chaos Cards for the Rest of the Game.</li>
 <li>All Players Cannot Play Royal Knight Class, Unification Class or Ancient Stone Class Chaos Cards for the Rest of the Game.</li>
 <li>All Players Cannot Play another Architect Class Chaos Card for the Rest of the Game.</li>
-<li>All Players Cannot be <a href="#glossary:targeted">Targeted</span></strong></a> by Trap Class Chaos Cards of any type for the Rest of the Game.</li>
+<li>All Players Cannot be <a href="#glossary:targeted">Targeted</a> by Trap Class Chaos Cards of any type for the Rest of the Game.</li>
 </ol>
 </li>
 </ol>
@@ -1433,7 +1445,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1490,7 +1502,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** Only at the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a> by the <a href="#glossary:targeted">Targeted Player</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** Only at the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a> by the <a href="#glossary:targeted">Targeted Player</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1540,11 +1552,11 @@ type: "cards"
 <ol type="1">
 <li>Choose one:
 <ol type="a">
-<li><a href="#glossary:counter">Counter</span></strong></a> Any Offensive Chaos Card Effect.</li>
-<li><a href="#glossary:counter">Counter</span></strong></a> Any <a href="#glossary:counter">Counter</span></strong></a> Class LV:1-4 Chaos Card Effect.</li>
-<li><a href="#glossary:counter">Counter</span></strong></a> Any Architect Class Chaos Card Effect.</li>
-<li><a href="#glossary:counter">Counter</span></strong></a> Any Victory Condition, force the Winning Player to Continue the Game by <a href="#glossary:draw">Drawing</a> 5 New Cards. In the Case of Special Victory Conditions [Example: Unification Class, Ancient Stone Class, etc...], remove said Chaos Cards from the Game.</li>
-<li><a href="#glossary:counter">Counter</span></strong></a> Being Removed from the Game by any means.</li>
+<li><a href="#glossary:counter">Counter</a> Any Offensive Chaos Card Effect.</li>
+<li><a href="#glossary:counter">Counter</a> Any <a href="#glossary:counter">Counter</a> Class LV:1-4 Chaos Card Effect.</li>
+<li><a href="#glossary:counter">Counter</a> Any Architect Class Chaos Card Effect.</li>
+<li><a href="#glossary:counter">Counter</a> Any Victory Condition, force the Winning Player to Continue the Game by <a href="#glossary:draw">Drawing</a> 5 New Cards. In the Case of Special Victory Conditions [Example: Unification Class, Ancient Stone Class, etc...], remove said Chaos Cards from the Game.</li>
+<li><a href="#glossary:counter">Counter</a> Being Removed from the Game by any means.</li>
 </ol>
 </li>
 </ol>
@@ -1552,7 +1564,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Card Can <a href="#glossary:counter">Counter</span></strong></a> All other Chaos Card Effects, regardless of if those Chaos Cards Could NOT be <a href="#glossary:counter">Countered</span></strong></a> otherwise.</li>
+<li>This Card Can <a href="#glossary:counter">Counter</a> All other Chaos Card Effects, regardless of if those Chaos Cards Could NOT be <a href="#glossary:counter">Countered</a> otherwise.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1564,7 +1576,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>UNIQUE RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a> by any means.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a> by any means.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1602,11 +1614,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1614,13 +1626,13 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>Any <a href="#glossary:draw">Draw Effects</span></strong></a> <a href="#glossary:targeted">Targeting</a> You will automatically bypass Your Turn completely.</li>
+<li>Any <a href="#glossary:draw">Draw Effects</a> <a href="#glossary:targeted">Targeting</a> You will automatically bypass Your Turn completely.</li>
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1663,7 +1675,7 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>This Card Can be Used Two Times in Any Game.</li>
 <li>The First Time You Use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Second Time You Use this Card, resolve it's Effects then Remove this Card from the Game.</li>
@@ -1673,7 +1685,7 @@ type: "cards"
 <ol type="1">
 <li>For the next Round of Turns, all Players give You Their Cards.</li>
 <li>You get to choose what Cards each Player Plays for Their Turn.</li>
-<li>This includes not Playing Cards at all, forcing them to <a href="#glossary:draw">Draw</span></strong></a> instead and wasting any potentially powerful Chaos Cards early.</li>
+<li>This includes not Playing Cards at all, forcing them to <a href="#glossary:draw">Draw</a> instead and wasting any potentially powerful Chaos Cards early.</li>
 </ol>
 </div>
 <div class="restriction-box">
@@ -1717,11 +1729,11 @@ type: "cards"
 <div class="discards-box">
 <strong>ACTIVATION NOTES:</strong>
 <ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 <li>To use this Card, Flip it face-up on the table in front of You [as proof of ownership], and resolve it's Effects.</li>
 <li>This Effect lasts for the rest of the game, or until it is Deactivated or Overwritten.
 <ul>
-<li>You May Deactivate this Card before you start any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>. To Deactivate this Card, Simply Remove it from the Game.</li>
+<li>You May <a href="#glossary:deactivate">Deactivate</a> this Card before you start any <a href="#glossary:playable-turn">Playable Turn</a>. To <a href="#glossary:deactivate">Deactivate</a> this Card, Simply Remove it from the Game.</li>
 <li>Should a Second Persistent Architect Class Chaos Card Effect be Activated, it will Overwrite this one, Removing it from the Game.</li>
 </ul>
 </li>
@@ -1735,7 +1747,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</span></strong></a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</span></strong></a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1804,9 +1816,9 @@ type: "cards"
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -1833,11 +1845,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -1912,12 +1924,12 @@ type: "cards"
 <li>To use an Ancient Stone Class Chaos Card, Turn it Sideways.</li>
 <li>Each Ancient Stone Class Chaos Card’s Effect Can only be used Once Each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>Use of Ancient Stone Class Chaos Card Effects do NOT count towards Your one Chaos Card per Turn Restriction.</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol>
-<li>On any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>, You May choose to Swap Seats with any other Player [You Must each leave Your Ancient Stone Class Chaos Cards behind but take Your Hand Cards with You] and then proceed with Your Turn as normal.</li>
+<li>On any <a href="#glossary:playable-turn">Playable Turn</a>, You May choose to Swap Seats with any other Player [You Must each leave Your Ancient Stone Class Chaos Cards behind but take Your Hand Cards with You] and then proceed with Your Turn as normal.</li>
 <li>Play continues from Your new location.</li>
 </ol>
 </div>
@@ -1929,9 +1941,9 @@ type: "cards"
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -1959,11 +1971,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2038,7 +2050,7 @@ type: "cards"
 <li>To use an Ancient Stone Class Chaos Card, Turn it Sideways.</li>
 <li>Each Ancient Stone Class Chaos Card’s Effect Can only be used Once Each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>Use of Ancient Stone Class Chaos Card Effects do NOT count towards Your one Chaos Card per Turn Restriction.</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -2058,7 +2070,7 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>This Effect lasts until the start of Your next <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>This Effect lasts until the start of Your next <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ol>
 </div>
 <div class="compatibility-note">
@@ -2075,9 +2087,9 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2104,11 +2116,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2183,7 +2195,7 @@ type: "cards"
 <li>To use an Ancient Stone Class Chaos Card, Turn it Sideways.</li>
 <li>Each Ancient Stone Class Chaos Card’s Effect Can only be used Once Each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>Use of Ancient Stone Class Chaos Card Effects do NOT count towards Your one Chaos Card per Turn Restriction.</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -2214,9 +2226,9 @@ type: "cards"
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2243,11 +2255,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2322,20 +2334,20 @@ type: "cards"
 <li>To use an Ancient Stone Class Chaos Card, Turn it Sideways.</li>
 <li>Each Ancient Stone Class Chaos Card’s Effect Can only be used Once Each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>Use of Ancient Stone Class Chaos Card Effects do NOT count towards Your one Chaos Card per Turn Restriction.</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol>
-<li>On any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>, You May Swap any Player’s Hand Cards or Ancient Stone Class Chaos Cards with any other Player [including Yourself], then proceed with Your Turn as normal.</li>
+<li>On any <a href="#glossary:playable-turn">Playable Turn</a>, You May Swap any Player’s Hand Cards or Ancient Stone Class Chaos Cards with any other Player [including Yourself], then proceed with Your Turn as normal.</li>
 </ol>
 </div>
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2362,11 +2374,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2441,7 +2453,7 @@ type: "cards"
 <li>To use an Ancient Stone Class Chaos Card, Turn it Sideways.</li>
 <li>Each Ancient Stone Class Chaos Card’s Effect Can only be used Once Each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>Use of Ancient Stone Class Chaos Card Effects do NOT count towards Your one Chaos Card per Turn Restriction.</li>
-<li>Activate when playing a <a href="#glossary:draw">Draw Effect</span></strong></a> Card.</li>
+<li>Activate when playing a <a href="#glossary:draw">Draw Effect</a> Card.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -2452,7 +2464,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>If <a href="#glossary:respond-in-kind">Responding in Kind</a> with a Counter Class Chaos Card [i.e.: Nou], double the immediately previous <a href="#glossary:draw">Drawing</a> or DEALING Effect Card instead.</li>
+<li>If <a href="#glossary:respond-in-kind">Responding in Kind</a> with a Counter Class Chaos Card [i.e.: <a href="#crazy-8s-nou">Nou</a>], double the immediately previous <a href="#glossary:draw">Drawing</a> or DEALING Effect Card instead.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -2464,9 +2476,9 @@ type: "cards"
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
+<li>All Ancient Stone Class Chaos Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Only 1 Ancient Stone Class Chaos Card Can be used each Turn [compare BULK POSSESSION NOTES].</li>
-<li>All Ancient Stone Class Chaos Card Effects Cannot affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
+<li>All Ancient Stone Class Chaos Card Effects Cannot Affect the same Players two Activations in a row, regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2493,11 +2505,11 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Furthermore, Hand Discarding Effects affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
+<li>Furthermore, Hand Discarding Effects Affect both Hand and Ancient Stone Class Chaos Cards. However, Ancient Stone Class Chaos Cards are collected, Shuffled and <a href="#glossary:deal">Re-Dealt</a> according to Their Setup Rules.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like Black Hole.</li>
+<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2603,7 +2615,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>On your turn, You place Your Cards face-down instead, calling out what Cards you placed and how many there were, mimicking Soloverse [Cheat]’s Rules.
+<li>On your turn, You place Your Cards face-down instead, calling out what Cards you placed, mimicking Soloverse [Cheat]’s Rules.
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -2614,8 +2626,9 @@ type: "cards"
 <li>Cheating is allowed. But you will be penalised for getting caught.</li>
 <li>At any point, any other Player Can call “Deception!” At which point the last Player who put down Must reveal their cards.
 <ol type="a">
-<li>If the Player was in fact Cheating, They Must now pick up the entire Discards.</li>
-<li>If the Player was indeed telling the truth, the Challenging Player Must pick up the entire Discards instead!</li>
+<li>If the Player was in fact Cheating, They Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>If the Player was indeed telling the truth, the Challenging Player Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>Finally, in the case of Chaos Draw Cards with a Challenge Note [such as <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a>], the above Penalty is applied on top of the existing Challenge Penalty for an Illegal Play of such a Card.</li>
 </ol>
 </li>
 </ol>
@@ -2846,13 +2859,19 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong>, <strong>"Chaos Draw +2"</strong> or <strong>"Chaos Draw +3"</strong>.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -2884,7 +2903,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Compatible with all Reverse Symbol Cards [e.g.: the Pure Chaos Reverse or Chaos Draw +4 Reverse (after the Primary <a href="#glossary:draw">Draw Effect</span></strong></a> has been Resolved) ].</li>
+<li>Compatible with all Reverse Symbol Cards [e.g.: <a href="#crazy-8s-pure-chaos-reverse">Pure Chaos Reverse</a> or <a href="#crazy-8s-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> (after the Primary <a href="#glossary:draw">Draw Effect</a> has been Resolved) ].</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -2896,7 +2915,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -2928,13 +2947,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Compatible with all Skip Symbol Cards [e.g.: the Pure Chaos Skip or Chaos Draw +4 Skip Chaos Cards (after the Primary <a href="#glossary:draw">Draw Effect</span></strong></a> has been Resolved) ].</li>
+<li>Compatible with all Skip Symbol Cards [e.g.: <a href="#crazy-8s-pure-chaos-skip">Pure Chaos Skip</a> or <a href="#crazy-8s-chaos-draw-4-skip">Chaos Draw +4 Skip</a> Chaos Cards (after the Primary <a href="#glossary:draw">Draw Effect</a> has been Resolved) ].</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -2943,6 +2962,7 @@ type: "cards"
 </div>
 </div>
 
+<div id="crazy-8s-chaos-draw-2-any" data-no-search>
 <div id="crazy-8s-chaos-draw-2">
 <div class="rules-box">
 <div class="card-top-section">
@@ -2967,7 +2987,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -2978,13 +2998,19 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong>, <strong>"Chaos Draw +2"</strong> or <strong>"Chaos Draw +3"</strong>.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards DO NOT follow the Chaos Draw +4 Restriction and Challenge Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3024,7 +3050,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Direction of Play Reverses.</li>
-<li>The Previous Player Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Previous Player Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3035,14 +3061,20 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong>, <strong>"Chaos Draw +2"</strong> or <strong>"Chaos Draw +3"</strong>.</li>
-<li>Also Compatible with Reverse Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards DO NOT follow the Chaos Draw +4 Restriction and Challenge Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3082,7 +3114,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn.</a></li>
-<li>The Following Player Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Following Player Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3093,14 +3125,20 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong>, <strong>"Chaos Draw +2"</strong> or <strong>"Chaos Draw +3"</strong>.</li>
-<li>Also Compatible with Skip Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards DO NOT follow the Chaos Draw +4 Restriction and Challenge Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3137,9 +3175,9 @@ type: "cards"
 <li>Acts as Draw +2 & Pure Chaos.</li>
 </ul>
 </div>
-<div class="rules-box">
+<div class="rules-box"> 
 <ol type="1">
-<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3150,8 +3188,14 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong>, <strong>"Chaos Draw +2"</strong> or <strong>"Chaos Draw +3"</strong>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with any other Specific Targeted Chaos Draw Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3162,7 +3206,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +2 Specific Targeted"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +2 Specific Targeted.</li>
 </ul>
 </div>
 </ul>
@@ -3170,7 +3214,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +2 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +2 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3181,8 +3225,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 1 Card on top of the 1 Card originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 3 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 3 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 3 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 3 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3192,7 +3236,9 @@ type: "cards"
 </div>
 </div>
 </div>
+</div>
 
+<div id="crazy-8s-chaos-draw-3-any" data-no-search>
 <div id="crazy-8s-chaos-draw-3">
 <div class="rules-box">
 <div class="card-top-section">
@@ -3217,7 +3263,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player Must <a href="#glossary:draw">Draw</a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3228,7 +3274,14 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong> or <strong>"Chaos Draw +2"</strong>, <strong>"Chaos Draw +3"</strong> or <strong>"Chaos Draw +4"</strong>.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3239,7 +3292,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +3"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +3.</li>
 </ul>
 </div>
 </li> 
@@ -3248,7 +3301,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3259,8 +3312,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 1 Card on top of the 3 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 4 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 4 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3296,7 +3349,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Direction of Play Reverses.</li>
-<li>T>he Previous Player Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>T>he Previous Player Must <a href="#glossary:draw">Draw</a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3307,8 +3360,15 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong> or <strong>"Chaos Draw +2"</strong>, <strong>"Chaos Draw +3"</strong> or <strong>"Chaos Draw +4"</strong>.</li>
-<li>Also Compatible with Reverse Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3319,7 +3379,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +3"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +3.</li>
 </ul>
 </div>
 </li> 
@@ -3328,7 +3388,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3339,8 +3399,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 1 Card on top of the 3 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 4 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 4 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3376,7 +3436,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
-<li>The Following Player Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Following Player Must <a href="#glossary:draw">Draw</a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3387,8 +3447,15 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong> or <strong>"Chaos Draw +2"</strong>, <strong>"Chaos Draw +3"</strong> or <strong>"Chaos Draw +4"</strong>.</li>
-<li>Also Compatible with Skip Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3399,7 +3466,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +3"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +3.</li>
 </ul>
 </div>
 </li>
@@ -3408,7 +3475,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3419,8 +3486,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 1 Card on top of the 3 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 4 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 4 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 4 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3455,7 +3522,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</a> 3 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3466,8 +3533,15 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any Coloured <strong>"Draw +2"</strong> or <strong>"Chaos Draw +2"</strong>, <strong>"Chaos Draw +3"</strong> or <strong>"Chaos Draw +4"</strong>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with any other Specific Targeted Chaos Draw Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3478,7 +3552,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +3"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +3.</li>
 </ul>
 </div>
 </li>
@@ -3487,7 +3561,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +3 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3498,8 +3572,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 1 Card on top of the 3 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 5 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 5 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 5 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 5 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3509,7 +3583,9 @@ type: "cards"
 </div>
 </div>
 </div>
+</div>
 
+<div id="crazy-8s-chaos-draw-4-any">
 <div id="crazy-8s-chaos-draw-4">
 <div class="rules-box">
 <div class="card-top-section">
@@ -3545,7 +3621,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +3"</strong>, <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3556,7 +3638,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +4"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -3565,7 +3647,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3576,8 +3658,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 2 Cards on top of the 4 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 6 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 6 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3612,7 +3694,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Direction of Play Reverses, and the Previous Player Must <a href="#glossary:draw">Draw</span></strong></a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Direction of Play Reverses, and the Previous Player Must <a href="#glossary:draw">Draw</a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3623,8 +3705,14 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +3"</strong>, <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Also Compatible with Reverse Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3635,7 +3723,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +4"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -3644,7 +3732,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3655,8 +3743,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 2 Cards on top of the 4 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 6 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 6 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3691,7 +3779,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a> and the Following Player Must <a href="#glossary:draw">Draw</span></strong></a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a> and the Following Player Must <a href="#glossary:draw">Draw</a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3702,8 +3790,14 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +3"</strong>, <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Also Compatible with Skip Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3714,7 +3808,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +4"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4.</li>
 </ul>
 </div>
 </li>
@@ -3723,7 +3817,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3734,8 +3828,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 2 Cards on top of the 4 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 6 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 6 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 6 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3750,7 +3844,7 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">CHAOS <a href="#glossary:draw">Draw</span></strong></a> 4 SPECIFIC TARGETED [x3]:</h4>
+<h4 class="card-title">CHAOS <a href="#glossary:draw">Draw</a> 4 SPECIFIC TARGETED [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Warzone Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
@@ -3770,7 +3864,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</span></strong></a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</a> 4 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3781,8 +3875,14 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +3"</strong>, <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with any other Specific Targeted Chaos Draw Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3793,7 +3893,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +4"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +4 Specific Targeted.</li>
 </ul>
 </div>
 </li>
@@ -3802,7 +3902,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +4 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3813,8 +3913,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 2 Cards on top of the 4 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 7 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 7 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 7 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 7 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3824,7 +3924,9 @@ type: "cards"
 </div>
 </div>
 </div>
+</div>
 
+<div id="crazy-8s-chaos-draw-5-any" data-no-search>
 <div id="crazy-8s-chaos-draw-5">
 <div class="rules-box">
 <div class="card-top-section">
@@ -3849,7 +3951,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player Must <a href="#glossary:draw">Draw</a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3860,7 +3962,12 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3871,7 +3978,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +5"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +5.</li>
 </ul>
 </div>
 </li>
@@ -3880,7 +3987,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3891,8 +3998,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 3 Cards on top of the 5 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 8 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 8 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -3928,7 +4035,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Direction of Play Reverses.</li>
-<li>The Previous Player Must <a href="#glossary:draw">Draw</span></strong></a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Previous Player Must <a href="#glossary:draw">Draw</a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -3939,8 +4046,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Also Compatible with Reverse Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3951,7 +4063,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +5"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +5.</li>
 </ul>
 </div>
 </li>
@@ -3960,7 +4072,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -3971,8 +4083,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 3 Cards on top of the 5 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 8 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 8 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4008,7 +4120,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
-<li>The Following Player Must <a href="#glossary:draw">Draw</span></strong></a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Following Player Must <a href="#glossary:draw">Draw</a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4019,8 +4131,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Also Compatible with Skip Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4031,7 +4148,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +5"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +5.</li>
 </ul>
 </div>
 </li>
@@ -4040,7 +4157,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4051,8 +4168,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 3 Cards on top of the 5 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 8 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 8 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 8 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4087,7 +4204,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</span></strong></a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</a> 5 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4098,8 +4215,13 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +4"</strong> or <strong>"Chaos Draw +5"</strong>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with any other Specific Targeted Chaos Draw Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
+<ul>
+<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4110,7 +4232,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +5"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +5.</li>
 </ul>
 </div>
 </li>
@@ -4119,7 +4241,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +5 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4130,8 +4252,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 3 Cards on top of the 5 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 9 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 9 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 9 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 9 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4141,7 +4263,9 @@ type: "cards"
 </div>
 </div>
 </div>
+</div>
 
+<div id="crazy-8s-chaos-draw-10-any" data-no-search>
 <div id="crazy-8s-chaos-draw-10">
 <div class="rules-box">
 <div class="card-top-section">
@@ -4166,7 +4290,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</span></strong></a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Next Player Must <a href="#glossary:draw">Draw</a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4177,7 +4301,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +10"</strong>.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4188,7 +4312,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +10"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +10.</li>
 </ul>
 </div>
 </li> 
@@ -4197,7 +4321,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4208,8 +4332,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 5 Cards on top of the 10 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 15 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 15 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4245,7 +4369,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Direction of Play Reverses.</li>
-<li>The Previous Player Must <a href="#glossary:draw">Draw</span></strong></a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Previous Player Must <a href="#glossary:draw">Draw</a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4256,8 +4380,10 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +10"</strong>.</li>
-<li>Also Compatible with Reverse Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4268,7 +4394,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +10"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +10.</li>
 </ul>
 </div>
 </li> 
@@ -4277,7 +4403,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4288,8 +4414,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 5 Cards on top of the 10 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 15 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 15 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4325,7 +4451,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>The Next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
-<li>The Following Player Must <a href="#glossary:draw">Draw</span></strong></a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li>The Following Player Must <a href="#glossary:draw">Draw</a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4336,8 +4462,10 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +10"</strong>.</li>
-<li>Also Compatible with Skip Action Class Cards after the <a href="#glossary:draw">Draw Effect</span></strong></a> is Resolved.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4348,7 +4476,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +10"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +10.</li>
 </ul>
 </div>
 </li> 
@@ -4357,7 +4485,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4368,8 +4496,8 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 5 Cards on top of the 10 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 15 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 15 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 15 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -4404,7 +4532,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</span></strong></a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
+<li><a href="#glossary:targeted">Target</a> Any Player at the Table and They Must <a href="#glossary:draw">Draw</a> 10 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4415,8 +4543,10 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <strong>"Chaos Draw +10"</strong>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with any other Specific Targeted Chaos <a href="#glossary:draw">Draw</span></strong></a> Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4427,7 +4557,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a <strong>"Chaos Draw +10"</strong>.</li>
+<li>The Card in Play is a Blue 2. The User Cannot possess any Blue or any Coloured 2 to legally play a Chaos Draw +10.</li>
 </ul>
 </div>
 </li> 
@@ -4436,7 +4566,7 @@ type: "cards"
 <div class="challenge-box">
 <strong>CHALLENGE NOTES:</strong>
 <ol>
-<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</span></strong></a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
+<li>You May Challenge a Player when You think they have charged You <a href="#glossary:draw">Draw</a> +10 while having a matching Coloured Card [excluding <a href="#glossary:respond-in-kind">Responding in Kind</a>].
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -4447,14 +4577,15 @@ type: "cards"
 <li>The Challenged Player Must now show You Their entire Hand privately.</li>
 <li>Once a Challenge is issued, the Player in the wrong will be charged an additional 5 Cards on top of the 10 Cards originally needed to be <a href="#glossary:draw">Drawn</a>:
 <ol type="a">
-<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</span></strong></a> a total of 16 Cards instead of the Challenger.</li>
-<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</span></strong></a> a total of 16 Cards.</li>
+<li>If the User was guilty [i.e.: they played it while possessing a matching Coloured Card], they Must <a href="#glossary:draw">Draw</a> a total of 16 Cards instead of the Challenger.</li>
+<li>If the User was innocent [i.e.: they played it without possessing a matching Coloured Card], the Challenger Must <a href="#glossary:draw">Draw</a> a total of 16 Cards.</li>
 </ol>
 </li>
 </ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+</div>
 </div>
 </div>
 </div>
@@ -4483,8 +4614,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 4 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li><a href="#glossary:draw">Draw</a> 4 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4495,7 +4626,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4528,8 +4659,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 4 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Choose a Player to <a href="#glossary:draw">Draw</a> 4 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4540,7 +4671,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4572,7 +4703,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>The Revealer of this Card Must Collect all Ancient Stone Class Chaos Cards in play, Shuffle and <a href="#glossary:deal">Re-Deal</a> them according to Their Setup Rules but Must maintain Turn Order.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="note-box">
@@ -4620,7 +4751,7 @@ type: "cards"
 <li>All other Players: If You possess an Ancient Stone, You Must respond by Slapping the Table to protect Yourself.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -4631,7 +4762,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by Its Own Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by Its Own Effect.</li>
 </ul>
 </div>
 <div class="note-box">
@@ -4667,18 +4798,24 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Activate on Another Player's Turn to use this Card's Effect [but not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose One:
 <ol type="a">
 <li>Anti-Fun's Effect:
 <ol type="i">
-<li>On another Player’s Turn, when they place Their last Card to win, play this Card to Counter That Player's Win and force them to <a href="#glossary:deal">Deal</a> 5 New Cards; ending Their Turn.</li>
+<div class="discards-box">
+<ul>
+<li>Activate on Another Player's Turn to use this Card's Effect.</li>
+</ul>
+</div>
+<li>On another Player’s Turn, when they place Their last Card to win, play this Card to Counter That Player's Win and force them to Deal 5 New Cards; ending Their Turn.</li>
+<div class="discards-box">
+<ul>
+<li>Play Order Continues Normally.</li>
+<li>Choose a Colour to Continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -4686,21 +4823,15 @@ type: "cards"
 </li>
 </ol>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play Order Continues Normally.</li>
-<li>Choose a Colour to Continue.</li>
-</ul>
-</div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can be Pre-Emptively <a href="#glossary:counter">Countered</span></strong></a>, Officially, if <a href="#crazy-8s-nou">NOU</a> is Played Last.</li>
+<li>This can be Pre-Emptively Countered, Officially, if <a href="#crazy-8s-nou">NOU</a> is Played Last.</li>
 <li>But, there might be other, unofficial ways around it…</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -4741,7 +4872,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4786,7 +4917,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4830,7 +4961,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4875,7 +5006,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4920,7 +5051,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4972,7 +5103,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5016,7 +5147,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5060,7 +5191,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5104,7 +5235,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5148,7 +5279,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5192,7 +5323,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5242,7 +5373,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:draw">Draw</span></strong></a> a Card for each Card you Cannot Discard.</li>
+<li><a href="#glossary:draw">Draw</a> a Card for each Card you Cannot Discard.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5281,18 +5412,18 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>Certain Chaos Cards have Their own 2 Player Game Note, and these Must be followed while only 2 Players are left due to being Removed from the Game [Example: <strong>"Reverse"</strong>, <strong>"Chaos Draw +4 Skip"</strong>, <strong>"Slap"</strong>, etc].</li>
+<li>Certain Chaos Cards have Their own 2 Player Game Note, and these Must be followed while only 2 Players are left due to being Removed from the Game [Example: <a href="#crazy-8s-reverse">Reverse</a>, <a href="#crazy-8s-chaos-draw-4-skip">Chaos Draw +4 Skip</a>, <a href="#crazy-8s-slap">Slap</a>, etc].</li>
 </ul>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by Bodyguard’s Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by Bodyguard’s Effect.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol start="2">
-<li>Only if You <a href="#glossary:counter">Countered</span></strong></a> it, continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Only if You <a href="#glossary:counter">Countered</a> it, continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -5321,28 +5452,31 @@ type: "cards"
 <img src="/assets/images/cards/01-core-extension-badge-collector.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards to use this Card's Effect [not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
-<li>Choose one:
+<li>Choose One:
 <ol type="a">
 <li>Badge Collector's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>Discard a Minimum of 3 Differently Coloured Cards, no Maximum [one for any of the Coloured Sets].</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
-</div>
 <div class="discards-box">
 <ul>
-<li>Then place this Card on top of the Discards.</li>
 <li>Choose a Colour to Continue.</li>
 </ul>
 </div>
@@ -5368,19 +5502,24 @@ type: "cards"
 <img src="/assets/images/cards/01-core-extension-black-hole.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards to use this Card's Effect [not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>Black Hole's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>All Players in Play Order Discard all Their Hand Cards.</li>
 <li>Then the User DEALS 5 Cards to Each Player.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -5390,7 +5529,6 @@ type: "cards"
 </div>
 <div class="discards-box">
 <ul>
-<li>Then place this Card on top of the Discards.</li>
 <li>Choose a Colour to Continue.</li>
 </ul>
 </div>
@@ -5415,20 +5553,33 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-black-knight.png">
 </div>
 </div>
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
-<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership], resolve the Effects and then return it to Your Hand.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>Black Knight's Usurper Effect:
 <ol type="i">
-<li>Choose any 2 Players to Swap Hands with [including Yourself].</li>
+<div class="discards-box">
+<strong>ACTIVATION NOTES:</strong>
+<ul>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership] and resolve it's Effects.</li>
+</ul>
+</div>
+<li>Choose any 2 Players to Swap Hands with [including Yourself].
+<div class=note-box>
+<strong>NOTES:</strong>
+<ul>
+<li>The User maintains ownership of Black Knight.</li>
+</ul>
+</div>
+</li>
+<div class="discards-box">
+<ul>
+<li>Return this Card to Your Hand.</li>
+</ul>
+</div>
+<li>Then continue Your Turn as normal.</li>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -5436,28 +5587,17 @@ type: "cards"
 </li>
 </ol>
 </div>
-<div class=note-box>
-<strong>NOTES:</strong>
-<ul>
-<li>The User maintains ownership of Black Knight.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol type="1" start="2">
-<li>Then continue Your Turn as normal.</li>
-</ol>
-</div>
 <div class=restriction-box>
 <strong>UNIQUE RESTRICTION NOTES:</strong>
 <ul>
-<li>This Effect Cannot affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
+<li>This Effect Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
 </ul>
 </div>
 <div class=restriction-box>
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Except by King's Knight's Effect.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect.</li>
 <li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
 <li>You Cannot Go Out with this Card Effect.</li>
@@ -5494,8 +5634,8 @@ type: "cards"
 <ol>
 <li>Choose one:
 <ol type="a">
-<li>When You are Self Targeted by an Assassin, play this Card to save Yourself.</li>
-<li>If another Player is Self Targeted by an Assassin on Their Turn [before they are Removed From the Game], You Can:
+<li>When You are Self Targeted by an <a href="#crazy-8s-assassin">Assassin</a>, play this Card to save Yourself.</li>
+<li>If another Player is Self Targeted by an <a href="#crazy-8s-assassin">Assassin</a> on Their Turn [before they are Removed From the Game], You Can:
 <ol type="i">
 <li>Offer Bodyguard as a private 1:1 trade to save Their life [if they have something to pay You with…].</li>
 <li>Be a hero and give it to them for free!</li>
@@ -5516,7 +5656,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>If You <a href="#glossary:draw">Draw</span></strong></a> Bodyguard and reveal an Assassin Trap Class Chaos Card in doing so, You May immediately Play it. This is a rare exception to the Pick Up/Put Down Rule for Chaos Cards [See: <a href="/01-a-crazy-8s-game-rulebook#pick-up-put-down" class="matrix-link">Crazy 8's Game Rulebook: How To Play: Rule 3: Note & Restriction]</a>.</li>
+<li>If You <a href="#glossary:draw">Draw</a> Bodyguard and reveal an <a href="#crazy-8s-assassin">Assassin</a> Trap Class Chaos Card in doing so, You May immediately Play it. This is a rare exception to the Pick Up/Put Down Rule for Chaos Cards [See: <a href="/01-a-crazy-8s-game-rulebook#pick-up-put-down" class="matrix-link">Crazy 8's Game Rulebook: How To Play: Rule 3: Note & Restriction]</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -5561,13 +5701,13 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: Black Hole, Discard Chaos Cards] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol start="3">
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -5595,7 +5735,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
 </ul>
 </div>
@@ -5605,7 +5744,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When played, it Copies the Previous Card played [be that a <strong>"Chaos Draw +4"</strong>, another Chaos Card or simply a Coloured Number or Action Class Card] as well as any Effects that Card might have.</li>
+<li>When played, it Copies the Previous Card played [be that a <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a>, another Chaos Card or simply a Coloured Number or Action Class Card] as well as any Effects that Card might have.</li>
 <li>Follow the rules for the previous Card.</li>
 </ol>
 </div>
@@ -5618,11 +5757,17 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>When copying another Clone Chaos Card, redirect to the first non-Clone Chaos Card on the Discards. Can even copy the Genetic Manipulation and ,Reverse Stun, Stun and Steal Turn Chaos Cards.</li>
+<li>When copying another Clone Chaos Card, redirect to the first non-Clone Chaos Card on the Discards.</li>
+<li>Can even copy the <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a> Chaos Cards by:
+<ul>
+<li>Either Copying one that's been Deactivated and has been placed on the Discards</li>
+<li>Or by Stacking Clone on top of one of them in front of another Player.</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -5656,7 +5801,7 @@ type: "cards"
 <li><strong>USER:</strong> <a href="#glossary:draw">Draws</a> 5 Cards.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if Required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if Required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -5667,7 +5812,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5694,7 +5839,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>When revealed, place in front of You.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="note-box">
@@ -5702,7 +5847,7 @@ type: "cards"
 <ul>
 <li>These Cards Cannot be Reshuffled back into the Deck.</li>
 <li>These Cards Cannot be Swapped, Traded or Discarded.</li>
-<li>These Cards do NOT count towards Your Hand Cards or <a href="#glossary:draw">Draw Effect</span></strong></a> Amount.</li>
+<li>These Cards do NOT count towards Your Hand Cards or <a href="#glossary:draw">Draw Effect</a> Amount.</li>
 <li>These Cards are Permanent for that game.</li>
 <li>These Cards do NOT have any Effects except the Special Victory Conditions.</li>
 </ul>
@@ -5755,7 +5900,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be Your last Card.</li>
 </ul>
 </div>
@@ -5784,9 +5929,9 @@ type: "cards"
 <ol type="1">
 <li>Choose one:
 <ol type="a">
-<li>Cancel the Activation of any Contagion Expansion Trap Class Chaos Card and Remove it from the Game.</li>
-<li>Negate the <a href="#glossary:draw">Draw Effect</span></strong></a> charged against You [<a href="#glossary:stackable">Stacked</a> or otherwise].</li>
-<li>On any <a href="#glossary:playable-turn">Playable Turn</span></strong></a>, You May surrender Cure by Shuffling it into the Deck instead of playing a Card.</li>
+<li>Cancel the Activation of any <a href="#cards:crazy-8s-stinger,crazy-8s-venom,crazy-8s-poison,crazy-8s-toxin,crazy-8s-acid,crazy-8s-plague">Bio-Hazard</a>, <a href="#cards:crazy-8s-stinger-st,crazy-8s-venom-st,crazy-8s-poison-st,crazy-8s-toxin-st,crazy-8s-acid-st,crazy-8s-plague-st">Patient Zero</a> or <a href="#cards:crazy-8s-virus,crazy-8s-pathogen,crazy-8s-outbreak,crazy-8s-epidemic,crazy-8s-contagion,crazy-8s-pandemic">Pandemic</a> Expansion Trap Class Chaos Card and Remove it from the Game.</li>
+<li>Negate the <a href="#glossary:draw">Draw Effect</a> charged against You [<a href="#glossary:stackable">Stacked</a> or otherwise].</li>
+<li>On any <a href="#glossary:playable-turn">Playable Turn</a>, You May surrender Cure by Shuffling it into the Deck instead of playing a Card.</li>
 </ol>
 </li>
 </ol>
@@ -5827,7 +5972,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Acid [Orange] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -5870,7 +6015,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Amethyst [Light Purple] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -5905,18 +6050,24 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-discard-colour.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards to use this Card's Effect [not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
 <li>Choose one:
 <ol type="a">
 <li>Discard Colour's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>Name a Colour used in the game; all Players in Play Order Discard every Card in Their Hand they have of that Colour.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+<li>Choose a Colour to continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -5924,14 +6075,8 @@ type: "cards"
 </li>
 </ol>
 </div>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -5952,18 +6097,24 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-discard-chaos-cards.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
 <li>Choose one:
 <ol type="a">
 <li>Discard Chaos Card's Effect:
 <ol type="i">
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
 <li>All Players in Turn Order Discard every Chaos Card in Their Hand.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+<li>Choose a Colour to continue.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -5971,14 +6122,8 @@ type: "cards"
 </li>
 </ol>
 </div>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -6007,7 +6152,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Diamond [Light Blue] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6050,7 +6195,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Emerald [Light Green] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6093,7 +6238,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Oak [Light Brown] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6136,7 +6281,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Poison [Dark Purple] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6179,7 +6324,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Redwood [Dark Brown] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6222,7 +6367,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Rose [<s>Light Red</s> Pink] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6265,7 +6410,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Plague [Dark Blue] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6308,7 +6453,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Stinger [Yellow] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6351,7 +6496,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Stone [Grey] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6394,7 +6539,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Toxin [Dark Green] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6437,7 +6582,7 @@ type: "cards"
 <div class="rules-box">
 <ol>
 <li>All Players in Turn Order Discard all Venom [Red] Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6606,7 +6751,7 @@ type: "cards"
 <ol>
 <li>Choose a Number from 0-9.</li>
 <li>In Play Order, all Players Discard all Coloured Cards that match that Number.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6650,7 +6795,7 @@ type: "cards"
 <ol>
 <li>All Players with more than 3 cards in Their Hand now Discard until they have 3 cards in Their Hand.</li>
 <li>All Players with Less Than 3 Cards in Their Hand now <a href="#glossary:deal">Deal</a> to themselves until they have 3 Cards in Their Hand.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6694,8 +6839,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>In Turn Order all Players <a href="#glossary:draw">Draw</span></strong></a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>In Turn Order all Players <a href="#glossary:draw">Draw</a> 3 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6706,7 +6851,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -6745,7 +6890,7 @@ type: "cards"
 </ul>
 </div>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="return-link-wrapper">
@@ -6775,10 +6920,10 @@ type: "cards"
 <li>All Players in Play Order Must guess the Colour of the next face-down Card [e.g.: any of the Coloured Sets in the Game such as Steel, Poison, Venom, Carbon, Stinger, Toxin or even Chaos (including Trap Class) ].
 <ol type="a">
 <li>If anyone guesses correctly, they Can now Discard 1 Card.</li>
-<li>If anyone guesses incorrectly, they Must <a href="#glossary:draw">Draw</span></strong></a> 1 Card.</li>
+<li>If anyone guesses incorrectly, they Must <a href="#glossary:draw">Draw</a> 1 Card.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -6798,11 +6943,11 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">GENETIC MANIPULATION [x2]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
+<li><strong><span style="color: #3b82f6;">Core Extension</span></strong></li>
+<li><strong><span style="color: #3b82f6;">Normal Class</span></strong></li>
+<li><strong><span style="color: #3b82f6;">Unknown Targeting</span></strong></li>
+<li><strong><span style="color: #3b82f6;">Stackable</span></strong></li>
+<li><strong><span style="color: #3b82f6;">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -6813,11 +6958,11 @@ type: "cards"
 <ol>
 <li>Before activating Genetic Manipulation, <a href="#glossary:deal">Deal</a> X amount of Cards to Yourself, depending on the relevant Game Expansion:
 <ul>
-<li><strong>1 Card:</strong> Core Game or Core Extension.</li>
-<li><strong>2 Cards:</strong> Apocalypse Expansion [Chaos Draw +2 & +3].</li>
-<li><strong>3 Cards:</strong> Warzone Expansion [Chaos Draw +2, +3 & +4 Specific Targeted].</li>
-<li><strong>4 Cards:</strong> Devastation Expansion [Chaos draw +5 & +10].</li>
-<li><strong>5 Cards:</strong> Catastrophe Expansion [Chaos Draw +5 & +10 Specific Targeted].</li>
+<li><strong><span style="color: #3b82f6;">1 Card:</span></strong> Core Game or Core Extension.</li>
+<li><strong><span style="color: #3b82f6;">2 Cards:</span></strong> Apocalypse Expansion [<a href="#cards:chaos-draw-2,chaos-draw-2-reverse,chaos-draw-2-skip">Chaos Draw +2</a> & <a href="#cards:crazy-8s-chaos-draw-3,crazy-8s-chaos-draw-3-reverse,crazy-8s-chaos-draw-3-skip">Chaos Draw +3</a>].</li>
+<li><strong><span style="color: #3b82f6;">3 Cards:</span></strong> Warzone Expansion [<a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +2 Specific Targeted</a>, <a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +3 Specific Targeted</a> & <a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +4 Specific Targeted</a>].</li>
+<li><strong><span style="color: #3b82f6;">4 Cards:</span></strong> Devastation Expansion [<a href="#crazy-8s-chaos-draw-5">Chaos Draw +5</a> & <a href="#crazy-8s-chaos-draw-10">Chaos Draw +10</a>].</li>
+<li><strong><span style="color: var(--color-card-class);">5 Cards:</span></strong> Catastrophe Expansion [<a href="#crazy-8s-chaos-draw-5-specific-targeted">Chaos Draw +5</a> & <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a>].</li>
 </ul>
 </li>
 <li>Following the Chaos Card Definitions that are outlined in this Soloverse Rulebook, Genetic Manipulation becomes the Chaos Card You named, for this Turn only.</li>
@@ -6842,7 +6987,7 @@ type: "cards"
 <div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Genetic Manipulation’s Effect Can be copied with Clone.</li>
+<li>Genetic Manipulation’s Effect Can be copied with <a href="#crazy-8s-clone">Clone</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -6872,20 +7017,26 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-jacks-knight.png">
 </div>
 </div>
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
-<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership], resolve the Effects and then return it to Your Hand.</li>
-</ul>
-</div>
 <div class="rules-box">
-<ol>
+<ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>Jack Knight's Kingdom Credit Effect:
 <ol type="i">
+<div class="discards-box">
+<strong>ACTIVATION NOTES:</strong>
+<ul>
+<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership] and resolve it's Effects.</li>
+</ul>
+</div>
 <li>Play up to 3 playable Coloured Cards this Turn, one after the other [all Cards Must follow the Rules set out in this Soloverse Rulebook].</li>
+<div class="discards-box">
+<ul>
+<li>Return this Card to Your Hand.</li>
+</ul>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -6900,9 +7051,9 @@ type: "cards"
 <div class=example-box>
 <strong>EXAMPLES:</strong>
 <ul>
-<li>The Previous Player plays a Blue 4, so You Reveal Jack’s Knight to Play a Red 4, then a Red Reverse.</li>
-<li>You are charged <a href="#glossary:draw">Draw</span></strong></a> +2, You reveal Jack’s Knight to play 2 additional Draw +2s.</li>
-<li>The previous Player received a Skip, now Your Turn, You Can reveal Jack’s Knight to play 3 additional Skips forcing the next 3 Players to MISS THEIR TURNS.</li>
+<li>The Previous Player plays a Blue 4, so You Reveal Jack’s Knight to Play a Green 4, a Red 4, then a Red <a href="#crazy-8s-reverse">Reverse</a>.</li>
+<li>You are charged <a href="#crazy-8s-draw-2">Draw +2</a>, You reveal Jack’s Knight to play 3 additional <a href="#crazy-8s-draw-2">Draw +2</a>s.</li>
+<li>The previous Player received a <a href="#crazy-8s-skip">Skip</a>, now Your Turn, You Can reveal Jack’s Knight to play 3 additional <a href="#crazy-8s-skip">Skips</a> forcing the next 3 Players to <a href="glossary:miss-their-turn">Miss Their Turn</a>.</li> 
 </ul>
 </div>
 </li>
@@ -6937,21 +7088,26 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-counter-lv4-kings-knight.png">
 </div>
 </div>
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You start a Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:counter">Counter Effect</span></strong></a>.</li>
-<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership], resolve the Effects and then return it to Your Hand.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>King's Knight's Diplomatic Immunity Effect:
 <ol type="i">
+<div class="discards-box">
+<strong>ACTIVATION NOTES:</strong>
+<ul>
+<li>Activate before You start a Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:draw">Draw</a> or <a href="#glossary:counter">Counter Effect</a>.</li>
+<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership], resolve it's Effects.</li>
+</ul>
+</div>
 <li><strong><a href="#glossary:targeted">Next, Specific ir Counter Targeted</a>:</strong> Reveal this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
 <li><strong><a href="#glossary:targeted">Group Targeted</a>:</strong> Reveal this Card to be shielded from the Effects.</li>
+<div class="discards-box">
+<ul>
+<li>Return this Card to Your Hand.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -6962,26 +7118,26 @@ type: "cards"
 <div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be used against all <a href="#glossary:draw">Draw Effect</span></strong></a> Cards, regardless of if it’s an Action Class Card [e.g.: Draw +2] or Chaos Card [e.g.: Slap, United We Fall].</li>
+<li>Can be used against all <a href="#glossary:draw">Draw Effect</a> Cards, regardless of if it’s an Action Class Card [e.g.: <a href="#crazy-8s-draw-2">"Coloured" Draw +2</a>] or Chaos Card [e.g.: <a href="#crazy-8s-slap">Slap</a>, <a href="#crazy-8s-united-we-fall">United We Fall</a>].</li>
 </ul>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>Being the Highest-Level Counter Class Chaos Card [Lv4], the next Player Cannot use another Counter Class Chaos Card [such as Nou] against King’s Knight.</li>
+<li>Being the Highest-Level Counter Class Chaos Card [Lv4], the next Player Cannot use another Counter Class Chaos Card [such as <a href="#crazy-8s-nou">Nou</a>] against King’s Knight.</li>
 <li>However, the next Player Can still <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ul>
 </div>
 <div class=restriction-box>
 <strong>UNIQUE RESTRICTION NOTES:</strong>
 <ul>
-<li>King’s Knight Cannot <a href="#glossary:counter">Counter</span></strong></a> <a href="#glossary:deal">Deal</a> Effects.</li>
+<li>King’s Knight Cannot <a href="#glossary:counter">Counter</a> <a href="#glossary:deal">Deal</a> Effects.</li>
 <li>You Can only use King’s Knight’s Diplomatic Immunity Effect once per <a href="#glossary:draw">Drawing</a> <a href="#glossary:stackable">Stack</a>.</li>
-<li>King’s Knight’s Diplomatic Immunity Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</span></strong></a> again for the current <a href="#glossary:draw">Draw</span></strong></a> <a href="#glossary:stackable">Stack</a>.
+<li>King’s Knight’s Diplomatic Immunity Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</a> again for the current <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a>.
 <div class="advanced-box">
 <strong>LAST RESORT MEASURE EXCEPTION:</strong>
 <ul>
-<li>You May still Play Queen's Knight's Effect this <a href="#glossary:draw">Draw</span></strong></a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
+<li>You May still Play <a href="#crazy-8s-queens-knight">Queen's Knight's</a> Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
 </ul>
 </div>
 </li>
@@ -6991,7 +7147,7 @@ type: "cards"
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
 <li>You Cannot Go Out with this Card Effect.</li>
@@ -7021,7 +7177,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>When revealed, Stop <a href="#glossary:draw">Drawing</a> Cards immediately [regardless of how many You were required to <a href="#glossary:draw">Draw</span></strong></a>].</li>
+<li>When revealed, Stop <a href="#glossary:draw">Drawing</a> Cards immediately [regardless of how many You were required to <a href="#glossary:draw">Draw</a>].</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7073,8 +7229,8 @@ type: "cards"
 <div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Cannot <a href="#glossary:counter">Counter</span></strong></a> Anti-Fun if played as Your Last Card.</li>
-<li>Can <a href="#glossary:counter">Counter</span></strong></a> Nou.</li>
+<li>Cannot <a href="#glossary:counter">Counter</a> <a href="#anti-fun">Anti-Fun<\a> if played as Your Last Card.</li>
+<li>Can <a href="#glossary:counter">Counter</a> <a href="#crazy-8s-nou">Nou</a>.</li>
 </ul>
 </div>
 <div class=restriction-box>
@@ -7109,43 +7265,36 @@ type: "cards"
 <ol type="a">
 <li>NOU's Effect:
 <ol type="i">
-<li><strong><a href="#glossary:targeted">Next, Specific ir Counter Targeted</a>:</strong> Play this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
-<li><strong><a href="#glossary:targeted">Group Targeted</a>:</strong> Reveal this Card to be shielded from the Effects.</li>
-</ol>
-</li>
-<li>Or simply Play as a <a href="#crazy-8s-pure-chaos">Pure Chaos Card</a> [any Type].
-<div class="tip-box">
-<strong>TIP:</strong>
-<ul>
-<li>Play this Card Last as a Pure Chaos Card [Any Type] to perform an Official Undefeatable Victory!</li>
-</ul>
-</div>
-</li>
-</ol>
-</li>
-</ol>
-</div>
+<li><strong><span style="color: #3b82f6;">NEXT, SPECIFIC OR COUNTER TARGETED:</span></strong> Play this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
 <div class="discards-box">
 <ul>
-<li>Reverse play from the Chaos Card’s User.</li>
 <li>Choose a Colour to continue.</li>
 </ul>
 </div>
-<div class=compatibility-box>
+<li><strong><span style="color: #3b82f6;">GROUP TARGETED:</span></strong> Reveal this Card to be shielded from the Effects.</li>
+</ol>
+</li>
+<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.
+<div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can <a href="#glossary:counter">Counter</span></strong></a> Anti-Fun if played as Your Last Card.</li>
+<li>Play this Card Last as a <a href="#crazy-8s-pure-chaos">Pure Chaos Card</a> to pre-emptively <a href="#glossary:counter">Counter</a> <a href="#crazy-8s-anti-fun"><a href="#anti-fun">Anti-Fun<\a></a> and perform an Official Undefeatable Victory!</li>
 </ul>
+</div>
+</li>
+</ol>
+</li>
+</ol>
 </div>
 <div class=restriction-box>
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot <a href="#glossary:counter">Counter</span></strong></a> Not Me.</li>
-<li>NOT compatible with Action Class Cards [such as Draw +2s].</li>
+<li>Cannot Counter <a href="#crazy-8s-not-me">Not Me</a>.</li>
+<li>NOT compatible with Action Class Cards [such as <a href="#crazy-8s-draw-2">Draw +2s</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -7181,7 +7330,7 @@ type: "cards"
 <li><strong>BESIDE THOSE:</strong> <a href="#glossary:draw">Draws</a> 1 Card.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if Required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if Required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7192,7 +7341,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7233,7 +7382,7 @@ type: "cards"
 <li><strong>BESIDE THOSE:</strong> <a href="#glossary:draw">Draws</a> 1 Card.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if Required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if Required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7244,7 +7393,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7283,7 +7432,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be Your last Card.</li>
 </ul>
 </div>
@@ -7318,8 +7467,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>In Turn Order all Players <a href="#glossary:draw">Draw</span></strong></a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>In Turn Order all Players <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7330,7 +7479,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7369,7 +7518,7 @@ type: "cards"
 <li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:draw">Draws</a> 2 Cards.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if Required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if Required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7380,7 +7529,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7410,11 +7559,11 @@ type: "cards"
 <ol type="1">
 <li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
 <ol type="i">
-<li><strong>USER:</strong> Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 0 Cards.</li>
+<li><strong>USER:</strong> Choose a Player to <a href="#glossary:draw">Draw</a> 0 Cards.</li>
 <li><strong>EITHER SIDE OF THE CHOSEN PLAYER:</strong> <a href="#glossary:draw">Draws</a> 2 Cards.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if Required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if Required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7425,7 +7574,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7453,8 +7602,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li><a href="#glossary:draw">Draw</a> 3 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7492,8 +7641,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li><a href="#glossary:draw">Draw</a> 3 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7504,7 +7653,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7532,8 +7681,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Choose a Player to <a href="#glossary:draw">Draw</a> 3 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -7544,7 +7693,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7582,7 +7731,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7764,30 +7913,37 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-queens-knight.png">
 </div>
 </div>
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a> while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:draw">Draw Effect</span></strong></a>.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>Queen's Knight's Death Effect:
 <ol type="i">
+<div class="discards-box">
+<strong>ACTIVATION NOTES:</strong>
+<ul>
+<li>Activate before You start a Non-Playable Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:draw">Draw Effect</a>.</li>
+</ul>
+</div>
 <li>Discard any Chaos Card in Your Hand.</li>
-<li>That Card now becomes a “Legally <a href="#glossary:stackable">Stackable</a>” <strong>"Chaos Draw +10 Specific Targeted"</strong> Card, continuing the <a href="#glossary:draw">Draw</span></strong></a> <a href="#glossary:stackable">Stack</a> in Play.</li>
-<li>Follow the Rules for the <strong>"Chaos Draw +10 Specific Targeted"</strong> Card.</li>
+<li>That Card now becomes a “Legally <a href="#glossary:stackable">Stackable</a>” <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted"</a> Card, continuing the <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> in Play.</li>
+<li>Follow the Rules for the <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card.</li>
 </ol>
 </li>
 <li>Queen's Knight's Taxes Effect:
 <ol type="i">
+<div class="discards-box">
+<strong>ACTIVATION NOTES:</strong>
+<ul>
+<li>Activate before You start a Non-Playable Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:draw">Draw Effect</a>.</li>
+</ul>
+</div>
 <li>Discard any Coloured Card in Your Hand.</li>
-<li>That Card now becomes the Previous <a href="#glossary:draw">Draw Effect</span></strong></a> Card on the Discards.</li>
+<li>That Card now becomes the Previous <a href="#glossary:draw">Draw Effect</a> Card on the Discards.</li>
 <li>Follow the Rules for the Previous Card.</li>
 </ol>
 </li>
+<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -7802,11 +7958,11 @@ type: "cards"
 <strong>UNIQUE RESTRICTION NOTES:</strong>
 <ul>
 <li>You Can only use either of Queen’s Knight’s Death or Taxes Effects once per <a href="#glossary:draw">Drawing</a> <a href="#glossary:stackable">Stack</a> [regardless of which was used].</li>
-<li>Queen’s Knight’s Death & Taxes Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</span></strong></a> again for the current <a href="#glossary:draw">Draw</span></strong></a> <a href="#glossary:stackable">Stack</a>.
+<li>Queen’s Knight’s Death & Taxes Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</a> again for the current <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a>.
 <div class="advanced-box">
 <strong>LAST RESORT MEASURE EXCEPTION:</strong>
 <ul>
-<li>You May still Play King's Knight's Effect this <a href="#glossary:draw">Draw</span></strong></a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
+<li>You May still Play <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
 </ul>
 </div>
 </li>
@@ -7816,7 +7972,7 @@ type: "cards"
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Except by King's Knight's Effect.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect.</li>
 <li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
 <li>You Cannot Go Out with this Card Effect.</li>
@@ -7852,14 +8008,14 @@ type: "cards"
 </div>
 <div class="discards-box">
 <ul>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
-<li>Shuffle Mercy back into the Deck.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
+<li>Shuffle Resurrection back into the Deck.</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -7883,60 +8039,64 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-reverse-stun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play in front of the Player You are <a href="#glossary:targeted">Targeting</a>.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:targeted">Target</a> any Player.
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-reverse-stun">Super Stun</a>, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted Player</a>.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, This Card Deactivates and the Direction of Play Reverses away from the <a href="#glossary:targeted">Targeted Player</a>.</li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, They <a href="#glossary:miss-their-turn">Miss Their Turn</a> and the Direction of Play will instantly Reverse.
 <div class="discards-box">
 <ul>
-<li>After the Direction of Play Reverses away from the <a href="#glossary:targeted">Targeted Player</a> due to this Card’s Effect, place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted Player</a> chooses a Colour to continue.</li>
+<li>Place this Card on top of the Discards.</li>
+<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
 </ul>
+</div>
+</li>
+<li>Play continues from the previous Player.</li>
+</ol>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-stun">Stun</a>, <a href="#crazy-8s-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/games/01-b-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-stun">Stun</a>, <a href="#crazy-8s-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted Player</a> has a Skip or <a href="#glossary:draw">Draw Effect</span></strong></a> Card used on them before Reverse Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Reverse Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once Resolved, and a Colour is Chosen, the Next Player May Play any Coloured Reverse Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-reverse">Reverse Card</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li><a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
+<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</span></strong></a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</span></strong></a> by continuing the <a href="#glossary:stackable">Stack</a>, but Cannot use Counter Class Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -7970,7 +8130,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be used as a Pure Chaos Card.</li>
 <li>Cannot be Your last Card.</li>
 </ul>
@@ -8015,7 +8175,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol start="3">
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8054,7 +8214,7 @@ type: "cards"
 <li>Choose one:
 <ol type="a">
 <li>Recover any Chaos Card from the Discards.</li>
-<li>Alternatively, “Revive” the Recycle Chaos Card.</li>
+<li>Alternatively, “Revive” the <a href="#recycle">Recycle Setup Card</a..</li>
 </ol>
 </li>
 </ol>
@@ -8067,7 +8227,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be used as a Pure Chaos Card.</li>
 </ul>
 </div>
@@ -8100,11 +8260,11 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Physically Slap the table and Yell: "Quick, Slap the Table!" [Just as You would do for the Snap Chaos Card].
+<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#crazy-8s-snap">Snap</a> Chaos Card].
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
-<li>Telling others to Slap the Table is required to make both the Slap & Snap Chaos Cards work interchangably.</li>
+<li>Telling others to "Slap the Table!" is required to make both the Slap & <a href="#crazy-8s-snap">Snap</a> Chaos Cards work interchangably.</li>
 </ul>
 </div>
 </li>
@@ -8119,7 +8279,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be used as a Pure Chaos Card.</li>
 </ul>
 </div>
@@ -8152,17 +8312,17 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Physically Slap the table and Yell: "Quick, Slap the Table!" [Just as You would do for the Slap Chaos Card].
+<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#crazy-8s-slap">Slap</a> Chaos Card].
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
-<li>Telling others to Slap the Table is required to make both the Slap & Snap Chaos Cards work interchangably.</li>
+<li>Telling others to "Slap the Table!" is required to make both the <a href="#crazy-8s-slap">Slap</a> & Snap Chaos Cards work interchangably.</li>
 </ul>
 </div>
 <ol type="a">
-<li>If ANY other Player Slaps the table as well, they Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards each.</li>
-<li>If ALL other Players Slap the table, they Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards each instead.</li>
-<li>If NO other Player Slaps the table, the User Must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards.</li>
+<li>If ANY other Player Slaps the table as well, they Must <a href="#glossary:draw">Draw</a> 2 Cards each.</li>
+<li>If ALL other Players Slap the table, they Must <a href="#glossary:draw">Draw</a> 3 Cards each instead.</li>
+<li>If NO other Player Slaps the table, the User Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
 </ol>
 </li>
 </ol>
@@ -8175,7 +8335,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be used as a Pure Chaos Card.</li>
 </ul>
 </div>
@@ -8220,17 +8380,17 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by Its Own Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by Its Own Effect.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ul>
-<li>Only if You <a href="#glossary:counter">Countered</span></strong></a> it, continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Only if You <a href="#glossary:counter">Countered</a> it, continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ul>
 </div>
 <div class="discards-box">
 <ul>
-<li>If You <a href="#glossary:counter">Countered</span></strong></a> it, Shuffle Reality Bomb back into the Deck.</li>
+<li>If You <a href="#glossary:counter">Countered</a> it, Shuffle Reality Bomb back into the Deck.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8258,7 +8418,7 @@ type: "cards"
 <strong>ACTIVATION NOTES:</strong>
 <ul>
 <li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -8282,19 +8442,20 @@ type: "cards"
 <div class="advanced-box">
 <strong>OPTIONAL ADVANCED UNIQUE EFFECT: REPARATION:</strong>
 <ol type="a">
-<li>If You Lose this Card to another Player by any means, You Must <a href="#glossary:draw">Draw</span></strong></a> 1 Card.</li>
+<li>If You Lose this Card to another Player by any means, You Must <a href="#glossary:draw">Draw</a> 1 Card.</li>
 <li>Furthermore, if You gain this Card from another Player by any means [not including <a href="#glossary:draw">Drawing</a> it from the Deck], You Can Discard 1 Card.</li>
 </ol>
 </div>
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
-<li>They Cannot be played as a Pure Chaos Card. They Cannot even be Discarded, by any means [e.g.: Black Hole].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, Paradigm Shift, Double Under, etc…].</li>
+<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
+<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -8313,7 +8474,7 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: Black Hole, Discard Chaos Cards] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
@@ -8342,7 +8503,7 @@ type: "cards"
 <strong>ACTIVATION NOTES:</strong>
 <ul>
 <li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -8366,18 +8527,19 @@ type: "cards"
 <div class="advanced-box">
 <strong>OPTIONAL ADVANCED UNIQUE EFFECT: RETRIBUTION:</strong>
 <ol>
-<li>If You gain this Card from another Player by any means [not including <a href="#glossary:draw">Drawing</a> it from the Deck], You Must <a href="#glossary:draw">Draw</span></strong></a> 3 Cards.</li>
+<li>If You gain this Card from another Player by any means [not including <a href="#glossary:draw">Drawing</a> it from the Deck], You Must <a href="#glossary:draw">Draw</a> 3 Cards.</li>
 </ol>
 </div>
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
-<li>They Cannot be played as a Pure Chaos Card. They Cannot even be Discarded, by any means [e.g.: Black Hole].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, Paradigm Shift, Double Under, etc…].</li>
+<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
+<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -8396,7 +8558,7 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: Black Hole, Discard Chaos Cards] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
@@ -8425,7 +8587,7 @@ type: "cards"
 <strong>ACTIVATION NOTES:</strong>
 <ul>
 <li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</span></strong></a>.</li>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
 </ul>
 </div>
 <div class="rules-box">
@@ -8460,12 +8622,13 @@ type: "cards"
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</span></strong></a>, Including Their Special Victory Condition.</li>
-<li>They Cannot be played as a Pure Chaos Card. They Cannot even be Discarded, by any means [e.g.: Black Hole].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, Paradigm Shift, Double Under, etc…].</li>
+<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
+<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -8484,7 +8647,7 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: Black Hole, Discard Chaos Cards] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
@@ -8528,7 +8691,7 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 <li>Cannot be used as a Pure Chaos Card.</li>
 <li>Cannot be Your last Card.</li>
 </ul>
@@ -8558,8 +8721,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 1 Card.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li><a href="#glossary:draw">Draw</a> 1 Card.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8570,7 +8733,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8603,8 +8766,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 1 Card.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Choose a Player to <a href="#glossary:draw">Draw</a> 1 Card.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8615,7 +8778,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8639,56 +8802,64 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-stun.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play in front of the Player You are <a href="#glossary:targeted">Targeting</a>.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:targeted">Target</a> any Player.
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, Stun and <a href="#crazy-8s-reverse-stun">Super Stun</a>, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted Player</a>.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, Stun and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, This Card Deactivates and the <a href="#glossary:targeted">Targeted Player</a> <a href="#glossary:miss-their-turn">Misses Their Turn</a>.</li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a> and They <a href="#glossary:miss-their-turn">Miss Their Turn</a>.
 <div class="discards-box">
 <ul>
-<li>After the <a href="#glossary:targeted">Targeted Player</a> has <a href="#glossary:miss-their-turn">Missed Their Turn</a> due to this Card’s Effect, place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted Player</a> chooses a Colour to continue.</li>
+<li>Place this Card on top of the Discards.</li>
+<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
 </ul>
 </div>
+</li>
+<li>Play continues from the next Player.</li>
 </ol>
-</div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
-<ul>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</span></strong></a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</span></strong></a> by continuing the <a href="#glossary:stackable">Stack</a>, but Cannot use Counter Class Chaos Cards.</li>
-</ul>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with Reverse Stun, Steal Turn and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/games/01-b-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted Player</a> has a Skip or <a href="#glossary:draw">Draw Effect</span></strong></a> Card used on them before Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once Resolved, and a Colour is Chosen, the Next Player May Play any Coloured Skip Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-skip">Skip</a> Card.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -8705,101 +8876,67 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-super-stun.png">
+<img src="/assets/images/cards/00-core-game-stun.png">
 </div>
 </div>
 <div class="rules-box">
-<ol start="1">
-<li><a href="#glossary:targeted">Target</a> any Player.
+<ol>
+<div class="discards-box">
+<ul>
+<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+</ul>
+</div>
+<li><a href="#glossary:targeted">Specific Target</a> any Player.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and Super Stun, literally Stack them on top of each other in front of the <a href="#glossary:targeted">Targeted Player</a>.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, Deactivate the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</span></strong></a> arrives, this Card deactivates, and You Skip Everyone's Turns between Them and You.</li>
-</ol>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, not only do They <a href="#glossary:miss-their-turn">Miss Their Turn</a> but You now take Your Turn as normal.
 <div class="discards-box">
 <ul>
-<li>After this Card Deactivates, place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted Player</a> chooses a Colour to continue.</li>
+<li>Place this Card on top of the Discards.</li>
+<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
 </ul>
 </div>
-<ol start="3">
-<li>Take Your Turn as normal.</li>
-<li>Play Continues normally from You.</li>
+</li>
+<li>Play continues from You.</li>
 </ol>
-</div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
-<ul>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</span></strong></a> Players Can still <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</span></strong></a> by continuing the <a href="#glossary:stackable">Stack</a>, but Cannot use Counter Class Chaos Cards.</li>
-</ul>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Steal Turn <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with Reverse Stun, Stun and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>. When this happens, the last Card played Must be finalised before the previous one Can be [See: <a href="/00-a-universal-game-notes#important-notes-03" class="matrix-link">Universal Game Notes: Important Notes: Rule 3</a>].
+<li>Not only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted Player</a> has a Skip or <a href="#glossary:draw">Draw Effect</span></strong></a> Card used on them before Stun Can deactivate, they will <a href="#glossary:miss-their-turn">Miss Their Turn</a> again for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-skip">Skip</a> Card.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be played as a Pure Chaos Card.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
+<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
-</div>
-</div>
-</div>
-
-<div id="crazy-8s-toxin">
-<div class="rules-box">
-<div class="card-top-section">
-<div class="rules-box">
-<h4 class="card-title">TOXIN [x1]:</h4>
-<ul>
-<li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
-</ul>
-</div>
-<div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-05-toxin.png">
-</div>
-</div>
-<div class="discards-box">
-<ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 5 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Toxin back into the Deck.</li>
-</ul>
-</div>
-<div class="advanced-box">
-<strong>COUNTERING NOTES:</strong>
-<ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
-</ul>
-</div>
-<div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -8828,8 +8965,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 5 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Choose a Player to <a href="#glossary:draw">Draw</a> 5 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8840,7 +8977,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8867,7 +9004,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>All Players in Play Order <a href="#glossary:draw">Draw</span></strong></a> 2 Cards each.</li>
+<li>All Players in Play Order <a href="#glossary:draw">Draw</a> 2 Cards each.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8879,7 +9016,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8912,7 +9049,7 @@ type: "cards"
 </div>
 <div class="discards-box">
 <ul>
-<li>At the start of the User’s next <a href="#glossary:playable-turn">Playable Turn</span></strong></a>, this Card deactivates and is placed on top of the Discards.</li>
+<li>At the start of the User’s next <a href="#glossary:playable-turn">Playable Turn</a>, this Card deactivates and is placed on top of the Discards.</li>
 <li>Choose a Colour to continue.</li>
 </ul>
 </div>
@@ -8920,7 +9057,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a Pure Chaos Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</span></strong></a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8953,8 +9090,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li><a href="#glossary:draw">Draw</span></strong></a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li><a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -8965,7 +9102,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -8998,8 +9135,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Choose a Player to <a href="#glossary:draw">Draw</span></strong></a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>Choose a Player to <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -9010,7 +9147,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -9044,8 +9181,8 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>In Turn Order all Players <a href="#glossary:draw">Draw</span></strong></a> 1 Card.</li>
-<li>Continue to <a href="#glossary:draw">Draw</span></strong></a> if required.</li>
+<li>In Turn Order all Players <a href="#glossary:draw">Draw</a> 1 Card.</li>
+<li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="discards-box">
@@ -9056,7 +9193,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</span></strong></a> by <a href="#crazy-8s-cure">Cure's</a> Effect..</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -9081,18 +9218,23 @@ type: "cards"
 <img src="/assets/images/cards/01-core-extension-white-hole.png">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards to use this Card's Effect [not if using it as a Pure Chaos Card (any Type) ].</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
 <li>Choose one:
 <ol type="a">
 <li>White Hole's Effect:
 <ol type="i">
-<li>All Players in Play Order secretly choose any Card from the Discards and adds it to Their Hand.</li>
+<div class="discards-box">
+<ul>
+<li>Play to the side of the Discards.</li>
+</ul>
+</div>
+<li>All Players in Play Order secretly choose any Card from the Discards and add it to Their Hand.</li>
+<div class="discards-box">
+<ul>
+<li>Then place this Card on top of the Discards.</li>
+</ul>
+</div>
 </ol>
 </li>
 <li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
@@ -9102,7 +9244,6 @@ type: "cards"
 </div>
 <div class="discards-box">
 <ul>
-<li>Then place this Card on top of the Discards.</li>
 <li>Choose a Colour to Continue.</li>
 </ul>
 </div>
@@ -9116,7 +9257,7 @@ type: "cards"
 
 <!DOCTYPE html>
 <html lang="en">
-<>
+
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
