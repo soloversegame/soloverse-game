@@ -279,6 +279,16 @@ box-shadow: none !important;
   display: block !important;
 }
 
+/* Compact modifier for inline list/setup card examples */
+.text-layer .image-container.compact {
+  padding: 6px !important;
+  margin: 8px 0 !important;
+}
+
+.text-layer .image-container.compact img {
+  max-height: 130px !important;
+}
+
 .text-layer .card-top-section .image-container img,
 .game-panel .card-top-section .image-container img {
 max-width: 150px !important;
