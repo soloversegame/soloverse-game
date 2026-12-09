@@ -347,6 +347,41 @@ flex: 1 !important;
 }
 
 /* ==========================================================================
+   TWO-COLUMN SETUP / CARD CHECKLIST GRID
+   ========================================================================== */
+.text-layer ol.two-col-grid,
+.text-layer ul.two-col-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px 24px !important;
+  padding-left: 1.5rem !important;
+  margin-top: 10px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.text-layer ol.two-col-grid > li,
+.text-layer ul.two-col-grid > li {
+  background: #1c1e27;
+  border: 1px solid #2a2d3d;
+  border-radius: 8px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+
+.text-layer ol.two-col-grid .image-container.compact {
+  margin: 8px auto 0 auto !important;
+}
+
+/* Collapse to 1 column on very narrow portrait phones so cards stay readable */
+@media screen and (max-width: 420px) {
+  .text-layer ol.two-col-grid,
+  .text-layer ul.two-col-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ==========================================================================
    7. UNIFIED NAVIGATION LINKS & JUMP MATRIX INTERACTION
    ========================================================================= */
 /* Meta tag positioning layout */

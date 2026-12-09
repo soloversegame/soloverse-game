@@ -63,7 +63,7 @@ type: "rules"
 <div class="rules-box">
 <ol>
 <li>For this Tutorial Game, please choose and separate any 4 Colours in the Game [let's assume You chose: Blue, Red, Yellow and Green]. Each Colour Set contains 26 Cards, including 2 Copies of each of the following:
-<ol type="i">
+<ol type="i" class="two-col-grid">
 <li>The Numbers 0-9.</li>
 <li>Draw +2.
 <div class="image-container compact">
@@ -83,7 +83,7 @@ type: "rules"
 </ol>
 </li>
 <li>Next, separate the Chaos Cards [Black & White] and only include the following ones for the best Tutorial experience:
-<ol type="i">
+<ol type="i" class="two-col-grid">
 <li>3 x Pure Chaos.
 <div class="image-container compact">
 <img src="/assets/images/cards/00-core-game-pure-chaos.webp">
