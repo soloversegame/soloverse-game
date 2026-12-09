@@ -568,7 +568,6 @@ const finalizedGames = renderedGames.map((game) => {
             localStorage.setItem('soloverse-active-game', targetId);
         }
 
-        // Restore previously opened game on load (falls back to Tutorial on first visit)
         const savedGameId = localStorage.getItem('soloverse-active-game');
         if (savedGameId && document.getElementById(savedGameId)) {
             activateGamePanel(savedGameId, false);
@@ -586,7 +585,6 @@ const finalizedGames = renderedGames.map((game) => {
         // ==========================================
         // 2. DROPDOWN LAYOUT MANAGEMENT LIFECYCLE (WITH VIEW MEMORY)
         // ==========================================
-        // Restore each game's saved view layout (only if that view button exists for that game)
         panels.forEach(panel => {
             const savedView = localStorage.getItem(`soloverse-layout-${panel.id}`);
             if (savedView && panel.querySelector(`.layout-opt-btn[data-view="${savedView}"]`)) {
@@ -654,8 +652,8 @@ const finalizedGames = renderedGames.map((game) => {
                         });
                     })
                     .catch(err => console.error('Soloverse Core Sync Blocked:', err));
-                });
-            }
+            });
+        }
 
         const updateBtn = document.getElementById('update-sync-action-btn');
         if (updateBtn) {
@@ -680,7 +678,6 @@ const finalizedGames = renderedGames.map((game) => {
         // ==========================================
         const manualInstallBtn = document.getElementById('manual-install-btn');
         const syncStatus = document.getElementById('offline-sync-status');
-        let deferredPrompt = window.__deferredInstallPrompt || null;
 
         const isStandalone =
             window.matchMedia('(display-mode: standalone)').matches ||
@@ -688,64 +685,38 @@ const finalizedGames = renderedGames.map((game) => {
 
         const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
 
-        // Hide button when already running inside the installed PWA
         if (isStandalone && manualInstallBtn) {
             manualInstallBtn.style.display = 'none';
         }
 
-        window.addEventListener('beforeinstallprompt', (e) => {
-            e.preventDefault();
-            deferredPrompt = e;
-            window.__deferredInstallPrompt = e;
-        });
-
         window.addEventListener('appinstalled', () => {
             if (manualInstallBtn) manualInstallBtn.style.display = 'none';
             if (syncStatus) syncStatus.textContent = '✅ Soloverse installed to your home screen!';
-            deferredPrompt = null;
+            window.__deferredInstallPrompt = null;
         });
 
         manualInstallBtn?.addEventListener('click', async () => {
-            if (deferredPrompt) {
-                deferredPrompt.prompt();
-                const { outcome } = await deferredPrompt.userChoice;
+            const promptEvent = window.__deferredInstallPrompt;
+            if (promptEvent) {
+                promptEvent.prompt();
+                const { outcome } = await promptEvent.userChoice;
                 if (outcome === 'accepted' && manualInstallBtn) {
                     manualInstallBtn.style.display = 'none';
                 }
-                deferredPrompt = null;
                 window.__deferredInstallPrompt = null;
             } else if (syncStatus) {
-                // Inline instructions right below the button for iOS Safari or post-uninstall Chrome cooldown
                 syncStatus.innerHTML = isIOS
                     ? 'Tap Safari\'s <strong>Share</strong> button (square with up arrow) → <strong>Add to Home Screen</strong>.'
                     : 'Open your browser menu (<strong>⋮</strong> or <strong>⋯</strong>) → <strong>Install App</strong> or <strong>Add to Home Screen</strong>.';
             }
         });
-        
-        // ==========================================
-        // 6. CANVAS ROTATION OVERRIDE CONTROLS
-        // ==========================================
-        const rotateBtn = document.getElementById('rotate-view-btn');
-        if (rotateBtn) {
-            let currentRotateState = localStorage.getItem('soloverse-rotate-lock') || 'portrait';
-            document.documentElement.setAttribute('data-rotate-override', currentRotateState);
-
-            rotateBtn.addEventListener('click', () => {
-                const activeState = document.documentElement.getAttribute('data-rotate-override');
-                const targetState = activeState === 'landscape' ? 'portrait' : 'landscape';
-            
-                document.documentElement.setAttribute('data-rotate-override', targetState);
-                localStorage.setItem('soloverse-rotate-lock', targetState);
-            });
-        }
 
         // ==========================================
-        // 7. MANUAL FULL-ASSET OFFLINE DOWNLOADER
+        // 6. MANUAL FULL-ASSET OFFLINE DOWNLOADER
         // ==========================================
         const downloadBtn = document.getElementById('download-offline-btn');
 
         if (downloadBtn && syncStatus) {
-            // Check if assets were previously cached to show a helpful initial status
             const lastSync = localStorage.getItem('soloverse-last-offline-sync');
             if (lastSync) {
                 syncStatus.textContent = `✅ Offline pack ready (Last synced: ${lastSync})`;
@@ -767,19 +738,18 @@ const finalizedGames = renderedGames.map((game) => {
                 syncStatus.textContent = 'Gathering rulebooks, styles, and card images...';
 
                 try {
-                    // 1. Collect all unique same-origin asset URLs currently in the DOM
                     const urlsToCache = new Set([
                         '/',
-                        '/manifest.webmanifest'
+                        '/manifest.webmanifest',
+                        '/icon-192.png',
+                        '/icon-512.png'
                     ]);
 
-                    // Grab all card & layout images (including ones inside hidden game panels)
                     document.querySelectorAll('img[src]').forEach(img => {
                         const src = img.getAttribute('src');
                         if (src && src.startsWith('/')) urlsToCache.add(src);
                     });
 
-                    // Grab all Astro-bundled CSS & JS files
                     document.querySelectorAll('link[rel="stylesheet"][href], script[src]').forEach(el => {
                         const url = el.getAttribute('href') || el.getAttribute('src');
                         if (url && url.startsWith('/')) urlsToCache.add(url);
@@ -788,12 +758,9 @@ const finalizedGames = renderedGames.map((game) => {
                     const assetList = Array.from(urlsToCache);
                     const total = assetList.length;
 
-                    // 2. Use existing Service Worker cache name if one exists, otherwise create 'soloverse-offline-v1'
-                    const existingCacheNames = await caches.keys();
-                    const targetCacheName = 'soloverse-v1-engine';
+                    const targetCacheName = 'soloverse-v2-engine';
                     const cache = await caches.open(targetCacheName);
 
-                    // 3. Download and cache in batches of 6 so mobile connections don't time out
                     let completed = 0;
                     let failed = 0;
                     const batchSize = 6;
@@ -803,7 +770,6 @@ const finalizedGames = renderedGames.map((game) => {
                         await Promise.all(
                             batch.map(async (url) => {
                                 try {
-                                    // cache: 'reload' forces fresh files from Vercel rather than stale browser HTTP cache
                                     const response = await fetch(url, { cache: 'reload' });
                                     if (response.ok) {
                                         await cache.put(url, response.clone());
@@ -820,7 +786,6 @@ const finalizedGames = renderedGames.map((game) => {
                         );
                     }
 
-                    // 4. Trigger a background Service Worker check without blocking the UI
                     if ('serviceWorker' in navigator) {
                         navigator.serviceWorker.getRegistration()
                             .then(reg => { if (reg) reg.update().catch(() => {}); })
@@ -849,7 +814,6 @@ const finalizedGames = renderedGames.map((game) => {
                 }
             });
         }
-
     </script>
 
 </body>

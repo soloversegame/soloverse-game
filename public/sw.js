@@ -1,11 +1,11 @@
 // public/sw.js
+const ASSET_CACHE_VERSION = 'soloverse-v2-engine';
 
-const ASSET_CACHE_VERSION = 'soloverse-v1-engine';
-
-// Only include paths guaranteed to return HTTP 200 on Vercel
 const CRITICAL_STATIC_MANIFEST = [
   '/',
   '/manifest.webmanifest',
+  '/icon-192.png',
+  '/icon-512.png',
   '/assets/images/layouts/soloverse-logo.png'
 ];
 
