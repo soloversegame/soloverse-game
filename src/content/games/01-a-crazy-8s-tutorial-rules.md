@@ -67,19 +67,16 @@ type: "rules"
 <li>The Numbers 0-9.</li>
 <li>Draw +2.
 <div class="image-container compact">
-<div class="image-caption">Draw +2.</div>
 <img src="/assets/images/cards/000-1-steel-draw-2.webp">
 </div>
 </li>
 <li>Reverse.
 <div class="image-container compact">
-<div class="image-caption">Reverse.</div>
 <img src="/assets/images/cards/000-4-toxin-reverse.webp">
 </div>
 </li>
 <li>Skip.
 <div class="image-container compact">
-<div class="image-caption">Skip.</div>
 <img src="/assets/images/cards/000-9-venom-skip.webp">
 </div>
 </li>
@@ -89,91 +86,76 @@ type: "rules"
 <ol type="i">
 <li>3 x Pure Chaos.
 <div class="image-container compact">
-<div class="image-caption">Pure Chaos.</div>
 <img src="/assets/images/cards/00-core-game-pure-chaos.webp">
 </div>
 </li>
 <li>3 x Pure Chaos [Reverse].
 <div class="image-container compact">
-<div class="image-caption">Pure Chaos Reverse.</div>
 <img src="/assets/images/cards/00-core-game-pure-chaos-reverse.webp">
 </div>
 </li>
 <li>3 x Pure Chaos [Skip].
 <div class="image-container compact">
-<div class="image-caption">Pure Chaos Skip.</div>
 <img src="/assets/images/cards/00-core-game-pure-chaos-skip.webp">
 </div>
 </li>
 <li>2 x Pure Chaos [Shuffle Hands].
 <div class="image-container compact">
-<div class="image-caption">Pure Chaos Shuffle Hands.</div>
 <img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.webp">
 </div>
 </li>
 <li>3 x Chaos Draw +4.
 <div class="image-container compact">
-<div class="image-caption">Chaos Draw +4.</div>
 <img src="/assets/images/cards/00-core-game-chaos-draw-4.webp">
 </div>
 </li>
 <li>3 x Chaos Draw +4 [Reverse].
 <div class="image-container compact">
-<div class="image-caption">Chaos Draw +4 [Reverse].</div>
 <img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.webp">
 </div>
 </li>
 <li>3 x Chaos Draw +4 [Skip].
 <div class="image-container compact">
-<div class="image-caption">Chaos Draw +4 Skip.</div>
 <img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.webp">
 </div>
 </li>
 <li>3 x Anti-Fun.
 <div class="image-container compact">
-<div class="image-caption">Anti-Fun.</div>
 <img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.webp">
 </div>
 </li>
 <li>3 x NOU.
 <div class="image-container compact">
-<div class="image-caption">NOU.</div>
 <img src="/assets/images/cards/00-core-game-counter-lv2-nou.webp">
 </div>
 </li>
 <li>3 x Clone.
 <div class="image-container compact">
-<div class="image-caption">Clone.</div>
 <img src="/assets/images/cards/00-core-game-clone.webp">
 </div>
 </li>
 <li>3 x Discard Colour.
 <div class="image-container compact">
-<div class="image-caption">Discard Colour.</div>
 <img src="/assets/images/cards/00-core-game-discard-colour.webp">
 </div>
 </li>
 <li>3 x Discard Chaos Cards.
 <div class="image-container compact">
-<div class="image-caption">Discard Chaos Cards.</div>
 <img src="/assets/images/cards/00-core-game-discard-chaos-cards.webp">
 </div>
 </li>
 <li>3 x Reverse Stun.
 <div class="image-container compact">
-<div class="image-caption">Reverse Stun.</div>
 <img src="/assets/images/cards/00-core-game-reverse-stun.webp">
 </div>
 </li>
 <li>3 x Stun.
 <div class="image-container compact">
-<div class="image-caption">Stun.</div>
 <img src="/assets/images/cards/00-core-game-stun.webp">
 </div>
 </li>
 <li>3 x Super Stun.
 <div class="image-container compact">
-<div class="image-caption">Super Stun.</div>
 <img src="/assets/images/cards/00-core-game-super-stun.webp">
 </div>
 </li>
