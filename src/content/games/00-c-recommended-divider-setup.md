@@ -44,6 +44,7 @@ type: "rules"
 <li>Direction of Play + Play to the Side of the Discards + Recycle</li>
 </ul>
 </div>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/0000-direction-of-play.png">
 </div>
@@ -52,6 +53,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/01-core-extension-setup-recycle.png">
+</div>
 </div>
 </div>
 <div class="rules-box">

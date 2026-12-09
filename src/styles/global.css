@@ -249,30 +249,34 @@ box-shadow: none !important;
 /* ==========================================================================
    8. UNIFIED MEDIA ENGINE & VISUAL CARD GRIDS (PARENT TARGETING FIX)
    ========================================================================= */
+/* Keep image frames compact and guaranteed never to poke out the side */
 .text-layer .image-container,
 .game-panel .image-container {
-margin: 20px auto !important;
-padding: 12px !important;
-background: #1c1d26 !important; 
-border: 1px solid #2a2d3d !important;
-border-radius: 8px !important;
-text-align: center !important;
-max-width: 100% !important;
-display: block !important;
-flex-shrink: 0 !important;
-box-shadow: 0 4px 10px rgba(0,0,0,0.5) !important;
+  margin: 14px auto !important;
+  padding: 8px !important;
+  background: #1c1d26 !important; 
+  border: 1px solid #2a2d3d !important;
+  border-radius: 8px !important;
+  text-align: center !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  display: block !important;
+  flex-shrink: 1 !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5) !important;
 }
 
 .text-layer .image-container img,
 .game-panel .image-container img {
-max-width: 100% !important;
-max-height: 450px !important;
-width: auto !important;
-height: auto !important;
-object-fit: contain !important;
-border-radius: 6px !important;
-margin: 0 auto !important;
-display: block !important;
+  max-width: 100% !important;
+  max-height: 220px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  border-radius: 6px !important;
+  margin: 0 auto !important;
+  display: block !important;
 }
 
 .text-layer .card-top-section .image-container img,
@@ -689,20 +693,62 @@ color: var(--color-card-class);
 font-weight: 600;
 }
 
+/* Keep all rule boxes strictly locked inside their column/popup width */
 .text-layer .rules-box {
-background: var(--bg-card);
-border: 1px solid var(--text-divider);
-padding: 22px;
-border-radius: 12px;
-margin: 20px 0;
-display: flex;
-flex-direction: column;
-gap: 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--text-divider);
+  padding: 16px;
+  border-radius: 12px;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  overflow-wrap: break-word;
 }
 
-.text-layer .rules-box > * { margin: 4px 0; }
-.text-layer .rules-box > ul, 
-.text-layer .rules-box > ol { margin: 4px 0 4px 20px; }
+/* Fix .card-top-section flex children so the title box doesn't shove the image out */
+.text-layer .card-top-section,
+.game-panel .card-top-section {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  gap: 16px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.text-layer .card-top-section > .rules-box,
+.game-panel .card-top-section > .rules-box {
+  flex: 1 1 0% !important;   /* Takes remaining space without forcing 100% width */
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.text-layer .card-top-section > .image-container,
+.game-panel .card-top-section > .image-container {
+  flex: 0 0 auto !important; /* Keeps image frame compact on the right */
+  margin: 0 !important;
+}
+
+/* Stack image neatly below title on narrow phone screens (< 480px) */
+@media screen and (max-width: 480px) {
+  .text-layer .card-top-section,
+  .game-panel .card-top-section {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .text-layer .card-top-section > .image-container,
+  .game-panel .card-top-section > .image-container {
+    margin: 0 auto !important;
+  }
+}
 
 /* FIXED: Unified container mappings targeting both raw block divs and nestled span variations */
 .text-layer div[class*="-box"],
