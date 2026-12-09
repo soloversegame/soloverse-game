@@ -824,10 +824,10 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play.png">
+<img src="/assets/images/cards/0000-direction-of-play.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play-anti-clockwise.png">
+<img src="/assets/images/cards/0000-direction-of-play-anti-clockwise.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -873,7 +873,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.png">
+<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -909,7 +909,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-setup-recycle.png">
+<img src="/assets/images/cards/01-core-extension-setup-recycle.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -956,7 +956,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-soloversal-blueprint.png">
+<img src="/assets/images/cards/19-the-soloversal-blueprint.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1013,7 +1013,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-architectural-glitch.png">
+<img src="/assets/images/cards/19-architectural-glitch.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1073,7 +1073,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-soloverse-loophole.png">
+<img src="/assets/images/cards/19-the-soloverse-loophole.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1137,7 +1137,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-source-code.png">
+<img src="/assets/images/cards/19-the-architects-source-code.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1225,7 +1225,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-protocol.png">
+<img src="/assets/images/cards/19-the-architects-protocol.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1284,7 +1284,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-soloversal-engine-overdrive.png">
+<img src="/assets/images/cards/19-soloversal-engine-overdrive.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1343,7 +1343,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-defragmented-reality.png">
+<img src="/assets/images/cards/19-defragmented-reality.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1411,7 +1411,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-quarantine.png">
+<img src="/assets/images/cards/19-the-architects-quarantine.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1482,7 +1482,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-deletion.png">
+<img src="/assets/images/cards/19-the-architects-deletion.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1537,7 +1537,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-unstable-soloversal-paradox.png">
+<img src="/assets/images/cards/19-unstable-soloversal-paradox.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1608,7 +1608,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-mirage.png">
+<img src="/assets/images/cards/19-the-architects-mirage.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1669,7 +1669,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-soloversal-singularity.png">
+<img src="/assets/images/cards/19-soloversal-singularity.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1723,7 +1723,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-system-absolute-zero.png">
+<img src="/assets/images/cards/19-system-absolute-zero.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1782,7 +1782,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-1of-6-repetition-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-1of-6-repetition-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1915,7 +1915,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-4-of-6-teleportation-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-4-of-6-teleportation-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2041,7 +2041,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-5-of-6-illumination-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-5-of-6-illumination-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2186,7 +2186,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-6-of-6-unrestriction-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-6-of-6-unrestriction-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2325,7 +2325,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-2-of-6-substitution-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-2-of-6-substitution-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2444,7 +2444,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-3-of-6-duplication-stone.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-3-of-6-duplication-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2576,7 +2576,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-1-field-of-addition.png">
+<img src="/assets/images/cards/18-field-deck-1-field-of-addition.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2611,7 +2611,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-7-field-of-deception.png">
+<img src="/assets/images/cards/18-field-deck-7-field-of-deception.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2652,7 +2652,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-3-field-of-escalation.png">
+<img src="/assets/images/cards/18-field-deck-3-field-of-escalation.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2687,7 +2687,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-8-field-of-normalisation.png">
+<img src="/assets/images/cards/18-field-deck-8-field-of-normalisation.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2713,7 +2713,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-4-field-of-reduction.png">
+<img src="/assets/images/cards/18-field-deck-4-field-of-reduction.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2748,7 +2748,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-6-field-of-replication.png">
+<img src="/assets/images/cards/18-field-deck-6-field-of-replication.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2783,7 +2783,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-2-field-of-subtraction.png">
+<img src="/assets/images/cards/18-field-deck-2-field-of-subtraction.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2818,7 +2818,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-5-field-of-succession.png">
+<img src="/assets/images/cards/18-field-deck-5-field-of-succession.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2855,7 +2855,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-1-steel-draw-2.png">
+<img src="/assets/images/cards/000-1-steel-draw-2.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2898,7 +2898,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-12-poison-reverse.png">
+<img src="/assets/images/cards/000-12-poison-reverse.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2942,7 +2942,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-4-toxin-skip.png">
+<img src="/assets/images/cards/000-4-toxin-skip.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -2983,7 +2983,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3045,7 +3045,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-reverse.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3109,7 +3109,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-skip.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3173,7 +3173,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-2-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-2-specific-targeted.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3259,7 +3259,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3344,7 +3344,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-reverse.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3431,7 +3431,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-skip.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3518,7 +3518,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-3-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-3-specific-targeted.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3606,7 +3606,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3690,7 +3690,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3775,7 +3775,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3860,7 +3860,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-4-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-4-specific-targeted.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3947,7 +3947,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4030,7 +4030,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-reverse.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4115,7 +4115,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-skip.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4200,7 +4200,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-5-specific-targeted.png">
+<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-5-specific-targeted.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4286,7 +4286,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4364,7 +4364,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-reverse.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4446,7 +4446,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-skip.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4528,7 +4528,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-10-specific-targeted.png">
+<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-10-specific-targeted.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4610,7 +4610,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-04-acid.png">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-04-acid.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4655,7 +4655,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-04-acid-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-04-acid-st.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4698,7 +4698,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-trap-ancient-Inversion.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-trap-ancient-Inversion.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4741,7 +4741,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/16-cataclysm-expansion-trap-ancient-war.png">
+<img src="/assets/images/cards/16-cataclysm-expansion-trap-ancient-war.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4801,7 +4801,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.png">
+<img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -4855,7 +4855,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-1.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-1.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4900,7 +4900,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-2.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-2.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4944,7 +4944,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-3.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-3.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4989,7 +4989,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-4.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-4.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5034,7 +5034,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-5.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-5.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5079,7 +5079,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibiotic-6.png">
+<img src="/assets/images/cards/12-containment-expansion-antibiotic-6.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5130,7 +5130,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-1.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-1.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5174,7 +5174,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-2.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-2.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5218,7 +5218,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-3.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-3.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5262,7 +5262,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-4.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-4.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5306,7 +5306,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-5.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-5.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5350,7 +5350,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-antibody-6.png">
+<img src="/assets/images/cards/12-containment-expansion-antibody-6.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5401,7 +5401,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/15-doomsday-expansion-trap-assassin.png">
+<img src="/assets/images/cards/15-doomsday-expansion-trap-assassin.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5455,7 +5455,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-badge-collector.png">
+<img src="/assets/images/cards/01-core-extension-badge-collector.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5505,7 +5505,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-black-hole.png">
+<img src="/assets/images/cards/01-core-extension-black-hole.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5556,7 +5556,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-black-knight.png">
+<img src="/assets/images/cards/06-oblivion-expansion-black-knight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5633,7 +5633,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/15-doomsday-expansion-counter-lv1-bodyguard.png">
+<img src="/assets/images/cards/15-doomsday-expansion-counter-lv1-bodyguard.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5689,7 +5689,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/07-singularity-expansion-trap-call-of-the-soloverse.png">
+<img src="/assets/images/cards/07-singularity-expansion-trap-call-of-the-soloverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5745,7 +5745,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-clone.png">
+<img src="/assets/images/cards/00-core-game-clone.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5791,7 +5791,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-05-contagion-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-05-contagion-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -5839,7 +5839,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/08-crisis-expansion-trap-crisis.png">
+<img src="/assets/images/cards/08-crisis-expansion-trap-crisis.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5909,7 +5909,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-cyclone.png">
+<img src="/assets/images/cards/01-core-extension-cyclone.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5960,7 +5960,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-cure.png">
+<img src="/assets/images/cards/12-containment-expansion-cure.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -5999,7 +5999,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-acid.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-acid.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6042,7 +6042,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-amethyst.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-amethyst.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6085,7 +6085,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-discard-colour.png">
+<img src="/assets/images/cards/00-core-game-discard-colour.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -6132,7 +6132,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-discard-chaos-cards.png">
+<img src="/assets/images/cards/00-core-game-discard-chaos-cards.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -6179,7 +6179,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-diamond.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-diamond.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6222,7 +6222,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-emerald.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-emerald.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6265,7 +6265,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-oak.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-oak.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6308,7 +6308,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-poison.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-poison.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6351,7 +6351,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-redwood.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-redwood.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6394,7 +6394,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-rose.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-rose.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6437,7 +6437,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-plague.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-plague.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6480,7 +6480,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-stinger.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-stinger.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6523,7 +6523,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-stone.png">
+<img src="/assets/images/cards/14-contingency-ii-expansion-trap-discard-stone.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6566,7 +6566,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-toxin.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-toxin.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6609,7 +6609,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-venom.png">
+<img src="/assets/images/cards/13-contingency-i-expansion-trap-discard-venom.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6651,7 +6651,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-double-edged.png">
+<img src="/assets/images/cards/01-core-extension-double-edged.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -6690,7 +6690,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-double-under.png">
+<img src="/assets/images/cards/01-core-extension-double-under.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -6730,7 +6730,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-elegant-generosity.png">
+<img src="/assets/images/cards/00-core-game-elegant-generosity.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6778,7 +6778,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-trap-eliminator.png">
+<img src="/assets/images/cards/01-core-extension-trap-eliminator.webp">
 </div>
 <div class="discards-box">
 <ul>
@@ -6821,7 +6821,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-elixir.png">
+<img src="/assets/images/cards/12-containment-expansion-elixir.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6867,7 +6867,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-04-epidemic-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-04-epidemic-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6910,7 +6910,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/18-field-deck-9-field-of-trap-field-transformation.png">
+<img src="/assets/images/cards/18-field-deck-9-field-of-trap-field-transformation.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -6950,7 +6950,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-trap-foresight.png">
+<img src="/assets/images/cards/01-core-extension-trap-foresight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -6989,7 +6989,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-genetic-manipulation.png">
+<img src="/assets/images/cards/01-core-extension-genetic-manipulation.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7052,7 +7052,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-jacks-knight.png">
+<img src="/assets/images/cards/06-oblivion-expansion-jacks-knight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7123,7 +7123,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-counter-lv4-kings-knight.png">
+<img src="/assets/images/cards/06-oblivion-expansion-counter-lv4-kings-knight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7210,7 +7210,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-trap-mercy.png">
+<img src="/assets/images/cards/00-core-game-trap-mercy.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7240,7 +7240,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-counter-lv3-not-me.png">
+<img src="/assets/images/cards/01-core-extension-counter-lv3-not-me.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7294,7 +7294,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-counter-lv2-nou.png">
+<img src="/assets/images/cards/00-core-game-counter-lv2-nou.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7351,7 +7351,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-03-outbreak-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-03-outbreak-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7402,7 +7402,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-06-pandemic-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-06-pandemic-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7453,7 +7453,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-paradigm-shift.png">
+<img src="/assets/images/cards/01-core-extension-paradigm-shift.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7495,7 +7495,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-02-pathogen-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-02-pathogen-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7540,7 +7540,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-06-plague.png">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-06-plague.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7590,7 +7590,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-06-plague-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-06-plague-st.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7635,7 +7635,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-trap-poison.png">
+<img src="/assets/images/cards/00-core-game-trap-poison.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7669,7 +7669,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-03-poison.png">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-03-poison.webp">
 </div>
 </div>
 <div class="advanced-box">
@@ -7714,7 +7714,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-03-poison-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-03-poison-st.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7752,7 +7752,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-project-insight.png">
+<img src="/assets/images/cards/01-core-extension-project-insight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7791,7 +7791,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -7817,7 +7817,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7864,7 +7864,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-skip.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7905,7 +7905,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -7948,7 +7948,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-queens-knight.png">
+<img src="/assets/images/cards/06-oblivion-expansion-queens-knight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8035,7 +8035,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/15-doomsday-expansion-trap-resurrection.png">
+<img src="/assets/images/cards/15-doomsday-expansion-trap-resurrection.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8074,7 +8074,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-reverse-stun.png">
+<img src="/assets/images/cards/00-core-game-reverse-stun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8151,7 +8151,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-roulette.png">
+<img src="/assets/images/cards/01-core-extension-roulette.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8191,7 +8191,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-trap-royal-knights-call-to-arms.png">
+<img src="/assets/images/cards/06-oblivion-expansion-trap-royal-knights-call-to-arms.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8239,7 +8239,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-scavenger.png">
+<img src="/assets/images/cards/00-core-game-scavenger.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8288,7 +8288,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-slap.png">
+<img src="/assets/images/cards/00-core-game-slap.webp">
 </div>
 </div>
 <div class="advanced-box">
@@ -8340,7 +8340,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-snap.png">
+<img src="/assets/images/cards/01-core-extension-snap.webp">
 </div>
 </div>
 <div class="advanced-box">
@@ -8396,7 +8396,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/15-doomsday-expansion-trap-soloversal Destruction.png">
+<img src="/assets/images/cards/15-doomsday-expansion-trap-soloversal Destruction.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8449,7 +8449,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/07-singularity-expansion-soloverse-1-of-3-sol.png">
+<img src="/assets/images/cards/07-singularity-expansion-soloverse-1-of-3-sol.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8534,7 +8534,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/07-singularity-expansion-soloverse-2-of-3-ove.png">
+<img src="/assets/images/cards/07-singularity-expansion-soloverse-2-of-3-ove.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8618,7 +8618,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/07-singularity-expansion-soloverse-3-of-3-rse.png">
+<img src="/assets/images/cards/07-singularity-expansion-soloverse-3-of-3-rse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8707,7 +8707,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-state-of-flux.png">
+<img src="/assets/images/cards/01-core-extension-state-of-flux.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8754,7 +8754,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-satinger.png">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-satinger.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8794,7 +8794,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-01-stinger-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-01-stinger-st.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -8837,7 +8837,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-stun.png">
+<img src="/assets/images/cards/00-core-game-stun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8914,7 +8914,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-stun.png">
+<img src="/assets/images/cards/00-core-game-stun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -8993,7 +8993,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-05-toxin-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-05-toxin-st.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -9037,7 +9037,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-united-we-fall.png">
+<img src="/assets/images/cards/01-core-extension-united-we-fall.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -9077,7 +9077,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-vaccine.png">
+<img src="/assets/images/cards/01-core-extension-vaccine.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -9118,7 +9118,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-02-venom.png">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-02-venom.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -9163,7 +9163,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-02-venom-st.png">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-02-venom-st.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -9209,7 +9209,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/11-pandemic-expansion-trap-01-virus-all.png">
+<img src="/assets/images/cards/11-pandemic-expansion-trap-01-virus-all.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -9253,7 +9253,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-white-hole.png">
+<img src="/assets/images/cards/01-core-extension-white-hole.webp">
 </div>
 </div>
 <div class="rules-box">

@@ -739,7 +739,7 @@ const finalizedGames = renderedGames.map((game) => {
             });
         }
 
-                // ==========================================
+        // ==========================================
         // 7. MANUAL FULL-ASSET OFFLINE DOWNLOADER
         // ==========================================
         const downloadBtn = document.getElementById('download-offline-btn');
@@ -835,9 +835,9 @@ const finalizedGames = renderedGames.map((game) => {
                     });
                     localStorage.setItem('soloverse-last-offline-sync', timestamp);
 
-                    downloadBtn.textContent = '✅ All Offline Assets Downloaded';
+                    downloadBtn.textContent = '✅ Offline Sync Complete';
                     syncStatus.textContent = failed > 0
-                        ? `Cached ${completed - failed}/${total} assets (${failed} skipped) • ${timestamp}`
+                        ? `Cached ${completed - failed}/${total} assets (${failed} skipped due to device storage/network) • ${timestamp}`
                         : `All ${total} rulebooks & card images saved for offline play • ${timestamp}`;
 
                 } catch (err) {

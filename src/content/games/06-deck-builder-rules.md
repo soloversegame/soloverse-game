@@ -158,7 +158,7 @@ type: "rules"
 
 <div class="image-container">
 <img 
-src="/assets/images/layouts/deck-builder-setup.png" 
+src="/assets/images/layouts/deck-builder-setup.webp" 
 alt="Soloverse Deck-Builder Game Setup Grid Diagram" 
 loading="lazy"
 />
@@ -416,85 +416,85 @@ loading="lazy"
 <li>Core Game [176 Cards].
 <div class="image-container">
 <div class="image-caption">Core Game Icon.</div>
-<img src="/assets/images/expansion-icons/00-core-game.png">
+<img src="/assets/images/expansion-icons/00-core-game.webp">
 </div>
 </li>
 <li>Core Extension [45 Cards].
 <div class="image-container">
 <div class="image-caption">Core Extension Icon.</div>
-<img src="/assets/images/expansion-icons/01-core-extension.png">
+<img src="/assets/images/expansion-icons/01-core-extension.webp">
 </div>
 </li>
 <li>Core Booster [31 Cards].
 <div class="image-container">
 <div class="image-caption">Core Booster Icon.</div>
-<img src="/assets/images/expansion-icons/17-core-booster.png">
+<img src="/assets/images/expansion-icons/17-core-booster.webp">
 </div>
 </li>
 <li>Apocalypse Expansion [18 Cards].
 <div class="image-container">
 <div class="image-caption">Apocalypse Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/02-apocalypse-expansion.png">
+<img src="/assets/images/expansion-icons/02-apocalypse-expansion.webp">
 </div>
 </li>
 <li>Warzone Expansion [9 Cards].
 <div class="image-container">
 <div class="image-caption">Warzone Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/03-warzone-expansion.png">
+<img src="/assets/images/expansion-icons/03-warzone-expansion.webp">
 </div>
 </li>
 <li>Devastation Expansion [12 Cards].
 <div class="image-container">
 <div class="image-caption">Devastation Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/04-devastation-expansion.png">
+<img src="/assets/images/expansion-icons/04-devastation-expansion.webp">
 </div>
 </li>
 <li>Catastophe Expansion [4 Cards].
 <div class="image-container">
 <div class="image-caption">Catastrophe Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/05-catastrophe-expansion.png">
+<img src="/assets/images/expansion-icons/05-catastrophe-expansion.webp">
 </div>
 </li>
 <li>Oblivion Expansion [5 Cards].
 <div class="image-container">
 <div class="image-caption">Oblivion Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/06-oblivion-expansion.png">
+<img src="/assets/images/expansion-icons/06-oblivion-expansion.webp">
 </div>
 </li>
 <li>Singularity Expansion [4 Cards].
 <div class="image-container">
 <div class="image-caption">Singularity Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/07-singularity-expansion.png">
+<img src="/assets/images/expansion-icons/07-singularity-expansion.webp">
 </div>
 </li>
 <li>Crisis Expansion [12 Cards].
 <div class="image-container">
 <div class="image-caption">Crisis Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/08-crisis-expansion.png">
+<img src="/assets/images/expansion-icons/08-crisis-expansion.webp">
 </div>
 </li>
 <li>Bio-Hazard Expansion [6 Cards].
 <div class="image-container">
 <div class="image-caption">Bio-Hazard Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.png">
+<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.webp">
 </div>
 </li>
 <li>Patient Zero Expansion [6 Cards].
 <div class="image-container">
 <div class="image-caption">Patient Zero Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/10-patient-zero-expansion.png">
+<img src="/assets/images/expansion-icons/10-patient-zero-expansion.webp">
 </div>
 </li>
 <li>Pandemic Expansion [6 Cards].
 <div class="image-container">
 <div class="image-caption">Pandemic Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/11-pandemic-expansion.png">
+<img src="/assets/images/expansion-icons/11-pandemic-expansion.webp">
 </div>
 </li>
 <li>Containment Expansion [17 Cards].
 <div class="image-container">
 <div class="image-caption">Containment Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/12-containment-expansion.png">
+<img src="/assets/images/expansion-icons/12-containment-expansion.webp">
 </div>
 </li>
 </ul>

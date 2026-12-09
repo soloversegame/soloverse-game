@@ -100,10 +100,10 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play.png">
+<img src="/assets/images/cards/0000-direction-of-play.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play-anti-clockwise.png">
+<img src="/assets/images/cards/0000-direction-of-play-anti-clockwise.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -148,7 +148,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.png">
+<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -182,7 +182,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-1-steel-draw-2.png">
+<img src="/assets/images/cards/000-1-steel-draw-2.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -232,7 +232,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-12-poison-reverse.png">
+<img src="/assets/images/cards/000-12-poison-reverse.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -277,7 +277,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-4-toxin-skip.png">
+<img src="/assets/images/cards/000-4-toxin-skip.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -316,7 +316,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -342,7 +342,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -389,7 +389,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-skip.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -430,7 +430,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.png">
+<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -474,7 +474,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -551,7 +551,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -629,7 +629,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -706,7 +706,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.png">
+<img src="/assets/images/cards/00-core-game-counter-lv1-anti-fun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -758,7 +758,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-counter-lv2-nou.png">
+<img src="/assets/images/cards/00-core-game-counter-lv2-nou.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -814,7 +814,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-clone.png">
+<img src="/assets/images/cards/00-core-game-clone.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -860,7 +860,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-discard-colour.png">
+<img src="/assets/images/cards/00-core-game-discard-colour.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -907,7 +907,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-discard-chaos-cards.png">
+<img src="/assets/images/cards/00-core-game-discard-chaos-cards.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -953,7 +953,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-reverse-stun.png">
+<img src="/assets/images/cards/00-core-game-reverse-stun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -1030,7 +1030,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-stun.png">
+<img src="/assets/images/cards/00-core-game-stun.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -1107,7 +1107,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-super-stun.png">
+<img src="/assets/images/cards/00-core-game-super-stun.webp">
 </div>
 </div>
 <div class="rules-box">
