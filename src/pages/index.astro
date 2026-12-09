@@ -22,7 +22,7 @@ const gamesList = [
     rulesId: "01-a-crazy-8s-tutorial-rules",
     cardsId: "01-a-crazy-8s-tutorial-cards",
     soloId: null,
-    variationId: "00-d-variations-rulebook",
+    variationId: null,
   },
   {
     id: "01-b-crazy-8s",
@@ -35,8 +35,8 @@ const gamesList = [
     boxColor: "#8cfffb",
     rulesId: "01-b-crazy-8s-rules",
     cardsId: "01-b-crazy-8s-cards",
-    soloId: "01-d-crazy-8s-solo-mode-rules",
-    variationId: "00-d-variations-rulebook",
+    soloId: "01-b-crazy-8s-solo-mode-rules",
+    variationId: "01-b-crazy-8s-variations-rulebook",
   },
   {
     id: "01-c-crazy-8s-utter-chaos",
@@ -50,7 +50,7 @@ const gamesList = [
     rulesId: "01-c-crazy-8s-utter-chaos-rules",
     cardsId: "01-c-crazy-8s-utter-chaos-cards",
     soloId: null,
-    variationId: "00-d-variations-rulebook",
+    variationId: "01-c-crazy-8s-variations-rulebook",
   },
   {
     id: "02-karma",
@@ -61,10 +61,10 @@ const gamesList = [
     playercount: "2-10 [Best with 5-7]",
     playtime: "15-45 Minutes",
     boxColor: "#0ed145",
-    rulesId: "03-a-karma-rules",
-    cardsId: "03-a-karma-cards",
-    soloId: "03-b-karma-solo-mode-rules",
-    variationId: "00-d-variations-rulebook",
+    rulesId: "02-karma-rules",
+    cardsId: "02-karma-cards",
+    soloId: "02-karma-solo-mode-rules",
+    variationId: "02-karma-variations-rulebook",
   },
   {
     id: "03-cheat",
@@ -75,10 +75,10 @@ const gamesList = [
     playercount: "2-10 [Best with 5-7]",
     playtime: "15-45 Minutes",
     boxColor: "#fff200",
-    rulesId: "04-a-cheat-rules",
-    cardsId: "04-a-cheat-cards",
+    rulesId: "03-cheat-rules",
+    cardsId: "03-cheat-cards",
     soloId: null,
-    variationId: "00-d-variations-rulebook",
+    variationId: "03-cheat-variations-rulebook",
   },
   {
     id: "04-battle-solitaire",
@@ -89,10 +89,10 @@ const gamesList = [
     playercount: "2-6",
     playtime: "15-45 Minutes",
     boxColor: "#ff7f27",
-    rulesId: "05-a-battle-solitaire-rules",
-    cardsId: "05-a-battle-solitaire-cards",
-    soloId: "05-b-battle-solitaire-solo-mode-rules",
-    variationId: "00-d-variations-rulebook",
+    rulesId: "04-battle-solitaire-rules",
+    cardsId: "04-battle-solitaire-cards",
+    soloId: "04-battle-solitaire-solo-mode-rules",
+    variationId: "04-battle-solitaire-variations-rulebook",
   },
   {
     id: "05-deck-builder",
@@ -103,10 +103,10 @@ const gamesList = [
     playercount: "2-6",
     playtime: "15-45 Minutes",
     boxColor: "#b97a56",
-    rulesId: "06-a-deck-builder-rules",
-    cardsId: "06-a-deck-builder-cards",
+    rulesId: "06-deck-builder-rules",
+    cardsId: "06-deck-builder-cards",
     soloId: null,
-    variationId: "00-d-variations-rulebook",
+    variationId: null,
   },
   {
     id: "06-nominations",
@@ -117,10 +117,10 @@ const gamesList = [
     playercount: "2-10 [Best with 5-7]",
     playtime: "15-45 Minutes",
     boxColor: "#84471a",
-    rulesId: "07-a-nominations-rules",
-    cardsId: "07-a-nominations-cards",
+    rulesId: "06-nominations-rules",
+    cardsId: "06-nominations-cards",
     soloId: null,
-    variationId: "00-d-variations-rulebook",
+    variationId: "06-nominations-variations-rulebook",
   },
   {
     id: "00-b-full-game-contents",
@@ -302,6 +302,13 @@ const finalizedGames = renderedGames.map((game) => {
             </p>
 
     </header>
+
+    <div class="offline-sync-wrapper" style="display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 15px auto 25px auto;">
+        <button id="download-offline-btn" class="theme-btn" style="border-color: #3b82f6; background: #16171e;">
+            📥 Download All Offline Assets
+        </button>
+        <span id="offline-sync-status" style="font-size: 0.82rem; color: #a4a6b5; min-height: 1.2em;"></span>
+    </div>
 
     <RulebookSearch />
 
@@ -782,6 +789,119 @@ const finalizedGames = renderedGames.map((game) => {
                 localStorage.setItem('soloverse-rotate-lock', targetState);
             });
         }
+
+                // ==========================================
+        // 7. MANUAL FULL-ASSET OFFLINE DOWNLOADER
+        // ==========================================
+        const downloadBtn = document.getElementById('download-offline-btn');
+        const syncStatus = document.getElementById('offline-sync-status');
+
+        if (downloadBtn && syncStatus) {
+            // Check if assets were previously cached to show a helpful initial status
+            const lastSync = localStorage.getItem('soloverse-last-offline-sync');
+            if (lastSync) {
+                syncStatus.textContent = `✅ Offline pack ready (Last synced: ${lastSync})`;
+            }
+
+            downloadBtn.addEventListener('click', async () => {
+                if (!('caches' in window)) {
+                    syncStatus.textContent = '⚠️ Offline storage is not supported in this browser.';
+                    return;
+                }
+
+                if (!navigator.onLine) {
+                    syncStatus.textContent = '⚠️ You are currently offline. Connect to the internet to sync.';
+                    return;
+                }
+
+                downloadBtn.disabled = true;
+                downloadBtn.textContent = '⏳ Scanning Assets...';
+                syncStatus.textContent = 'Gathering rulebooks, styles, and card images...';
+
+                try {
+                    // 1. Collect all unique same-origin asset URLs currently in the DOM
+                    const urlsToCache = new Set([
+                        '/',
+                        '/index.html',
+                        '/manifest.webmanifest'
+                    ]);
+
+                    // Grab all card & layout images (including ones inside hidden game panels)
+                    document.querySelectorAll('img[src]').forEach(img => {
+                        const src = img.getAttribute('src');
+                        if (src && src.startsWith('/')) urlsToCache.add(src);
+                    });
+
+                    // Grab all Astro-bundled CSS & JS files
+                    document.querySelectorAll('link[rel="stylesheet"][href], script[src]').forEach(el => {
+                        const url = el.getAttribute('href') || el.getAttribute('src');
+                        if (url && url.startsWith('/')) urlsToCache.add(url);
+                    });
+
+                    const assetList = Array.from(urlsToCache);
+                    const total = assetList.length;
+
+                    // 2. Use existing Service Worker cache name if one exists, otherwise create 'soloverse-offline-v1'
+                    const existingCacheNames = await caches.keys();
+                    const targetCacheName = 'soloverse-v1-engine';
+                    const cache = await caches.open(targetCacheName);
+
+                    // 3. Download and cache in batches of 6 so mobile connections don't time out
+                    let completed = 0;
+                    let failed = 0;
+                    const batchSize = 6;
+
+                    for (let i = 0; i < assetList.length; i += batchSize) {
+                        const batch = assetList.slice(i, i + batchSize);
+                        await Promise.all(
+                            batch.map(async (url) => {
+                                try {
+                                    // cache: 'reload' forces fresh files from Vercel rather than stale browser HTTP cache
+                                    const response = await fetch(url, { cache: 'reload' });
+                                    if (response.ok) {
+                                        await cache.put(url, response.clone());
+                                    } else {
+                                        failed++;
+                                    }
+                                } catch (err) {
+                                    failed++;
+                                } finally {
+                                    completed++;
+                                    downloadBtn.textContent = `⏳ Downloading (${completed}/${total})...`;
+                                }
+                            })
+                        );
+                    }
+
+                    // 4. Also tell Service Worker to check for sw.js updates if registered
+                    if ('serviceWorker' in navigator) {
+                        const reg = await navigator.serviceWorker.getRegistration();
+                        if (reg) await reg.update();
+                    }
+
+                    const timestamp = new Date().toLocaleDateString(undefined, {
+                        month: 'short',
+                        day: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                    localStorage.setItem('soloverse-last-offline-sync', timestamp);
+
+                    downloadBtn.textContent = '✅ All Offline Assets Downloaded';
+                    syncStatus.textContent = failed > 0
+                        ? `Cached ${completed - failed}/${total} assets (${failed} skipped) • ${timestamp}`
+                        : `All ${total} rulebooks & card images saved for offline play • ${timestamp}`;
+
+                } catch (err) {
+                    console.error('Offline sync error:', err);
+                    downloadBtn.textContent = '❌ Sync Failed — Try Again';
+                    syncStatus.textContent = 'Could not complete offline download.';
+                } finally {
+                    downloadBtn.disabled = false;
+                }
+            });
+        }
+
     </script>
 
 </body>

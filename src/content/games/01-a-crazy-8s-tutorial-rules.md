@@ -182,7 +182,7 @@ type: "rules"
 <li>Choose who <a href="#glossary:deal">Deals</a> first [alternate the Dealer clockwise after each game].</li>
 <li>Shuffle the Deck, then the Dealer <a href="#glossary:deal">Deals</a> Each Player 1 Card at a time until all have 7 Cards face-down [watch out for the face-up Trap Class Chaos Cards – return them randomly to the Deck before continuing to <a href="#glossary:deal">Deal</a>].</li>
 <li>Place the remainder of the Cards face-down as a Deck.</li>
-<li>Place the <a href="#tutorial-direction-of-play">Direction Of Play</a> [Blue/Clockwise Side] and the <a href="#tutorial-play-to-the-side-of-the-discards">Play To The Side Of The Discards</a> Setup Cards face-up on either side of the Discards, where everyone can see them [Remember to Flip the <a href="#tutorial-direction-of-play">Direction Of Play</a> Setup Card it every time a Reverse Effect Activates].</li>
+<li>Place the <a href="#card:tutorial-direction-of-play">Direction Of Play</a> [Blue/Clockwise Side] and the <a href="#card:tutorial-play-to-the-side-of-the-discards">Play To The Side Of The Discards</a> Setup Cards face-up on either side of the Discards, where everyone can see them [Remember to Flip the <a href="#card:tutorial-direction-of-play">Direction Of Play</a> Setup Card it every time a Reverse Effect Activates].</li>
 <li>Flip the top Card of the Deck over to begin the Discards:
 <ol type="a">
 <li>If any "Coloured" Action Class Cards are turned over at this stage, follow their rules.</li>
@@ -251,7 +251,7 @@ loading="lazy"
 <div class="rules-box">
 <div id="tutorial-victory-conditions-01">
 <ol>
-<li>While placing your second last card, choose whether to indicate that you have one card left to the group or not by stating “Solo!”
+<li>While placing your second last Card, choose whether to indicate that you have one Card left to the group or not by stating “Solo!”
 <ul>
 <li>While it is common courtesy to announce your last Card, I am not forcing a Rule to do so. Therefore, you are encouraged to use the tactic of hiding this information.</li>
 <li>However, if you do not and another Player notices before the next Player plays or <a href="#glossary:draw">Draws</a> a Card, they can still call you out on it by saying “Solo!”. If they do, you must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
@@ -261,7 +261,7 @@ loading="lazy"
 </div>
 <div id="tutorial-victory-conditions-02">
 <ol start="2">
-<li>Possessing no cards at the end of your Turn.
+<li>Possessing no Cards at the end of your Turn.
 <ul>
 <li>If at the end of your Turn you still have no Cards, the game ends and you Win!</li>
 <li>Play can restart if desired.</li>
@@ -271,14 +271,14 @@ loading="lazy"
 </div>
 <div id="tutorial-victory-conditions-03">
 <ol start="3">
-<li>If the last card played in a round has a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a>, continue play until someone is forced to Take Cards from the Deck.
+<li>If the last Card played in a round has a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a>, continue play until someone is forced to Take Cards from the Deck.
 <ul>
 <li>Someone must Take Cards from the Deck from the last <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> Card. Until that happens, your Win is not guaranteed...</li>
 <li>If you play a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> Card as your last Card and a Player/s <a href="#glossary:respond-in-kind">Respond in Kind</a>, and in doing so, brings the Effect back to you, with nothing to defend yourself with you must bear the consequences of the <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> you initiated, cancelling your Win.
 <div class="note-box">
 <strong>NOTE:</strong>
 <ul>
-<li>There is also the possibility of the <a href="#glossary:targeted">Targeted Player</a> obtaining <a href="#tutorial-anti-fun">Anti-Fun</a> for example, that can still be used to negate your Win. It is also a possibility that while <a href="#glossary:draw">Drawing</a> with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw Effect</a> Chaos Card could charge everyone, including you, Card/s that would also cancel your win.</li>
+<li>There is also the possibility of the <a href="#glossary:targeted">Targeted Player</a> obtaining <a href="#card:tutorial-anti-fun">Anti-Fun</a> for example, that can still be used to negate your Win. It is also a possibility that while <a href="#glossary:draw">Drawing</a> with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw Effect</a> Chaos Card could charge everyone, including you, Card/s that would also cancel your win.</li>
 </ul>
 </div>
 </li>
@@ -339,8 +339,8 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>If the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-stun">Stun</a> Chaos Card is in play and <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-reverse-stun">Reverse Stun</a> is played on the same Player, the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-reverse-stun">Reverse Stun</a> Chaos Card must be <a href="#glossary:finalise">Finalised</a> before the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-stun">Stun</a> Chaos Card can be.</li>
-<li>If the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-stun">Stun</a> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Their Next Turn</a> due to a <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-skip">Skip</a> Action Class Card, the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-stun">Stun</a> Chaos Card cannot <a href="#glossary:deactivate">Deactivate</a> due to its User not having a <a href="#glossary:playable-turn">Playable Turn</a> that round.</li>
+<li>If the <a href="#card:tutorial-stun">Stun</a> Chaos Card is in play and <a href="#card:tutorial-reverse-stun">Reverse Stun</a> is played on the same Player, the <a href="#card:tutorial-reverse-stun">Reverse Stun</a> Chaos Card must be <a href="#glossary:finalise">Finalised</a> before the <a href="#card:tutorial-stun">Stun</a> Chaos Card can be.</li>
+<li>If the <a href="#card:tutorial-stun">Stun</a> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Their Next Turn</a> due to a <a href="#card:tutorial-skip">Skip</a> Action Class Card, the <a href="#card:tutorial-stun">Stun</a> Chaos Card cannot <a href="#glossary:deactivate">Deactivate</a> due to its User not having a <a href="#glossary:playable-turn">Playable Turn</a> that round.</li>
 </ul>
 </div>
 </li>
@@ -372,11 +372,11 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Playing the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-discard-chaos-cards">Discard Chaos Cards</a> Chaos Card when you only have Chaos Cards left and you expect to win. Technically, in most cases, the User is last to Discard. Meaning, another Player could Discard their Chaos Cards and beat you to the Win.
+<li>Playing the <a href="#card:tutorial-discard-chaos-cards">Discard Chaos Cards</a> Chaos Card when you only have Chaos Cards left and you expect to win. Technically, in most cases, the User is last to Discard. Meaning, another Player could Discard their Chaos Cards and beat you to the Win.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>“Unless someone else who hasn’t had to Discard yet still has an <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a> Chaos Card.”</li>
+<li>“Unless someone else who hasn’t had to Discard yet still has an <a href="#card:tutorial-anti-fun">Anti-Fun</a> Chaos Card.”</li>
 </ul>
 </div>
 </li>
@@ -396,7 +396,7 @@ loading="lazy"
 <li>When revealed, remove it from the Deck temporarily and follow its Effects.</li>
 <li>All are Reshuffled back into the Deck after all Effects have been resolved.</li>
 <li>If any are revealed while <a href="#glossary:deal">Dealing</a> [including during the initial Flip to form the Discards], return them randomly to the Deck.</li>
-<li>Some have Instant Effects that must be <a href="#glossary:finalise">Finalised</a> before continuing [e.g.: <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-mercy">Mercy</a>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
+<li>Some have Instant Effects that must be <a href="#glossary:finalise">Finalised</a> before continuing [e.g.: <a href="#card:tutorial-mercy">Mercy</a>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
 <li>All Trap Class Chaos Cards cannot be <a href="#glossary:counter">Countered</a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
 </ul>
 </li>
@@ -421,10 +421,10 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>In the case of the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> Chaos Card, the <a href="#glossary:draw">Draw +4 Effect</a> is the Primary Effect, while the Reverse Effect happens first.</li>
+<li>In the case of the <a href="#card:tutorial-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> Chaos Card, the <a href="#glossary:draw">Draw +4 Effect</a> is the Primary Effect, while the Reverse Effect happens first.</li>
 <li>After the Direction of Play Reverses, the previous Player must deal with the Primary <a href="#glossary:draw">Draw Effect</a> by <a href="#glossary:draw">Drawing</a> or <a href="#glossary:respond-in-kind">Responding in Kind</a>.</li>
 <li>However, once the Primary <a href="#glossary:draw">Draw Effect</a> has been resolved, the next Player can act upon the Secondary Reverse Effect.</li>
-<li>Even if the <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> was called Blue, the next Player can play any Coloured <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-reverse">Reverse</a>.</li>
+<li>Even if the <a href="#card:tutorial-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> was called Blue, the next Player can play any Coloured <a href="#card:tutorial-reverse">Reverse</a>.</li>
 </ul>
 </div>
 </li>
@@ -441,9 +441,9 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>Compare <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-nou">NOU</a> [a Lv2 Counter Class Chaos Card from the Core Game] and <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-not-me">NOT ME</a> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
-<li><a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-not-me">NOT ME</a> [Lv3] can Counter Itself &amp; <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-nou">NOU</a> [Lv2].</li>
-<li>Whereas <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-nou">NOU</a> [Lv2] can Counter Itself but cannot Counter <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-not-me">NOT ME</a> [Lv3].
+<li>Compare <a href="#card:tutorial-nou">NOU</a> [a Lv2 Counter Class Chaos Card from the Core Game] and <a href="#card:tutorial-not-me">NOT ME</a> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
+<li><a href="#card:tutorial-not-me">NOT ME</a> [Lv3] can Counter Itself &amp; <a href="#card:tutorial-nou">NOU</a> [Lv2].</li>
+<li>Whereas <a href="#card:tutorial-nou">NOU</a> [Lv2] can Counter Itself but cannot Counter <a href="#card:tutorial-not-me">NOT ME</a> [Lv3].
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
@@ -451,7 +451,7 @@ loading="lazy"
 </ul>
 </div>
 </li>
-<li><a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-nou">NOU</a> can Counter <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a> if played as your last Card.</li>
+<li><a href="#card:tutorial-anti-fun">Anti-Fun</a> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <a href="#card:tutorial-nou">NOU</a> can Counter <a href="#card:tutorial-anti-fun">Anti-Fun</a> if played as your last Card.</li>
 </ul>
 </div>
 </li>
@@ -493,7 +493,7 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li><a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-draw-2">"Coloured" Draw +2"</a> &amp; <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-chaos-draw-4">Chaos Draw +4</a> from the Core Game.</li>
+<li><a href="#card:tutorial-draw-2">"Coloured" Draw +2"</a> &amp; <a href="#card:tutorial-chaos-draw-4">Chaos Draw +4</a> from the Core Game.</li>
 </ul>
 </div>
 </li>
@@ -505,7 +505,7 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>A lot of Expansion Chaos Cards use this Effect such as the Royal Knight Class <a href="/games/01-a-crazy-8s-tutorial-cards#crazy-8s-jack-knight">Jack's Knight</a> from the Oblivion Expansion. It changes the rules for your Main Phase, allowing 3 playable Cards to be played instead of just 1.
+<li>A lot of Expansion Chaos Cards use this Effect such as the Royal Knight Class <a href="#card:crazy-8s-jack-knight">Jack's Knight</a> from the Oblivion Expansion. It changes the rules for your Main Phase, allowing 3 playable Cards to be played instead of just 1.
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -544,11 +544,11 @@ loading="lazy"
 </div>
 </li>
 <li>Victory Conditions: Victory Conditions are checked during this Phase.</li>
-<li>Chaos Card Activation: “Most cards do not use this, but one does come to mind.”
+<li>Chaos Card Activation: “Most Cards do not use this, but one does come to mind.”
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>That example is the Counter Class Chaos Card: <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to <a href="#glossary:deal">Deal</a> 5 extra Cards to yourself. At this point, your Victory Condition checks for No Cards Left, finds Cards and cancels itself, completing your Turn’s End Phase.</li>
+<li>That example is the Counter Class Chaos Card: <a href="#card:tutorial-anti-fun">Anti-Fun</a>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to <a href="#glossary:deal">Deal</a> 5 extra Cards to yourself. At this point, your Victory Condition checks for No Cards Left, finds Cards and cancels itself, completing your Turn’s End Phase.</li>
 </ul>
 </div>
 </li>
@@ -619,7 +619,7 @@ loading="lazy"
 </li>
 <li>Unique Targeting Types:
 <ul>
-<li>Victory Targeting: This is what <a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a> uses to stop someone from Winning.</li>
+<li>Victory Targeting: This is what <a href="#card:tutorial-anti-fun">Anti-Fun</a> uses to stop someone from Winning.</li>
 <li>Unknown Targeting: Multiple Targeting Types available.</li>
 <li>Assassin Targeting: Only Targets the Effects of the Assassin Chaos Card.</li>
 <li>Restriction Targeting: Targets the Restrictions of Chaos Cards.</li>
@@ -657,7 +657,7 @@ loading="lazy"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li><a href="/games/01-a-crazy-8s-tutorial-cards#tutorial-anti-fun">Anti-Fun</a> allows You to cancel a Player's Win.</li>
+<li><a href="#card:tutorial-anti-fun">Anti-Fun</a> allows You to cancel a Player's Win.</li>
 </ul>
 </div>
 </li>

@@ -1,7 +1,7 @@
 ---
 gameId: "01-soloverse-crazy-8s"
 title: "01-A Soloverse Crazy 8s Game Rules"
-type: "cards"
+type: "rules"
 ---
 
 <div class="meta-tag">👥 Ages 7+, 3-10 Players • v14.0.0</div>
@@ -21,6 +21,9 @@ type: "cards"
 </li>
 <li class="matrix-item-heading">
 <a href="#crazy-8s-setup" class="matrix-link">SETUP</a>
+</li>
+<li class="matrix-item-heading">
+<a href="#crazy-8s-expansion-setup" class="matrix-link">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</a>
 </li>
 <li class="matrix-item-heading">
 <a href="#crazy-8s-how-to-play" class="matrix-link">HOW TO PLAY</a>
@@ -82,7 +85,7 @@ type: "cards"
 <li>Choose who <a href="#glossary:deal">Deals</span></strong></a> first [alternate the Dealer clockwise after each game].</li>
 <li>As a group, help Shuffle the Deck, then the Dealer <a href="#glossary:deal">Deals</span></strong></a> Each Player 7 Cards face-down [watch out for the face-up Trap Class Chaos Cards – return them randomly to the Deck before continuing to <a href="#glossary:deal">Deal</span></strong></a>].</li>
 <li>Place the remainder of the Cards face-down as a Deck.</li>
-<li>Place the <strong>"Direction Of Play" [Blue/Clockwise Side]</strong> and the <strong>"Play To The Side Of The Discards"</strong> Setup Cards face-up on either side of the Discards, where everyone can see them [Remember to Flip the <strong>"Direction Of Play"</strong> Setup Card it every time a Reverse Effect Activates].</li>
+<li>Place the <a href="#card:crazy-8s-direction-of-play">Direction of Play [Blue Side Up]</a> and the <a href="#card:crazy-8s-play-to-the-side-of-the-discards">Play to the Side of the Discards</a> Setup Cards face-up on either side of the Discards, where everyone can see them [Remember to Flip the <a href="#card:crazy-8s-direction-of-play">Direction of Play</a> Setup Card it every time a Reverse Effect Activates].</li>
 <li>If using the Core Extension, place "Recycle" Setup Card face-up next to the Deck and Discards, where all Players can reach it.</li>
 <li>Flip the top Card of the Deck over to begin the Discards:
 <ol type="a">
@@ -105,6 +108,88 @@ alt="Soloverse Deck-Builder Game Setup Grid Diagram"
 loading="lazy"
 />
 <div class="image-caption">Game Layout.</div>
+</div>
+
+<!-- EXPANSION SETUP -->
+<div id="crazy-8s-expansion-setup">
+<div class="rules-box">
+<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
+<div class="rules-box">
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>For a Full List of Compatible Expansions, see <a href="#crazy-8s-compat-expansions">Compatible Expansions</a>.</li>
+<li>The following list shows any Compatible Expansions that require additional Setup beyond simply adding to the Deck before initial Shuffling and <a href="#glossary:deal">Dealing</a>.</li>
+</ul>
+</div>
+<ol>
+<p><strong>OBIVION EXPANSION:</strong></p>
+<ol>
+<li>Choose whether or not to include the <a href="#card:crazy-8s-royal-knights-call-to-arms">Royal Knights - A Call to Arms</a> Revealing Trap Class Chaos Card.</li>
+</ol>
+<p><strong>SINGULARITY EXPANSION:</strong></p>
+<ol>
+<li>Choose whether or not to include the <a href="#card:crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Revealing Trap Class Chaos Card.
+<div class="tip-box">
+<strong>TIP NOTES:</strong>
+<ul>
+<li>Shuffle these 3 Cards into the Deck separately to each other to avoid Drawing more than 1 of them in succession.</li>
+</ul>
+</div>
+</li>
+</ol>
+<p><strong>BIO-HAZARD EXPANSION:</strong></p>
+<ol>
+<li>Remove both <a href="#card:crazy-8s-poison">Poison</a> Trap Class Chaos Cards from the Core Game, as they have been re-released with a new design in this Expansion Pack.</li>
+</ol>
+<p><strong>COLOURED EXTENSIONS:</strong></p>
+<ol>
+<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add them to the Deck before initial Shuffling and Dealing.
+<div class="note-box">
+<strong>TIP:</strong>
+<ul>
+<li>Keep to any 6-8 Colours for a normal game. Add additional Colours if playing with a larger number of Players or if an extended game time is desired.</li>
+</ul>
+</div>
+</li>
+</ol>
+<p><strong>CONTINGENCY I & II EXPANSIONS:</strong></p>
+<ol>
+<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add the corresponding Trap Class Chaos Cards for those Colours from the Contingency I & II Expansions to the Deck before initial Shuffling and Dealing.</li>
+</ol>
+<p><strong>CATACLYSM EXPANSION:</strong></p>
+<ol>
+<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
+<li>Shuffle the Cataclysm Side Deck and Deal all 6 Ancient Stone Class Chaos Cards, one at a time, Face-Up in front of all Players.
+<div class="note-box">
+<strong>NOTE:</strong>
+<ul>
+<li>Ignore if some miss out or if some have more than one [everyone should have a chance over the game].</li>
+</ul>
+</div>
+</li>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTE:</strong>
+<ul>
+<li>Remove the Unrestriction Stone and Deal 2 Ancient Stone Class Chaos Cards to both Players.</li>
+</ul>
+</div>
+</ol>
+<p><strong>FIELD DECK EXPANSION:</strong></p>
+<ol>
+<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
+<li>Take all Field Class Chaos Cards and form the Field Deck by Shuffling it.</li>
+<li>Flip the Top Card of the Field Deck over to form the Field Discards before starting Play.</li>
+</ol>
+<p><strong>ARCHITECT EXPANSION:</strong></p>
+<ol>
+<li>Take all Architect Class Chaos Cards and Shuffle them and Deal 1 face-down to each Player.</li>
+</ol>
+<div class="return-link-wrapper">
+<a href="#crazy-8s-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
+</div>
+</div>
+</div>
 </div>
 
 <!-- HOW TO PLAY -->
@@ -152,7 +237,7 @@ loading="lazy"
 <div class="rules-box">
 <div id="victory-conditions-01">
 <ol>
-<li>While placing your second last card, choose whether to indicate that you have one card left to the group or not by stating “Solo!”
+<li>While placing your second last Card, choose whether to indicate that you have one Card left to the group or not by stating “Solo!”
 <ul>
 <li>While it is common courtesy to announce your last Card, I am not forcing a Rule to do so. Therefore, you are encouraged to use the tactic of hiding this information.</li>
 <li>However, if you do not and another Player notices before the next Player plays or DRAWS a Card, they can still call you out on it by saying “Solo!”. If they do, you must <a href="#glossary:draw">Draw</span></strong></a> 2 Cards.</li>
@@ -162,7 +247,7 @@ loading="lazy"
 </div>
 <div id="victory-conditions-02">
 <ol start="2">
-<li>Possessing no cards at the end of your Turn.
+<li>Possessing no Cards at the end of your Turn.
 <ul>
 <li>If at the end of your Turn you still have no Cards, the game ends and you win!</li>
 <li>Points can be scored if desired [see: <a href="#crazy-8s-scoring">Scoring</a>], and play can restart if desired.</li>
@@ -172,14 +257,14 @@ loading="lazy"
 </div>
 <div id="victory-conditions-03">
 <ol start="3">
-<li>If the last card played in a round has a <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a>, continue play until someone is forced to <a href="#glossary:draw">Draw</span></strong></a> cards.
+<li>If the last Card played in a round has a <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a>, continue play until someone is forced to <a href="#glossary:draw">Draw</span></strong></a> Cards.
 <ul>
 <li>Someone must <a href="#glossary:draw">Draw</span></strong></a> from the last <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a> Card. Until that happens, your Win is not guaranteed...</li>
 <li>If you play a <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a> Card as your last Card and a Player/s <a href="#glossary:respond-in-kind">Respond in Kind</span></strong></a>, and in doing so, brings the <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a> back to you, with nothing to defend yourself with you must bear the consequences of the <a href="#glossary:draw">Draw</span></strong></a> or <a href="#glossary:deal">Deal Effect</span></strong></a> you initiated, cancelling your Win.
 <div class="note-box">
 <strong>NOTE:</strong>
 <ul>
-<li>There is also the possibility of the Drawer obtaining <strong>"Anti-Fun"</strong> for example, that can still be used to negate your Win. It is also a possibility that while <a href="#glossary:draw">Drawing</span></strong></a> with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw Effect</span></strong></a> Chaos Card could charge everyone, including you, Card/s that would also cancel your win.</li>
+<li>There is also the possibility of the Drawer obtaining <a href="#card:crazy-8s-anti-fun">Anti-Fun</a> for example, that can still be used to negate your Win. It is also a possibility that while <a href="#glossary:draw">Drawing</span></strong></a> with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw Effect</span></strong></a> Chaos Card could charge everyone, including you, Card/s that would also cancel your win.</li>
 </ul>
 </div>
 </li>
@@ -344,7 +429,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>“The <strong>"Recycle"</strong> Setup Card from the Core Extension can give you options here.”</li>
+<li>“The <a href="#card:crazy-8s-recycle">Recycle</a> Setup Card from the Core Extension can give you options here.”</li>
 </ul>
 </div>
 </li>
@@ -365,8 +450,8 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>If the <strong>"Stun"</strong> Chaos Card is in play and <strong>"Vaccine"</strong> is played, the <strong>"Stun"</strong> Chaos Card cannot Deactivate [and Stun its target’s Turn] until <strong>"Vaccine"</strong> has finished.</li>
-<li>If the <strong>"Vaccine"</strong> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Thier Next Turn</span></strong></a>, the <strong>"Vaccine"</strong> Chaos Card cannot Deactivate [allowing Chaos Cards to be played/activated again] due to its User not having a <a href="#glossary:playable-turn">Playable Turn</span></strong></a> that round.</li>
+<li>If the <a href="#card:crazy-8s-stun">Stun</a> Chaos Card is in play and <a href="#card:crazy-8s-vaccine">Vaccine</a> is played, the <a href="#card:crazy-8s-stun">Stun</a> Chaos Card cannot Deactivate [and Stun its target’s Turn] until <a href="#card:crazy-8s-vaccine">Vaccine</a> has finished.</li>
+<li>If the <a href="#card:crazy-8s-vaccine">Vaccine</a> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Thier Next Turn</span></strong></a>, the <a href="#card:crazy-8s-vaccine">Vaccine</a> Chaos Card cannot Deactivate [allowing Chaos Cards to be played/activated again] due to its User not having a <a href="#glossary:playable-turn">Playable Turn</span></strong></a> that round.</li>
 </ul>
 </div>
 </li>
@@ -394,18 +479,14 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Playing the <strong>"Discard Chaos Cards"</strong> Chaos Card when you only have Chaos Cards left and you expect to win. Technically, in most cases, the User is last to Discard. Meaning, another Player could Discard their Chaos Cards and beat you to the Win.</li>
-</ul>
-</div>
+<li>Playing the <a href="#card:crazy-8s-discard-chaos-cards">Discard Chaos Cards</a> Chaos Card when you only have Chaos Cards left and you expect to win. Technically, in most cases, the User is last to Discard. Meaning, another Player could Discard their Chaos Cards and beat you to the Win.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>“Unless someone else who hasn’t had to Discard yet still has an <strong>"Anti-Fun"</strong> Chaos Card.”</li>
+<li>“Unless someone else who hasn’t had to Discard yet still has an <a href="#card:crazy-8s-anti-fun">Anti-Fun</a> Chaos Card.”</li>
 </ul>
 </div>
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
+</li>
 <li>Chaos Cards that force all Players to Group Discard 1 more Cards. Observing the Turn Order grants the last Player [in most cases the User] the advantage to choose the Card that continues play.</li>
 </ul>
 </div>
@@ -420,7 +501,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <li>When revealed, remove it from the Deck temporarily and follow its Effects.</li>
 <li>All are Reshuffled back into the Deck after all Effects have been resolved.</li>
 <li>If any are revealed while <a href="#glossary:deal">Dealing</span></strong></a> [including during the initial Flip to form the Discards], return them randomly to the Deck.</li>
-<li>Some have Instant Effects that must be Finalised before continuing [e.g.: <strong>"Mercy"</strong>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
+<li>Some have Instant Effects that must be Finalised before continuing [e.g.: <a href="#card:crazy-8s-mercy">Mercy</a>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
 <li>All Trap Class Chaos Cards cannot be <a href="#glossary:counter">Countered</span></strong></a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
 </ul>
 </li>
@@ -441,10 +522,10 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>In the case of the <strong>"Chaos Draw +4 Reverse"</strong> Chaos Card, the <a href="#glossary:draw">Draw +4 Effect</span></strong></a> is the Primary Effect, while the Reverse Effect happens first.</li>
+<li>In the case of the <a href="#card:crazy-8s-chaos-draw-4">Chaos Draw +4</a> Chaos Card, the <a href="#glossary:draw">Draw +4 Effect</span></strong></a> is the Primary Effect, while the Reverse Effect happens first.</li>
 <li>After the Direction of Play Reverses, the previous Player must deal with the Primary <a href="#glossary:draw">Draw Effect</span></strong></a> by <a href="#glossary:draw">Drawing</span></strong></a> or <a href="#glossary:respond-in-kind">Responding in Kind</span></strong></a>.</li>
 <li>However, once the Primary <a href="#glossary:draw">Draw Effect</span></strong></a> has been resolved, the next Player can act upon the Secondary Reverse Effect.</li>
-<li>Even if the <strong>"Chaos Draw +4 Reverse"</strong> was called Blue, the next Player can play any Coloured <strong>"Reverse"</strong>.</li>
+<li>Even if the <a href="#card:crazy-8s-chaos-draw-4">Chaos Draw +4</a> was called Blue, the next Player can play any <a href="#card:crazy-8s-reverse">Coloured Reverse</a>.</li>
 </ul>
 </div>
 </li>
@@ -459,21 +540,22 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li>Compare <strong>"Nou"</strong> [a Lv2 Counter Class Chaos Card from the Core Game] and <strong>"Not Me"</strong> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
-<li><strong>"Not Me"</strong> [Lv3] can Counter Itself &amp; <strong>"Nou"</strong> [Lv2].</li>
-<li>Whereas <strong>"Nou"</strong> [Lv2] can Counter Itself but cannot Counter <strong>"Not Me"</strong> [Lv3].</li>
+<li>Compare <a href="#card:crazy-8s-nou">NOU</a> [a Lv2 Counter Class Chaos Card from the Core Game] and <a href="#card:crazy-8s-not-me">NOT ME</a> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
+<li><a href="#card:crazy-8s-not-me">NOT ME</a> [Lv3] can Counter Itself &amp; <a href="#card:crazy-8s-nou">NOU</a> [Lv2].</li>
+<li>Whereas <a href="#card:crazy-8s-nou">NOU</a> [Lv2] can Counter Itself but cannot Counter <a href="#card:crazy-8s-not-me">NOT ME</a> [Lv3].</li>
 </ul>
 </div>
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
-<li>Keep in mind that there are Specifically <a href="#glossary:counter">Countered</span></strong></a> situations that contradict this Important Note.</li>
-</ul>
-</div>
+<li>Keep in mind that there are Specifically <a href="#glossary:counter">Countered</span></strong></a> situations that contradict this Important Note.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li><strong>"Anti-Fun"</strong> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <strong>"Nou"</strong> can Counter <strong>"Anti-Fun"</strong> if played as your last Card.</li>
+<li><a href="#card:crazy-8s-anti-fun">Anti-Fun</a> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <a href="#card:crazy-8s-nou">NOU</a> can Counter <a href="#card:crazy-8s-anti-fun">Anti-Fun</a> if played as your last Card.</li>
+</ul>
+</div>
+</li>
 </ul>
 </div>
 </li>
@@ -509,7 +591,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li><strong>"Draw +2"</strong> &amp; <strong>"Chaos Draw +4"</strong> from the Core Game.</li>
+<li><a href="#card:crazy-8s-draw-2">Coloured Draw +2</a> &amp; <a href="#card:crazy-8s-chaos-draw-4">Chaos Draw +4</a> from the Core Game.</li>
 </ul>
 </div>
 </li>
@@ -521,7 +603,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>A lot of Expansion Chaos Cards use this Effect such as the Royal Knight Class <strong>"Jack’s Knight"</strong> from the Oblivion Expansion. It changes the rules for your Main Phase, allowing 3 playable Cards to be played instead of just 1.</li>
+<li>A lot of Expansion Chaos Cards use this Effect such as the Royal Knight Class <a href="#card:crazy-8s-jacks-knight">Jack's Knight</a> from the Oblivion Expansion. It changes the rules for your Main Phase, allowing 3 playable Cards to be played instead of just 1.</li>
 </ul>
 </div>
 </li>
@@ -552,11 +634,11 @@ The more Players you have the longer the game takes, but the more points you’l
 </div>
 </li>
 <li>Victory Conditions: Victory Conditions are checked during this Phase.</li>
-<li>Chaos Card Activation: “Most cards do not use this, but one does come to mind.”
+<li>Chaos Card Activation: “Most Cards do not use this, but one does come to mind.”
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>That example is the Counter Class Chaos Card: <strong>"Anti-Fun"</strong>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to <a href="#glossary:deal">Deal</span></strong></a> 5 extra Cards to yourself. At this point, your Victory Condition checks for No Cards Left, finds Cards and cancels itself, completing your Turn’s End Phase.</li>
+<li>That example is the Counter Class Chaos Card: <a href="#card:crazy-8s-anti-fun">Anti-Fun</a>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to <a href="#glossary:deal">Deal</span></strong></a> 5 extra Cards to yourself. At this point, your Victory Condition checks for No Cards Left, finds Cards and cancels itself, completing your Turn’s End Phase.</li>
 </ul>
 </div>
 </li>
@@ -773,7 +855,7 @@ The more Players you have the longer the game takes, but the more points you’l
 </li>
 <li>Unique Targeting Types:
 <ul>
-<li>Victory Targeting: This is what <strong>"Anti-Fun"</strong> uses to stop someone from Winning.</li>
+<li>Victory Targeting: This is what <a href="#card:crazy-8s-anti-fun">Anti-Fun</a> uses to stop someone from Winning.</li>
 <li>Unknown Targeting: Multiple Targeting Types available.</li>
 <li>Assassin Targeting: Only Targets the Effects of the Assassin Chaos Card.</li>
 <li>Restriction Targeting: Targets the Restrictions of Chaos Cards.</li>
@@ -812,8 +894,8 @@ The more Players you have the longer the game takes, but the more points you’l
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li><strong>"ANTI-FUN"</strong> allows You to cancel a Player's Win.</li>
-<li><strong>"CURE"</strong> allows You to cancel a Trap Class Chaos Card from any of the: Bio-Hazard, Patient Zero or Pandemic Expansions and remove it from the Game.</li>
+<li><a href="#card:crazy-8s-anti-fun">Anti-Fun</a> allows You to cancel a Player's Win.</li>
+<li><a href="#card:crazy-8s-cure">Cure</a> allows You to cancel a Trap Class Chaos Card from any of the: Bio-Hazard, Patient Zero or Pandemic Expansions and remove it from the Game.</li>
 </ul>
 </div>
 </li>

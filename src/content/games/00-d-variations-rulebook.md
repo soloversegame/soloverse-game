@@ -46,13 +46,16 @@ type: "rules"
 <div class="rules-box">
 <h4>[01: ADDITION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Every Number Card Played must be Higher than the Previous one Played.</li>
-<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
-</ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
+<li>Every Number Card Played Must be Equal to or Higher than the Previous one Played.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>0, 1, 1, 4, 9…</li>
+</ul>
+</div>
 </li>
+<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
 <div class="return-link-wrapper">
 <a href="#variations-rulebook-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
@@ -65,13 +68,16 @@ type: "rules"
 <div class="rules-box">
 <h4>[02: SUBTRACTION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Every Number Card Played must be Lower than the Previous one Played.</li>
-<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
-</ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
+<li>Every Number Card Played Must be Equal to or Lower than the Previous one Played.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>9, 9, 5, 4, 4…</li>
+</ul>
+</div>
 </li>
+<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
 <div class="return-link-wrapper">
 <a href="#variations-rulebook-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
@@ -84,18 +90,14 @@ type: "rules"
 <div class="rules-box">
 <h4>[03: ESCALATION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Every Number Card Played must be Sequentially Higher than the Previous one Played.
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
+<li>Every Number Card Played Must be Sequentially Higher than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
 <li>0, 1, 2, 3, 4…</li>
 </ul>
 </div>
-</li>
-</ol>
 </li>
 <li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
@@ -110,18 +112,14 @@ type: "rules"
 <div class="rules-box">
 <h4>[04: REDUCTION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Every Number Card Played must be Sequentially Lower than the Previous one Played.
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
+<li>Every Number Card Played Must be Sequentially Lower than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
 <li>9, 8, 7, 6…</li>
 </ul>
 </div>
-</li>
-</ol>
 </li>
 <li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
@@ -136,18 +134,14 @@ type: "rules"
 <div class="rules-box">
 <h4>[05: SUCCESSION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Every Number Card Played must be Sequentially Higher or Lower than the Previous one Played.
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
+<li>Every Number Card Played Must be Sequentially Higher or Lower than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
 <li>5, 4, 5, 6, 7, 6…</li>
 </ul>
 </div>
-</li>
-</ol>
 </li>
 <li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
@@ -162,13 +156,16 @@ type: "rules"
 <div class="rules-box">
 <h4>[06: REPLICATION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Game Rulebook being Played.</li>
-<li>The Main Changes are as Follows:
-<ol type="a">
-<li>Multiple Copies of Number Cards can be Played if they are of Equal Value.</li>
-<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
-</ol>
+<li>Multiple Copies of Number Cards Can be Played if they are of Equal Value.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>9, 9, 9, 9, 9…</li>
+</ul>
+</div>
 </li>
+<li>The final Coloured Number Card You Play determines the Colour moving forward.</li>
+<li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
 <div class="return-link-wrapper">
 <a href="#variations-rulebook-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
@@ -181,28 +178,21 @@ type: "rules"
 <div class="rules-box">
 <h4>[07: DECEPTION]</h4>
 <ol>
-<li>Follow all Rules for [02-A] Soloverse [Karma].</li>
-<li>The Main Changes are that on your turn, you place Your Cards Face-Down instead, calling out what Cards you placed and how many there were, mimicking Soloverse [Cheat]’s Rules.
+<li>On your turn, You place Your Cards face-down instead, calling out what Cards you placed, mimicking Soloverse [Cheat]’s Rules.
 <div class="note-box">
-<strong>NOTE:</strong>
+<strong>NOTES:</strong>
 <ul>
 <li>You do not have to tell the truth about the number of cards or their value.</li>
 </ul>
 </div>
 </li>
 <li>Cheating is allowed. But you will be penalised for getting caught.</li>
-<li>Play continues likewise, with the next Player doing the same.
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>At any point, any other Player can call “Cheat!” At which point the last Player who put down must reveal their cards.
+<li>At any point, any other Player Can call “Deception!” At which point the last Player who put down Must reveal their cards.
 <ol type="a">
-<li>If the Player was in fact cheating, They must now pick up the entire Discards.</li>
-<li>If the Player was indeed telling the truth, the Challenging Player must pick up the entire Discards instead!</li>
+<li>If the Player was in fact Cheating, They Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>If the Player was indeed telling the truth, the Challenging Player Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
+<li>Finally, in the case of Chaos Draw Cards with a Challenge Note [such as <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a>], the above Penalty is applied on top of the existing Challenge Penalty for an Illegal Play of such a Card.</li>
 </ol>
-</li>
-</ul>
-</div>
 </li>
 </ol>
 <div class="return-link-wrapper">
@@ -216,8 +206,7 @@ type: "rules"
 <div class="rules-box">
 <h4>[08: NORMALISATION]</h4>
 <ol>
-<li>Follow all Rules for the Soloverse Rulebook being Played.</li>
-<li>There are no Changes.</li>
+<li>Follow all Rules for [01-A] Soloverse [Crazy 8’s].</li>
 </ol>
 <div class="return-link-wrapper">
 <a href="#variations-rulebook-contents" class="return-link">🔝 Return to Rulebook Contents List</a>

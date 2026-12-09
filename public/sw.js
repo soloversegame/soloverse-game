@@ -6,9 +6,8 @@ const ASSET_CACHE_VERSION = 'soloverse-v1-engine';
 // All game rules and card text are baked directly into '/' by Astro. 
 const CRITICAL_STATIC_MANIFEST = [
   '/',
-  '/index.html',
   '/manifest.webmanifest',
-  '/assets/images/layouts/soloverse-logo.png' // 🚀 Kept exactly as your project has it!
+  '/assets/images/layouts/soloverse-logo.png'
 ];
 
 // Installation Lifecycle: Force cache deployment immediately

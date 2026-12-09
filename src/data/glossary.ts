@@ -130,5 +130,15 @@ export const glossary: Record<string, GlossaryEntry> = {
       },
     ],
     searchable: false
+  },
+  "deck-builder-level-up-deck": {
+    title: "What is the Level Up Deck?",
+    definition: "A Side Deck consisting of [from Bottom to Top]: A random Chaos Draw +5, A random Chaos Draw +4, A random Chaos Draw +3. A random Chaos Draw +2. You May only Flip over the Top Card of Your Level Up Deck.",
+    searchable: false
+  },
+  "deck-builder-discard": {
+    title: "Discarding in the Deck-Builder",
+    definition: "Separate from Playing. Discarding Chaos Cards is considered a Cost to Buy from the Tiered 2-4 Trade Rows and Level Up Deck. As the Name suggests, you do not Play These Chaos Cards, but Discard them. Therefore You also do not receive Their Effects.",
+    searchable: false
   }
 };

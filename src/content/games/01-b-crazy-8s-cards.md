@@ -1088,7 +1088,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>Declare a Number [0-9].</li>
-<li>Discard the Top card of the Deck until a Number Card [0-9] is Revealed.</li>
+<li>Discard the Top Card of the Deck until a Number Card [0-9] is Revealed.</li>
 <li>The Number that is Revealed determines one of the following Effects:
 <ol type="a">
 <li><strong><span style="color: #3b82f6;">Any Other Number:</span></strong> The Number of Cards all other Players <a href="#glossary:draw">Draw</a>.</li>
@@ -1837,7 +1837,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -1963,7 +1963,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2108,7 +2108,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2247,7 +2247,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2366,7 +2366,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2497,7 +2497,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
+<li>Ancient Stone Class Chaos Cards May NOT count towards Your Hand’s Card count [so You Can still win with no Cards even if You possess one], but they Can still be stolen via Card Swapping means; however, if doing this, You Can only Swap Hand Cards or Ancient Stone Class Chaos Cards.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
@@ -2581,6 +2581,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
 <li>Every Number Card Played Must be Equal to or Higher than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
@@ -2619,12 +2620,12 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>You do not have to tell the truth about the number of cards or their value.</li>
+<li>You do not have to tell the truth about the number of Cards or their value.</li>
 </ul>
 </div>
 </li>
 <li>Cheating is allowed. But you will be penalised for getting caught.</li>
-<li>At any point, any other Player Can call “Deception!” At which point the last Player who put down Must reveal their cards.
+<li>At any point, any other Player Can call “Deception!” At which point the last Player who put down Must reveal their Cards.
 <ol type="a">
 <li>If the Player was in fact Cheating, They Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
 <li>If the Player was indeed telling the truth, the Challenging Player Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
@@ -2656,6 +2657,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
 <li>Every Number Card Played Must be Sequentially Higher than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
@@ -2716,6 +2718,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
 <li>Every Number Card Played Must be Sequentially Lower than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
@@ -2758,6 +2761,7 @@ type: "cards"
 </ul>
 </div>
 </li>
+<li>The final Coloured Number Card You Play determines the Colour moving forward.</li>
 <li>Any Action or Chaos Card Played are resolved as normal [e.g.: Choose a Colour to Continue after Resolving a Chaos Card], however it also Resets the Number Played, allowing any to be Played.</li>
 </ol>
 </div>
@@ -2784,6 +2788,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
 <li>Every Number Card Played Must be Equal to or Lower than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
@@ -2818,6 +2823,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
+<li>Other than following the Colour chosen after a Chaos Card reset [Choose a Colour to Continue], You are generally no longer required to follow the Colour in Play.</li>
 <li>Every Number Card Played Must be Sequentially Higher or Lower than the Previous one Played.
 <div class="example-box">
 <strong>EXAMPLE:</strong>
@@ -4831,7 +4837,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -5767,7 +5773,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
@@ -5850,6 +5856,38 @@ type: "cards"
 <li>These Cards do NOT count towards Your Hand Cards or <a href="#glossary:draw">Draw Effect</a> Amount.</li>
 <li>These Cards are Permanent for that game.</li>
 <li>These Cards do NOT have any Effects except the Special Victory Conditions.</li>
+</ul>
+</div>
+<div class="special-victory-condition-note-box">
+<strong>SPECIAL VICTORY CONDITION:</strong>
+<ol type="a">
+<li><strong><span style="color: #3b82f6;">Light, the Rule of the Few:</span></strong> If all Crisis Trap Class Chaos Cards are in play, the game ends and the Player/s with the least amount of them [including NOT having any] Win/Draw.</li>
+<li><strong><span style="color: #a34bf1;">Harmony, the Rule of Balance:</span></strong> Alternating each game:
+<ol type="i">
+<li><strong>Speed, Rule of the First:</strong> The first Player to Reveal a Crisis Trap Class Chaos Card instantly Wins.</li>
+<li><strong>Survival, Rule of the Last:</strong> One by one, each Player Revealing a Crisis Trap Class Chaos Card instantly loses. The last Player without one, Wins.
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTE:</strong>
+<ul>
+<li>This is the best Special Victory Condition for a 2 Player Game. Just add a single Crisis Trap Class Chaos Card to the Deck. Or while 2 Players are left due to others having been removed from the game, just count the next one to be Revealed.</li>
+</ul>
+</div>
+</li>
+</ol>
+<li><strong><span style="color: #f63b3b;">Dark, the Rule of the Many:</span></strong> Once a Player Reveals Their 2nd Crisis Trap Class Chaos Card, the game ends automatically and that Player Wins.</li>
+<li><strong><span style="color: #000000;">Chaos, the Rule of the Impartial:</spn></strong> Simply a Game Timer. If all Crisis Trap Class Chaos Cards are in play, the game ends with no clear Winner [see: (01-A) Soloverse - Crazy 8’s (Game Rulebook): Victory Conditions: Rule 5].</li>
+</ol>
+</div>
+<div class="advanced-box">
+<strong>VARIATION:</strong>
+<ul>
+<li>You can always alter the number of copies to change Game Time.</li>
+</ul>
+</div>
+<div class="note-box">
+<strong>NOTE:</strong>
+<ul>
+<li>If playing with other Expansions that Remove Players from the Game, any Crisis Trap Class Chaos Cards Removed Players have accumulated beforehand will still count towards these Victory Conditions [so even if You have been eliminated, You may still have a chance to Win].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -6793,7 +6831,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>All Players with more than 3 cards in Their Hand now Discard until they have 3 cards in Their Hand.</li>
+<li>All Players with more than 3 Cards in Their Hand now Discard until they have 3 Cards in Their Hand.</li>
 <li>All Players with Less Than 3 Cards in Their Hand now <a href="#glossary:deal">Deal</a> to themselves until they have 3 Cards in Their Hand.</li>
 <li>Continue to <a href="#glossary:draw">Draw</a> if required.</li>
 </ol>
@@ -7294,7 +7332,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-card-definitions-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
