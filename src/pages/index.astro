@@ -770,7 +770,6 @@ const finalizedGames = renderedGames.map((game) => {
                     // 1. Collect all unique same-origin asset URLs currently in the DOM
                     const urlsToCache = new Set([
                         '/',
-                        '/index.html',
                         '/manifest.webmanifest'
                     ]);
 
@@ -821,10 +820,11 @@ const finalizedGames = renderedGames.map((game) => {
                         );
                     }
 
-                    // 4. Also tell Service Worker to check for sw.js updates if registered
+                    // 4. Trigger a background Service Worker check without blocking the UI
                     if ('serviceWorker' in navigator) {
-                        const reg = await navigator.serviceWorker.getRegistration();
-                        if (reg) await reg.update();
+                        navigator.serviceWorker.getRegistration()
+                            .then(reg => { if (reg) reg.update().catch(() => {}); })
+                            .catch(() => {});
                     }
 
                     const timestamp = new Date().toLocaleDateString(undefined, {
