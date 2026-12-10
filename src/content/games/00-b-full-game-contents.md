@@ -26,7 +26,7 @@ type: "rules"
 <li>26 x Toxin/Dark Green Colour Set Cards [2 Copies of all Cards. 0-9, Reverse, Skip and Draw +2]</li>
 <li>26 x Stinger/Yellow Colour Set Cards [2 Copies of all Cards. 0-9, Reverse, Skip and Draw +2]</li>
 <li>26 x Venom/Red Colour Set Cards [2 Copies of all Cards. 0-9, Reverse, Skip and Draw +2]</li>
-<li>26 x Poison/Dark Purple Colour Set Cards [2 Copies of all Cards. 0-9, Reverse, Skip and Draw +2]</li>
+<li><span style="color: #7418ff;">26 x Poison/Dark Purple Colour Set Cards [2 Copies of all Cards. 0-9, Reverse, Skip and Draw +2]</span></li>
 <li>Basic Effect Chaos Cards:
 <ul>
 <li>2 Copies of Anti-Fun</li>
@@ -36,7 +36,7 @@ type: "rules"
 <li>2 Copies of Clone</li>
 <li>2 Copies of Discard Colour</li>
 <li>2 Copies of Discard Chaos Cards</li>
-<li>2 Copies of Elegant Generousity</li>
+<li><span style="color: #7418ff;">2 Copies of Elegant Generousity</span></li>
 <li>1 Copies of Mercy</li>
 <li>2 Copies of NOU</li>
 <li>1 Copies of Poison</li>
@@ -45,14 +45,19 @@ type: "rules"
 <li>3 Copies of Pure Chaos Skip</li>
 <li>2 Copies of Pure Chaos Shuffle Hands</li>
 <li>2 Copies of Reverse Stun</li>
-<li>2 Copies of Scavenger</li>
-<li>2 Copies of Slap</li>
-<li>2 Copies of Anti-Fun</li>
-<li>2 Copies of Steal Turn</li>
+<li><span style="color: #7418ff;">2 Copies of Scavenger</span></li>
+<li><span style="color: #7418ff;">2 Copies of Slap</span></li>
 <li>2 Copies of Stun</li>
+<li>2 Copies of Super Stun</li>
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>Remove the <span style="color: #7418ff;">Marked Purple Card Sets</span> for the Best Tutorial/Introductory Experience.</li>
+<li>Always include the Matching Booster Pack Cards for any Game.</li>
 </ul>
+</div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/00-core-game.png">
+<img src="/assets/images/expansion-icons/00-core-game.webp">
 </div>
 </div>
 </div>
@@ -82,8 +87,14 @@ type: "rules"
 <li>1 Copy of Vaccine</li>
 <li>1 Copy of White Hole</li>
 </ul>
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>Always include the Matching Booster Pack Cards for any Game.</li>
+</ul>
+</div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/01-core-extension.png">
+<img src="/assets/images/expansion-icons/01-core-extension.webp">
 </div>
 </div>
 </div>
@@ -97,16 +108,22 @@ type: "rules"
 <li>1 Copy of Clone</li>
 <li>1 Copy of Discard Colour</li>
 <li>1 Copy of Discard Chaos Cards</li>
-<li>1 Copy of Elegant Generousity</li>
+<li><span style="color: #7418ff;">1 Copy of Elegant Generousity</span></li>
 <li>1 Copy of Mercy</li>
 <li>1 Copy of NOU</li>
 <li>1 Copy of Poison</li>
 <li>1 Copy of Reverse Stun</li>
-<li>1 Copy of Scavenger</li>
-<li>1 Copy of Slap</li>
-<li>1 Copy of Anti-Fun</li>
-<li>1 Copy of Steal Turn</li>
+<li><span style="color: #7418ff;">1 Copy of Scavenger</span></li>
+<li><span style="color: #7418ff;">1 Copy of Slap</span></li>
 <li>1 Copy of Stun</li>
+<li>1 Copy of Super Stun</li>
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>Remove the <span style="color: #7418ff;">Marked Purple Card Sets</span> for the Best Tutorial/Introductoary Experience.</li>
+<li>Always include the Matching Booster Pack Cards for any Game.</li>
+</ul>
+</div>
 </ul>
 </li>
 <li>Core Extension Booster Cards:
@@ -128,11 +145,17 @@ type: "rules"
 <li>1 Copy of United We Fall</li>
 <li>1 Copy of Vaccine</li>
 <li>1 Copy of White Hole</li>
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>Always include the Matching Booster Pack Cards for any Game.</li>
+</ul>
+</div>
 </ul>
 </li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/17-core-booster.png">
+<img src="/assets/images/expansion-icons/17-core-booster.webp">
 </div>
 </div>
 </div>
@@ -148,7 +171,7 @@ type: "rules"
 <li>3 Copies of Chaos Draw +3 Skip</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/02-apocalypse-expansion.png">
+<img src="/assets/images/expansion-icons/02-apocalypse-expansion.webp">
 </div>
 </div>
 </div>
@@ -161,7 +184,7 @@ type: "rules"
 <li>3 Copies of Chaos Draw +4 Specific Targeted</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/03-warzone-expansion.png">
+<img src="/assets/images/expansion-icons/03-warzone-expansion.webp">
 </div>
 </div>
 </div>
@@ -177,7 +200,7 @@ type: "rules"
 <li>1 Copy of Chaos Draw +10 Skip</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/04-devastation-expansion.png">
+<img src="/assets/images/expansion-icons/04-devastation-expansion.webp">
 </div>
 </div>
 </div>
@@ -189,7 +212,7 @@ type: "rules"
 <li>1 Copy of Chaos Draw +10 Specific Targeted</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/05-catastrophe-expansion.png">
+<img src="/assets/images/expansion-icons/05-catastrophe-expansion.webp">
 </div>
 </div>
 </div>
@@ -204,7 +227,7 @@ type: "rules"
 <li>1 Copy of Call of the Royal Knights</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/06-oblivion-expansion.png">
+<img src="/assets/images/expansion-icons/06-oblivion-expansion.webp">
 </div>
 </div>
 </div>
@@ -218,7 +241,7 @@ type: "rules"
 <li>1 Copy of Call of the Soloverse</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/07-singularity-expansion.png">
+<img src="/assets/images/expansion-icons/07-singularity-expansion.webp">
 </div>
 </div>
 </div>
@@ -229,7 +252,7 @@ type: "rules"
 <li>12 Copies of Crisis</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/08-crisis-expansion.png">
+<img src="/assets/images/expansion-icons/08-crisis-expansion.webp">
 </div>
 </div>
 </div>
@@ -245,7 +268,7 @@ type: "rules"
 <li>1 Copy of Plague +0 +2 Beside</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.png">
+<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.webp">
 </div>
 </div>
 </div>
@@ -261,7 +284,7 @@ type: "rules"
 <li>1 Copy of Plague +0 +2 Beside Specific Targeted</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/10-patient-zero-expansion.png">
+<img src="/assets/images/expansion-icons/10-patient-zero-expansion.webp">
 </div>
 </div>
 </div>
@@ -277,7 +300,7 @@ type: "rules"
 <li>1 Copy of Pandemic +0 +3 Beside +2 Beside +1 Beside</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/11-pandemic-expansion.png">
+<img src="/assets/images/expansion-icons/11-pandemic-expansion.webp">
 </div>
 </div>
 </div>
@@ -301,7 +324,7 @@ type: "rules"
 <li>2 Copies of Elixir</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/12-containment-expansion.png">
+<img src="/assets/images/expansion-icons/12-containment-expansion.webp">
 </div>
 </div>
 </div>
@@ -317,7 +340,7 @@ type: "rules"
 <li>1 Copy of Discard Poison</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/13-contingency-i-expansion.png">
+<img src="/assets/images/expansion-icons/13-contingency-i-expansion.webp">
 </div>
 </div>
 </div>
@@ -348,7 +371,7 @@ type: "rules"
 <li>1 Copy of Discard Stone</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.png">
+<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.webp">
 </div>
 </div>
 </div>
@@ -362,7 +385,7 @@ type: "rules"
 <li>1 x Copoy of Soloversal Destruction</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/15-doomsday-expansion.png">
+<img src="/assets/images/expansion-icons/15-doomsday-expansion.webp">
 </div>
 </div>
 </div>
@@ -380,7 +403,7 @@ type: "rules"
 <li>2 x Copies of Ancient War</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/16-cataclysm-expansion.png">
+<img src="/assets/images/expansion-icons/16-cataclysm-expansion.webp">
 </div>
 </div>
 </div>
@@ -399,7 +422,7 @@ type: "rules"
 <li>3 x Copies of Field Transformation</li>
 </ul>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/18-field-deck-expansion.png">
+<img src="/assets/images/expansion-icons/18-field-deck-expansion.webp">
 </div>
 </div>
 </div>
@@ -421,11 +444,13 @@ type: "rules"
 <li>1 x Copy of Soloversal Singularity</li>
 <li>1 x Copy of System Absolute Zero</li>
 </ul>
+<div class="image-row-container">
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-source-code.png">
+<img src="/assets/images/cards/19-the-architects-source-code.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-deletion.png">
+<img src="/assets/images/cards/19-the-architects-deletion.webp">
+</div>
 </div>
 </div>
 </div>

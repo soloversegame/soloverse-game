@@ -102,9 +102,6 @@ type: "cards"
 <div class="image-container">
 <img src="/assets/images/cards/0000-direction-of-play.webp">
 </div>
-<div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play-anti-clockwise.webp">
-</div>
 </div>
 <div class="discards-box">
 <ul>

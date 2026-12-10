@@ -298,15 +298,17 @@ header {
 .image-row-container {
   display: flex !important;
   flex-wrap: wrap !important;
-  gap: 15px !important;
+  gap: 12px !important;
   justify-content: center !important;
-  margin: 20px 0 !important;
+  align-items: flex-start !important;
+  margin: 14px 0 !important;
   width: 100% !important;
 }
 
 .image-row-container .image-container {
-  flex: 1 1 calc(33.333% - 15px) !important;
-  min-width: 220px !important;
+  flex: 0 1 auto !important;
+  width: fit-content !important;
+  min-width: 0 !important;
   margin: 0 !important;
 }
 
