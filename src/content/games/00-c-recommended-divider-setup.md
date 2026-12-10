@@ -46,13 +46,13 @@ type: "rules"
 </div>
 <div class="image-row-container">
 <div class="image-container">
-<img src="/assets/images/cards/0000-direction-of-play.png">
+<img src="/assets/images/cards/0000-direction-of-play.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.png">
+<img src="/assets/images/cards/0000-play-to-the-side-of-the-discards.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-setup-recycle.png">
+<img src="/assets/images/cards/01-core-extension-setup-recycle.webp">
 </div>
 </div>
 </div>
@@ -73,10 +73,10 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/00-core-game.png">
+<img src="/assets/images/expansion-icons/00-core-game.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/17-core-booster.png">
+<img src="/assets/images/expansion-icons/17-core-booster.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -149,10 +149,10 @@ type: "rules"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/01-core-extension.png">
+<img src="/assets/images/expansion-icons/01-core-extension.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/17-core-booster.png">
+<img src="/assets/images/expansion-icons/17-core-booster.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -194,7 +194,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/02-apocalypse-expansion.png">
+<img src="/assets/images/expansion-icons/02-apocalypse-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -220,16 +220,16 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-reverse.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-reverse.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-skip.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-skip.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-2-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-2-specific-targeted.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -256,7 +256,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/03-warzone-expansion.png">
+<img src="/assets/images/expansion-icons/03-warzone-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -282,16 +282,16 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-reverse.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-reverse.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-skip.png">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-skip.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-3-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-3-specific-targeted.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -316,16 +316,16 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-reverse.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.png">
+<img src="/assets/images/cards/00-core-game-chaos-draw-4-skip.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-4-specific-targeted.png">
+<img src="/assets/images/cards/03-warzone-expansion-chaos-draw-4-specific-targeted.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -354,7 +354,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/04-devastation-expansion.png">
+<img src="/assets/images/expansion-icons/04-devastation-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -380,16 +380,16 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-reverse.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-reverse.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-skip.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5-skip.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-5-specific-targeted.png">
+<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-5-specific-targeted.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -415,7 +415,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/05-catastrophe-expansion.png">
+<img src="/assets/images/expansion-icons/05-catastrophe-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -441,16 +441,16 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-reverse.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-reverse.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-skip.png">
+<img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10-skip.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-10-specific-targeted.png">
+<img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-10-specific-targeted.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -476,7 +476,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/06-oblivion-expansion.png">
+<img src="/assets/images/expansion-icons/06-oblivion-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -499,7 +499,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/07-singularity-expansion.png">
+<img src="/assets/images/expansion-icons/07-singularity-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -519,7 +519,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/08-crisis-expansion.png">
+<img src="/assets/images/expansion-icons/08-crisis-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -540,7 +540,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.png">
+<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -561,7 +561,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/10-patient-zero-expansion.png">
+<img src="/assets/images/expansion-icons/10-patient-zero-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -582,7 +582,7 @@ type: "rules"
 </li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/11-pandemic-expansion.png">
+<img src="/assets/images/expansion-icons/11-pandemic-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -596,7 +596,7 @@ type: "rules"
 <li>CONTAINMENT EXPANSION</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/12-containment-expansion.png">
+<img src="/assets/images/expansion-icons/12-containment-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -610,10 +610,10 @@ type: "rules"
 <li>CONTINGENCY I & II EXPANSIONS</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/13-contingency-i-expansion.png">
+<img src="/assets/images/expansion-icons/13-contingency-i-expansion.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.png">
+<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -627,7 +627,7 @@ type: "rules"
 <li>DOOMSDAY EX</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/15-doomsday-expansion.png">
+<img src="/assets/images/expansion-icons/15-doomsday-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -641,7 +641,7 @@ type: "rules"
 <li>CATACLYSM EX</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/16-cataclysm-expansion.png">
+<img src="/assets/images/expansion-icons/16-cataclysm-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -655,7 +655,7 @@ type: "rules"
 <li>FIELD DECK EX</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/expansion-icons/18-field-deck-expansion.png">
+<img src="/assets/images/expansion-icons/18-field-deck-expansion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -669,10 +669,10 @@ type: "rules"
 <li>ARCHITECT EX</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-source-code.png">
+<img src="/assets/images/cards/19-the-architects-source-code.webp">
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/19-the-architects-deletion.png">
+<img src="/assets/images/cards/19-the-architects-deletion.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -686,7 +686,7 @@ type: "rules"
 <li>STONE/GREY</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-13-stone-skip.png">
+<img src="/assets/images/cards/000-13-stone-skip.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -706,7 +706,7 @@ type: "rules"
 <li>PLAGUE/DARK BLUE</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-1-steel-draw-2.png">
+<img src="/assets/images/cards/000-1-steel-draw-2.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -726,7 +726,7 @@ type: "rules"
 <li>DIAMOND/LIGHT BLUE</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-2-diamond-reverse.png">
+<img src="/assets/images/cards/000-2-diamond-reverse.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -746,7 +746,7 @@ type: "rules"
 <li>EMERALD/LIGHT GREEN</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-3-emerald-0.png">
+<img src="/assets/images/cards/000-3-emerald-0.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -766,7 +766,7 @@ type: "rules"
 <li>TOXIN/DARK/GREEN</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-4-toxin-1.png">
+<img src="/assets/images/cards/000-4-toxin-1.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -786,7 +786,7 @@ type: "rules"
 <li>STINGER/YELLOW</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-5-stinger-2.png">
+<img src="/assets/images/cards/000-5-stinger-2.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -806,7 +806,7 @@ type: "rules"
 <li>ACID/ORANGE</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-6-carbon-3.png">
+<img src="/assets/images/cards/000-6-carbon-3.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -826,7 +826,7 @@ type: "rules"
 <li>OAK/LIGHT BROWN</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-7-oak-4.png">
+<img src="/assets/images/cards/000-7-oak-4.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -846,7 +846,7 @@ type: "rules"
 <li>REDWOOD/DARK BROWN</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-8-redwood-5.png">
+<img src="/assets/images/cards/000-8-redwood-5.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -866,7 +866,7 @@ type: "rules"
 <li>VENOM/RED</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-9-venom-6.png">
+<img src="/assets/images/cards/000-9-venom-6.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -886,7 +886,7 @@ type: "rules"
 <li>ROSE/<s>LIGHT RED</s> PINK</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-10-rose-7.png">
+<img src="/assets/images/cards/000-10-rose-7.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -906,7 +906,7 @@ type: "rules"
 <li>AMETHYST/LIGHT PURPLE</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-11-amethyst-8.png">
+<img src="/assets/images/cards/000-11-amethyst-8.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -926,7 +926,7 @@ type: "rules"
 <li>POISON/DARK PURPLE</li>
 </ol>
 <div class="image-container">
-<img src="/assets/images/cards/000-12-poison-9.png">
+<img src="/assets/images/cards/000-12-poison-9.webp">
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
