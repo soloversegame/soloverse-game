@@ -72,11 +72,13 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/expansion-icons/00-core-game.webp">
 </div>
 <div class="image-container">
 <img src="/assets/images/expansion-icons/17-core-booster.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -148,11 +150,13 @@ type: "rules"
 <li>Orange Colour Set + Basic to Moderate Effect Chaos Cards + Matching Core Booster Cards</li>
 </ul>
 </div>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/expansion-icons/01-core-extension.webp">
 </div>
 <div class="image-container">
 <img src="/assets/images/expansion-icons/17-core-booster.webp">
+</div>
 </div>
 </div>
 <div class="rules-box">
@@ -219,6 +223,7 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2.webp">
 </div>
@@ -230,6 +235,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/03-warzone-expansion-chaos-draw-2-specific-targeted.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -281,6 +287,7 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.webp">
 </div>
@@ -292,6 +299,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/03-warzone-expansion-chaos-draw-3-specific-targeted.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -315,6 +323,7 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/00-core-game-chaos-draw-4.webp">
 </div>
@@ -326,6 +335,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/03-warzone-expansion-chaos-draw-4-specific-targeted.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -379,6 +389,7 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/04-devastation-expansion-chaos-draw-5.webp">
 </div>
@@ -390,6 +401,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-5-specific-targeted.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -440,6 +452,7 @@ type: "rules"
 </ol>
 </li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/04-devastation-expansion-chaos-draw-10.webp">
 </div>
@@ -451,6 +464,7 @@ type: "rules"
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/05-catastrophe-expansion-chaos-draw-10-specific-targeted.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -609,11 +623,13 @@ type: "rules"
 <ol start="17">
 <li>CONTINGENCY I & II EXPANSIONS</li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/expansion-icons/13-contingency-i-expansion.webp">
 </div>
 <div class="image-container">
 <img src="/assets/images/expansion-icons/14-contingency-ii-expansion.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -668,11 +684,13 @@ type: "rules"
 <ol start="21">
 <li>ARCHITECT EX</li>
 </ol>
+<div class="image-row-container">
 <div class="image-container">
 <img src="/assets/images/cards/19-the-architects-source-code.webp">
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/19-the-architects-deletion.webp">
+</div>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
