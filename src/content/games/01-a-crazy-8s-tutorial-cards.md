@@ -573,6 +573,12 @@ type: "cards"
 <li>Also Compatible with <a href="#tutorial-reverse">Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -651,6 +657,12 @@ type: "cards"
 <li>Also Compatible with <a href="#tutorial-skip">Skip</a> Action Class Cards after the Draw Effect is <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -700,6 +712,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counter Class LV:1</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Victory Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">

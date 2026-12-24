@@ -1,0 +1,23 @@
+
+1. Always Upload These 4 Core Files (Your Project's Spine)
+
+These four files give the next chat window 100% visibility into your site's layout, styling, popups, and glossary without needing any config or PWA files:
+1. src/pages/index.astro (Games list, layout grid, and offline engine)
+2. src/styles/global.css (All card boxes, grids, and responsive layout rules)
+3. src/components/GlossaryModal.astro (How #glossary:, #card:, #cards:, and /games/ popups work)
+4. src/data/glossary.ts (All shared glossary definitions)
+
+2. Only Upload These When Working on Specific Tasks
+
+• Working on a specific game's rules or cards: Upload only the 1 or 2 Markdown files for that game (e.g., 05-deck-builder-rules.md and 05-deck-builder-cards.md).
+• Working on the search bar: Upload src/components/RulebookSearch.astro.
+• Working on offline/PWA or Vercel deploy issues: Upload public/sw.js and public/manifest.webmanifest.
+
+3. Files You NEVER Need to Upload Again
+
+Unless you specifically change how Astro loads collections or deploys, you can skip these completely:
+• astro.config.ts / .mjs
+• src/content.config.ts
+• vercel.json
+• layout.astro & [slug].astro
+• pwa.ts (deleted)

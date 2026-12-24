@@ -69,6 +69,11 @@ export const glossary: Record<string, GlossaryEntry> = {
     definition: "A Card Effect that generally throws a Counterable Effect back at the Player that Targeted You. Some Counter Effects prevent certain Game Conditions.",
     example: '<strong>"Anti-Fun"</strong> allows You to cancel a Player\'s Win.'
   },
+  "reveal": {
+    title: "Reveal",
+    definition: "Show a Card from Your Hand, generally to Activate a Counter Effect.",
+    example: '<strong>"Nou"</strong> allows You to Reveal it to be excluded from a Group Targeting Effect.'
+  },
   "deactivate": {
     title: "Deactivate",
     definition: "A sub-stage of certain Card Effects that sits between Their Activation and Finalisation. These Chaos Card Effects stay in Play, then, when certain Conditions have been fulfilled, They Deactivate. At which point They are Finalised and placed on the Discards."
@@ -132,13 +137,31 @@ export const glossary: Record<string, GlossaryEntry> = {
     searchable: false
   },
   "deck-builder-level-up-deck": {
-    title: "What is the Level Up Deck?",
+    title: "What is Your Level Up Deck?",
     definition: "A Side Deck consisting of [from Bottom to Top]: A random Chaos Draw +5, A random Chaos Draw +4, A random Chaos Draw +3. A random Chaos Draw +2. You May only Flip over the Top Card of Your Level Up Deck.",
-    searchable: false
+  },
+  "deck-builder-personal-deck": {
+    title: "What is Your Personal Deck?",
+    definition: "Your own Deck that starts with the Numbers 0-9, Reverse, Skip and Draw +2. It is upgraded by Buying Chaos Cards and Higher XP Cards from the 4 Tiered-Trade Rows and by Scrapping Lower Valued Cards.",
+  },
+  "deck-builder-draw": {
+    title: "Draw",
+    definition: "Take Cards from Your Personal Deck."
+  },
+  "deck-builder-personal-discards": {
+    title: "What are Your Personal Discards?",
+    definition: "Your own Discard Pile where the Cards You Buy, You Play and Discard go to. When Your Personal Deck is empty, Shuffle Your Personal Discards to re-form Your Personal Deck.",
   },
   "deck-builder-discard": {
     title: "Discarding in the Deck-Builder",
-    definition: "Separate from Playing. Discarding Chaos Cards is considered a Cost to Buy from the Tiered 2-4 Trade Rows and Level Up Deck. As the Name suggests, you do not Play These Chaos Cards, but Discard them. Therefore You also do not receive Their Effects.",
-    searchable: false
-  }
+    definition: "Separate from Playing, Discarded Cards go to Your Personal Discards. Discarding Chaos Cards is considered a Cost to Buy from the Tiered 3-4 Trade Rows and Level Up Deck. As the Name suggests, you do not Play These Chaos Cards, but Discard them. Therefore You do not also receive Their Effects.",
+  },
+  "deck-builder-scrap": {
+    title: "Scrapping in the Deck-Builder",
+    definition: "Scrapping a Card removes it from the Game. Scrapping Lower Valued Cards from Your Personal Deck Strengthens it. Scrapping High Valued Cards from the Trade Rows before an Opponent can Claim it is highly Strategic.",
+  },
+  "deck-builder-table-card": {
+    title: "Table Cards in the Deck-Builder",
+    definition: "These Cards are Played face-up in front of You when either Gained from the Trade Rows or Drawn from the Deck. They will stay there until Activated or Discard by another Card Effect.",
+  },
 };

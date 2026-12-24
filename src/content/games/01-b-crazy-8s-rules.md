@@ -903,6 +903,22 @@ The more Players you have the longer the game takes, but the more points you’l
 </li>
 </ol>
 </div>
+<div id="crazy-8s-reveal">
+<ol start="9">
+<li><strong>REVEAL:</strong>
+<ul>
+<li>Show a Card from Your Hand, generally to Activate a Counter Effect.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li><a href="#card:crazy-8s-nou">Nou</a> allows You to Reveal it to exclude Yourself from a Group Targeting Effect.</li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+</ol>
+</div>
 <div class="return-link-wrapper">
 <a href="#crazy-8s-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
 </div>

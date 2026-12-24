@@ -22,7 +22,8 @@
   type HistoryItem =
     | { type: "glossary"; key: string }
     | { type: "section"; key: string; label?: string }
-    | { type: "multi-card"; keys: string[]; label?: string };
+    | { type: "multi-card"; keys: string[]; label?: string }
+    | { type: "full-doc"; docId: string; label?: string };
 
   let popupHistory: HistoryItem[] = [];
   let currentItem: HistoryItem | null = null;
@@ -76,6 +77,33 @@
     return { title, content: wrapper };
   }
 
+  function extractFullDocContent(docSection: HTMLElement): { title: string; content: HTMLElement } {
+    const wrapper = document.createElement("div");
+    const panelHeading =
+      docSection
+        .closest(".game-panel")
+        ?.querySelector(".panel-accent-header h2")
+        ?.textContent?.replace(" - Operational Database", "")
+        .trim() || "Rulebook";
+
+    const textLayer = docSection.querySelector(".text-layer");
+    if (textLayer) {
+      const clone = textLayer.cloneNode(true) as HTMLElement;
+      clone.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
+      clone.querySelectorAll(".hub-link-button, .return-link-wrapper").forEach((el) => {
+        const parentNav = el.closest("nav");
+        if (parentNav && parentNav.children.length === 1) {
+          parentNav.remove();
+        } else {
+          el.remove();
+        }
+      });
+      wrapper.appendChild(clone);
+    }
+
+    return { title: panelHeading, content: wrapper };
+  }
+
   function openPopup(item: HistoryItem, isBackNavigation = false) {
     const modal = document.getElementById("glossary-modal") as HTMLDialogElement | null;
     const titleEl = document.getElementById("modal-title");
@@ -99,6 +127,10 @@
     if (item.type === "multi-card" && item.keys.length === 0) {
       return;
     }
+    if (item.type === "full-doc" && !document.querySelector(`[data-doc-id="${item.docId}"]`)) {
+      console.warn(`Target rulebook not found: "${item.docId}"`);
+      return;
+    }
 
     // 2. Reset modal sections
     defEl.style.display = "none";
@@ -106,7 +138,7 @@
     exampleEl.style.display = "none";
     cardBodyEl.style.display = "none";
     cardBodyEl.innerHTML = "";
-
+    
     // 3. Render requested type
     if (item.type === "glossary") {
       const entry = glossary[item.key];
@@ -147,11 +179,16 @@
           console.warn(`Multi-card ID not found: "#${cardId}"`);
           return;
         }
-        // Keep each card's <h4> heading intact so each card in the list has its title
         const { content } = extractTargetContent(targetEl, true);
         content.classList.add("multi-card-item");
         cardBodyEl.appendChild(content);
       });
+    } else if (item.type === "full-doc") {
+      const docSection = document.querySelector(`[data-doc-id="${item.docId}"]`) as HTMLElement;
+      const { title, content } = extractFullDocContent(docSection);
+      titleEl.textContent = item.label || title;
+      cardBodyEl.style.display = "block";
+      cardBodyEl.appendChild(content);
     }
 
     // 4. Track history
@@ -174,6 +211,7 @@
     if (!modal.open) {
       modal.showModal();
     }
+    modal.scrollTop = 0;
   }
 
   styleRulebookLinks();
@@ -217,9 +255,11 @@
       return;
     }
 
-    // 3. Cross-game referral link (/games/some-rulebook#section-id)
-    if (href.startsWith("/games/") && href.includes("#")) {
-      const hashId = href.split("#")[1];
+    // 3. Cross-game referral link (/games/some-rulebook OR /games/some-rulebook#section-id)
+    if (href.startsWith("/games/")) {
+      const [pathPart, hashId] = href.split("#");
+      const docId = pathPart.replace(/^\/games\//, "").replace(/\/$/, "");
+
       if (hashId && document.getElementById(hashId)) {
         e.preventDefault();
         openPopup({
@@ -227,6 +267,17 @@
           key: hashId,
           label: link.textContent?.trim() || "Rule Reference",
         });
+        return;
+      }
+
+      if (docId && document.querySelector(`[data-doc-id="${docId}"]`)) {
+        e.preventDefault();
+        openPopup({
+          type: "full-doc",
+          docId,
+          label: link.textContent?.trim() || undefined,
+        });
+        return;
       }
       return;
     }
@@ -234,7 +285,6 @@
     // 4. Same-file card/rule popup link (#card:id OR #id)
     const rawId = href.startsWith("#card:") ? href.replace("#card:", "") : href.replace("#", "");
     const targetEl = rawId ? document.getElementById(rawId) : null;
-
     if (targetEl && (href.startsWith("#card:") || targetEl.querySelector(".rules-box"))) {
       e.preventDefault();
       openPopup({

@@ -3013,7 +3013,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the Chaos Draw Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3077,7 +3077,13 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the Chaos Draw Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3141,7 +3147,13 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards do not follow the <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a> Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+<li>These Cards do not follow the Chaos Draw Restriction Notes regarding when You Can legally play them; and therefore, Can be played anytime.</li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3374,6 +3386,12 @@ type: "cards"
 </li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -3459,6 +3477,12 @@ type: "cards"
 <li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -3718,6 +3742,12 @@ type: "cards"
 </li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -3801,6 +3831,12 @@ type: "cards"
 <li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4058,6 +4094,12 @@ type: "cards"
 </li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -4141,6 +4183,12 @@ type: "cards"
 <li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4389,6 +4437,12 @@ type: "cards"
 </li>
 </ul>
 </div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+</ul>
+</div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
@@ -4469,6 +4523,12 @@ type: "cards"
 <li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
+</ul>
+</div>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
+<ul>
+<li>Skip’s Effect no longer works; however, You Can still match its Symbol.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4795,6 +4855,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counter Class LV:1</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Victory Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -9289,14 +9350,3 @@ type: "cards"
 </div>
 </body>
 </html>
-
-<!DOCTYPE html>
-<html lang="en">
-
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-<!-- Permanent Cache-Busting Network Headers for Clean Vercel Deployments -->
-<meta http-equiv="Cache-Control" content="no-cache, no-store, Must-revalidate" />
-<meta http-equiv="Pragma" content="no-cache" />
-<meta http-equiv="Expires" content="0" />

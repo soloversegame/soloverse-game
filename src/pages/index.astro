@@ -7,6 +7,7 @@ import RulebookSearch from '../components/RulebookSearch.astro';
 
 // 1. Pull your markdown collection files natively
 const allGameFiles = await getCollection('games');
+console.log('LOADED GAME IDS:', allGameFiles.map((f) => f.id));
 
 // 2. Your master games array (All grouped cleanly into one structure)
 const gamesList = [
@@ -103,8 +104,8 @@ const gamesList = [
     playercount: "2-6",
     playtime: "15-45 Minutes",
     boxColor: "#b97a56",
-    rulesId: "06-deck-builder-rules",
-    cardsId: "06-deck-builder-cards",
+    rulesId: "05-deck-builder-rules",
+    cardsId: "05-deck-builder-cards",
     soloId: null,
     variationId: null,
   },
@@ -470,7 +471,7 @@ const finalizedGames = renderedGames.map((game) => {
                     <!-- ==================== THE FIXED LAYOUT CONTAINER JUMP TRACK ==================== -->
                     <div class={`split-view flex-layout-engine ${game.isSingleColumnDefault ? 'single-column' : ''}`}>
                         {Rules && (
-                            <section class="content-block view-slot-rules">
+                            <section class="content-block view-slot-rules" data-doc-id={game.rulesId}>
                                 <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>📜 Game Rulebook</h3>
                                 <div class="text-layer">
                                     <Rules />
@@ -479,7 +480,7 @@ const finalizedGames = renderedGames.map((game) => {
                         )}
 
                         {Cards && (
-                            <section class="content-block view-slot-cards">
+                            <section class="content-block view-slot-cards" data-doc-id={game.cardsId}>
                                 <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>🃏 Card Definitions & Reference</h3>
                                 <div class="text-layer">
                                     <Cards />
@@ -488,7 +489,7 @@ const finalizedGames = renderedGames.map((game) => {
                         )}
 
                         {hasSoloCapability && (
-                            <section class="content-block view-slot-solo">
+                            <section class="content-block view-slot-solo" data-doc-id={game.soloId}>
                                 <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>🕹️ Solo Mode Rules</h3>
                                 <div class="text-layer">
                                     {Solo ? <Solo /> : <p style="color: #a4a6b5; font-style: italic;">Solo mode content pending layout synchronization...</p>}
@@ -496,9 +497,8 @@ const finalizedGames = renderedGames.map((game) => {
                             </section>
                         )}
 
-                        <!-- FIXED: Renders the Variation content as a data field block layer directly -->
                         {hasVariationCapability && (
-                            <section class="content-block view-slot-variation">
+                            <section class="content-block view-slot-variation" data-doc-id={game.variationId}>
                                 <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>🃏 Game Variations</h3>
                                 <div class="text-layer">
                                     {Variation ? <Variation /> : <p style="color: #a4a6b5; font-style: italic;">Parsing variation data rule tracks...</p>}

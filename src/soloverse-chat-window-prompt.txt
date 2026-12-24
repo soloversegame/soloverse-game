@@ -1,0 +1,9 @@
+I've attached `soloverse-context.txt` containing the core files for my Astro tabletop rulebook hub ("Soloverse Rulebook Hub"), including `index.astro`, `global.css`, `GlossaryModal.astro`, `glossary.ts`, and the Deck-Builder rulebook files I'm currently working on.
+
+Key project architecture to keep in mind:
+- **PWA / Offline Engine:** Uses a custom Service Worker (`public/sw.js` with `soloverse-v2-engine`) + manual DOM asset cache downloader in `index.astro` (no `@vite-pwa/astro` plugin).
+- **Modal System (`GlossaryModal.astro`):** Supports `#glossary:term`, `#card:id`, `#cards:id1,id2`, `#id` (for `.rules-box` blocks), and `/games/<docId>` (for full documents via `data-doc-id` or `#section` excerpts).
+- **Deliberate Patterns:** Keep both `<RulebookSearch />` bars on `index.astro`, and keep `<div id="...-any" data-no-search>` wrappers intact (they group card variants for multi-card popups while hiding the wrapper from search results).
+- **Current Focus (`[05] Deck-Builder`):** An engine-builder × deck-builder fusion where players play cards in front of themselves (never straight to Personal Discards), refresh a 5-card hand each turn, and Level Up through Chaos Draw +2 to +10. We've finished the core Game Rules, Glossary entries, the 3 Action Class cards (`Reverse`, `Skip`, and `"Coloured" 0`), and the `Chaos Draw +2` through `+10` sets.
+
+Please review the attached context and let me know you're ready—then we'll jump straight into formatting and balancing the remaining Chaos Cards for `05-deck-builder-cards.md`!
