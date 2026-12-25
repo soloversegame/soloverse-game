@@ -463,11 +463,11 @@ loading="lazy"
 </div>
 <div class="rules-box">
 <h3 class="rulebook-subheading">OPENING PHASE:</h3>
-<p><strong>Definition:</strong></p>
+<strong>Definition:</strong>
 <ul>
 <li>After the previous Player’s End Phase, but before your Turn actually starts.</li>
 </ul>
-<p><strong>Required For:</strong></p>
+<strong>Required For:</strong>
 <ol>
 <li>Carry Over Effects:
 <ul>
@@ -504,18 +504,18 @@ loading="lazy"
 </div>
 <div class="rules-box">
 <h3 class="rulebook-subheading">MAIN PHASE:</h3>
-<p><strong>Definition:</strong></p>
+<strong>Definition:</strong>
 <ul>
 <li>Basically, your actual Turn; the Card or Cards you play.</li>
 </ul>
 </div>
 <div class="rules-box">
 <h3 class="rulebook-subheading">END PHASE:</h3>
-<p><strong>Definition:</strong></p>
+<strong>Definition:</strong>
 <ul>
 <li>The last step in your Turn; it sits between your Main Phase and the next Player’s Opening Phase.</li>
 </ul>
-<p><strong>Required For:</strong></p>
+<strong>Required For:</strong>
 <ol>
 <li>Effect Finalisation: The last step in your Turn after playing a Card.
 <div class="example-box">

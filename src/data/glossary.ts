@@ -82,6 +82,11 @@ export const glossary: Record<string, GlossaryEntry> = {
     title: "Finalise",
     definition: "The resolution of Card Effects."
   },
+  "emulated": {
+    title: "Emulated",
+    definition: "A Card Property, Class, or Targeting Type that a Card officially operates as in a specific Game Mode, even if the physical Card's printed icon or layout does not display it.",
+    example: 'In <strong>Deck-Builder</strong>, <strong>"Discard Chaos Cards"</strong> is Emulated as <strong>Specific Targeting</strong>; in 2-Player <strong>Crazy 8\'s</strong>, a Card placed upside-down in the Deck is Emulated as a <strong>Trap Class</strong> Chaos Card.'
+  },
   "what-are-the-coloured-boxes": {
     title: "What are the Coloured Boxes?",
     definition: "Please note that each Box represents part of the Soloverse, that is to say, different Games You can Play with this one Deck. Soloverse allows you to focus on a Game Style that Suits Your Group the Most. Here at Soloverse, however, we recommend beginning with [01-A] Crazy 8's [Tutorial] as that's the Game Everyone knows.",
@@ -163,5 +168,5 @@ export const glossary: Record<string, GlossaryEntry> = {
   "deck-builder-table-card": {
     title: "Table Cards in the Deck-Builder",
     definition: "These Cards are Played face-up in front of You when either Gained from the Trade Rows or Drawn from the Deck. They will stay there until Activated or Discard by another Card Effect.",
-  },
+  }
 };

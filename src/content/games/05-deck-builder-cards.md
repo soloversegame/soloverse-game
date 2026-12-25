@@ -218,7 +218,6 @@ type: "cards"
 <a href="#deck-builder-antibody-purple" class="matrix-link">ANTIBODY PURPLE</a>
 </li>
 <li class="matrix-item-heading">
-<li class="matrix-item-heading">
 <a href="#deck-builder-antibody-orange" class="matrix-link">ANTIBODY ORANGE</a>
 </li>
 <li class="matrix-item-heading">
@@ -247,9 +246,6 @@ type: "cards"
 <li class="matrix-item-heading">
 <a href="#deck-builder-black-knight" class="matrix-link">BLACK KNIGHT [ROYAL KNIGHT CLASS]</a>
 </li>
-<li class="matrix-item-heading">
-<a href="#deck-builder-bodyguard" class="matrix-link">BODYGUARD [COUNTER CLASS LV1]</a>
-</li>
 </ul>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -261,6 +257,9 @@ type: "cards"
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents C">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: C</span></h2>
 <ul class="matrix-toc-grid">
+<li class="matrix-item-heading">
+<a href="#deck-builder-call-of-the-soloverse" class="matrix-link">CALL OF THE SOLOVERSE</a>
+</li>
 <li class="matrix-item-heading">
 <a href="#deck-builder-clone" class="matrix-link">CLONE</a>
 </li>
@@ -503,6 +502,9 @@ type: "cards"
 </li>
 <li class="matrix-item-heading">
 <a href="#deck-builder-roulette" class="matrix-link">ROULETTE</a>
+</li>
+<li class="matrix-item-heading">
+<a href="#deck-builder-royal-knights-call-to-arms" class="matrix-link">ROYAL KNIGHTS - CALL TO ARMS</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
@@ -978,7 +980,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-chaos-draw-2-reverse.webp">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-2-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1180,7 +1182,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-chaos-draw-3.webp">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1226,7 +1228,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-chaos-draw-3-reverse.webp">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-reverse.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -1292,7 +1294,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-chaos-draw-3-skip.webp">
+<img src="/assets/images/cards/02-apocalypse-expansion-chaos-draw-3-skip.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2213,7 +2215,7 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">ACID ST [x1]:</h4>
+<h4 class="card-title">ACID SPECIFIC TARGETED [x1]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
@@ -2222,21 +2224,27 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-04-acid-st.webp">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-01-acid-st.webp">
 </div>
+</div>
+<div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
+<ul>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
+</ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>When Revealed from one of the Trade Decks, choose a Player to <a href="#glossary:deck-builder-personal-discards">Discard</a> 4 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Deck</a>.</li>
-<li>Then Take Acid Specific Targeted and the Tiered Trade Decks 2-4, Shuffle them together and reset Them up.</li>
-<li>Fnally, Replace any missing Cards in each Trade Row from 2-4.</li>
-</ol>
-</div>
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -2275,7 +2283,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This CAN be officially <a href="#glossary:counter">Countered</a> if, when They Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card [depending on the <a href="#deck-builder-victory-conditions">Victory Conditions</a> chosen at the Start of the Game], They <a href="#glossary:deck-builder-discard">Discard</a> <a href="#card:deck-builder-nou">Nou</a> as part of its Cost.</li>
+<li>This can be officially <a href="#glossary:counter">Countered</a> if, when They Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card [depending on the <a href="#deck-builder-victory-conditions">Victory Conditions</a> chosen at the Start of the Game], They <a href="#glossary:deck-builder-discard">Discard</a> <a href="#card:deck-builder-nou">Nou</a> as part of its Cost.</li>
 </ul>
 </div>
 </ol>
@@ -2284,7 +2292,7 @@ type: "cards"
 <div class="note-box">
 <strong>ALTERNATE USE NOTES:</strong>
 <ul>
-<li>You CAN only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
 </ul>
 </div>
 </li>
@@ -2742,7 +2750,7 @@ type: "cards"
 <div class="note-box">
 <strong>ALTERNATE USE NOTES:</strong>
 <ul>
-<li>You CAN only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
 </ul>
 </div>
 </li>
@@ -2754,7 +2762,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] CANNOT be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
 <li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
@@ -2792,7 +2800,7 @@ type: "cards"
 <div class="note-box">
 <strong>ALTERNATE USE NOTES:</strong>
 <ul>
-<li>You CAN only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
 </ul>
 </div>
 </li>
@@ -2830,7 +2838,7 @@ type: "cards"
 <div class="discards-box">
 <strong>ROYAL KNIGHT CLASS RULES:</strong>
 <ul>
-<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Royal Knight Class Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Activated, Stolen, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Royal Knight Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Activated, Stolen, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
 <li><strong>ACTIVATION:</strong> Resolve its Effect then <a href="#glossary:deck-builder-discard">Discard</a> this <a href="#glossary:deck-builder-table-card">Table Card</a> from in front of You.</li>
 </ul>
 </div>
@@ -2856,18 +2864,58 @@ type: "cards"
 <div class="restriction-box">
 <strong>UNIQUE RESTRICTION NOTES:</strong>
 <ul>
-<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] CANNOT be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
 <li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>You CAN only use one Royal Knight Effect per Turn, and it CAN only be used once each Turn.</li>
-<li>You CANNOT Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Cards with any of these Card Effects.</li>
-<li>They CANNOT leave Players’ Tables, except by Activation, Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, <a href="#card:deck-builder-paradigm-shift">Paradigm Shift</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
-<li>They CANNOT be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
-<li>Their Effects CANNOT be <a href="#glossary:counter">Countered</a>.</li>
+<li>You can only use one Royal Knight Effect per Turn, and it can only be used once each Turn.</li>
+<li>You cannot Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Cards with any of these Card Effects.</li>
+<li>They cannot leave Players’ Tables, except by Activation, Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, <a href="#card:deck-builder-paradigm-shift">Paradigm Shift</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>They cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Their Effects cannot be <a href="#glossary:counter">Countered</a>.</li>
+</ul>
+</div>
+<div class="return-link-wrapper">
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+</div>
+</div>
+</div>
+
+<div id="deck-builder-call-of-the-soloverse">
+<div class="rules-box">
+<div class="card-top-section">
+<div class="rules-box">
+<h4 class="card-title">CALL OF THE SOLOVERSE [x1]:</h4>
+<ul>
+<li><strong><span style="color: var(--color-card-class);">Singularity Expansion</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+</ul>
+</div>
+<div class="image-container">
+<img src="/assets/images/cards/07-singularity-expansion-trap-call-of-the-soloverse.webp">
+</div>
+</div>
+<div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
+<ul>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
+</ul>
+</div>
+<div class="rules-box">
+<ol type="1">
+<li>In Turn Order, all Players can search Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a> and/or <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> to find Their Unification Class Chaos Card/s, and immediately place Them face-up into Play as <a href="#glossary:deck-builder-table-card">Table Cards</a> in front of Them.</li>
+<li>Each Player that did so must now shuffle Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> and <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> together to form their new <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+</ol>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -2909,7 +2957,7 @@ type: "cards"
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> [unless it is Cloned].</li>
-<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] CANNOT be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
 <li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
@@ -2929,6 +2977,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -2936,31 +2985,22 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When Revealed, in Turn Order:
-<ol type="a">
-<li><strong>ALL OTHERS:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
-<li><strong>USER:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 5 Cards.</li>
-</ol>
-</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if Required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Contagion back into the Deck.</li>
-</ul>
-</div>
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-discard">Discard</a> 5 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -2985,16 +3025,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When revealed, place in front of You.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
+<li>When revealed from one of the Trade Decks, place face-up in front of You as a permanent <a href="#glossary:deck-builder-table-card">Table Card</a>.</li>
 </ol>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>These Cards Cannot be Reshuffled back into the Deck.</li>
-<li>These Cards Cannot be Swapped, Traded or Discarded.</li>
-<li>These Cards do NOT count towards Your Hand Cards or <a href="#glossary:deck-builder-draw">Draw Effect</a> Amount.</li>
+<li>These Cards Cannot be Reshuffled back into Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li>These Cards Cannot be Swapped or <a href="#glossary:deck-builder-discard">Discarded</a>.</li>
 <li>These Cards are Permanent for that game.</li>
 <li>These Cards do NOT have any Effects except the Special Victory Conditions.</li>
 </ul>
@@ -3016,7 +3054,7 @@ type: "cards"
 </li>
 </ol>
 <li><strong><span style="color: #f63b3b;">Dark, the Rule of the Many:</span></strong> Once a Player Reveals Their 2nd Crisis Trap Class Chaos Card, the game ends automatically and that Player Wins.</li>
-<li><strong><span style="color: #000000;">Chaos, the Rule of the Impartial:</spn></strong> Simply a Game Timer. If all Crisis Trap Class Chaos Cards are in play, the game ends with no clear Winner [see: (01-A) Soloverse - Crazy 8’s (Game Rulebook): Victory Conditions: Rule 5].</li>
+<li><strong><span style="color: #000000;">Chaos, the Rule of the Impartial:</spn></strong> Simply a Game Timer. If all Crisis Trap Class Chaos Cards are in play, the game ends with no clear Winner [see: <a href="/games/05-deck-builder-rules#deck-builder-victory-conditions-rule-3">(05) Soloverse - Deck-Builder (Game Rulebook): Victory Conditions: Rule 3</a>].</li>
 </ol>
 </div>
 <div class="advanced-box">
@@ -3046,7 +3084,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes First, Then Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3055,32 +3093,19 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>The User Presents Their Hand face-down to the next Player in Play Order, who Chooses 1 Random Card from it and adds it to Their Hand.</li>
+<li>In Turn Order, starting with the User, each Player shuffles any <a href="#glossary:deck-builder-table-card">Table Cards</a> They own into Their Hand and presents it face-down to the next Player.</li>
+<li>That Player takes 1 Random Card from the presented Hand, setting that newly Gained Card aside, and then repeats Step 1 Themselves with Their remaining Hand.</li>
+<li>Continue around the Table until the User has Gained a Card from the last Player, then all Players add their set-aside Cards to Their Hands.</li>
 </ol>
-</div>
-<div class="tip-box">
-<strong>TIP:</strong>
-<ul>
-<li>Shuffling Your Hand before presenting it face-down [without looking at it Yourself] will stop Your Opponents from guessing which Card/s You want to keep.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol type="1" start="2">
-<li>That Player now Presents Their Hand to the next Player, Who Does the Same.</li>
-<li>Continue until the User has <a href="#glossary:deck-builder-draw">Drawn</a> a Card from the previous Player.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be Your last Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>You must have a Card to Swap.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3096,8 +3121,8 @@ type: "cards"
 <h4 class="card-title">CURE [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Containment Expansion</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counter Class LV:1</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counter Class Lv1</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3106,11 +3131,19 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>Choose one:
+<li>Choose One:
 <ol type="a">
-<li>Cancel the Activation of any <a href="#cards:deck-builder-stinger,deck-builder-venom,deck-builder-poison,deck-builder-toxin,deck-builder-acid,deck-builder-plague">Bio-Hazard</a>, <a href="#cards:deck-builder-stinger-st,deck-builder-venom-st,deck-builder-poison-st,deck-builder-toxin-st,deck-builder-acid-st,deck-builder-plague-st">Patient Zero</a> or <a href="#cards:deck-builder-virus,deck-builder-pathogen,deck-builder-outbreak,deck-builder-epidemic,deck-builder-contagion,deck-builder-pandemic">Pandemic</a> Expansion Trap Class Chaos Card and Remove it from the Game.</li>
-<li>Negate the <a href="#glossary:deck-builder-draw">Draw Effect</a> charged against You [<a href="#glossary:stackable">Stacked</a> or otherwise].</li>
-<li>On any <a href="#glossary:playable-turn">Playable Turn</a>, You May surrender Cure by Shuffling it into the Deck instead of playing a Card.</li>
+<li>Cure's Counter Effect:
+<ol type="i">
+<div class="discards-box">
+<ul>
+<li>Activate on any Player's Turn when You are Targeted by a Bio-Hazard, Patient Zero, or Pandemic Expansion Trap Class Chaos Card.</li>
+</ul>
+</div>
+<li><a href="#glossary:deck-builder-discard">Discard</a> this Card from Your Hand to <a href="#glossary:counter">Counter</a> and cancel the Activation of that Trap Class Chaos Card, and <a href="#glossary:deck-builder-scrap">Scrap</a> it.</li>
+</ol>
+</li>
+<li>Or, Gain any Card from any Tiered Trade Row for Free to Your Hand.</li>
 </ol>
 </li>
 </ol>
@@ -3118,7 +3151,8 @@ type: "cards"
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cure is always Shuffled back into the Deck and Cannot be Removed from the Game.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3135,8 +3169,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3144,32 +3177,34 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
-<li><a href="#glossary:deck-builderdiscard">Discard</a> Colour's Effect:
+<li>Discard Colour's Effect:
 <ol type="i">
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
-</div>
-<li>Name a Colour used in the game; all Players in Play Order <a href="#glossary:deck-builderdiscard">Discard</a> every Card in Their Hand they have of that Colour.</li>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
+<li>Choose any Coloured Card in any Tiered Trade Row, then <a href="#glossary:deck-builder-scrap">Scrap</a> all Coloured Cards across all Tiered Trade Rows that match the chosen Card's Colour.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
 </ol>
 </li>
 </ol>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+</ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -3181,9 +3216,9 @@ type: "cards"
 <h4 class="card-title">DISCARD CHAOS CARDS [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Specific Targeting [<a href="#glossary:emulated">Emulated</a>]</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3191,32 +3226,30 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
-<li><a href="#glossary:deck-builderdiscard">Discard</a> Chaos Card's Effect:
+<li>Discard Chaos Cards' Effect:
 <ol type="i">
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
-</div>
-<li>All Players in Turn Order <a href="#glossary:deck-builderdiscard">Discard</a> every Chaos Card in Their Hand.</li>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must now <a href="#glossary:deck-builder-discard">Discard</a> all Chaos Cards They have [In Their Hand and/or <a href="#glossary:deck-builder-table-card">Table Cards</a> in front of Them].</li>
+<li>The Targeted Player now Gains this Card to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
 </ol>
 </li>
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -3228,8 +3261,8 @@ type: "cards"
 <h4 class="card-title">DOUBLE EDGED [x2]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Specific Targeting [<a href="#glossary:emulated">Emulated</a>]</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3237,21 +3270,22 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Steal any Card in a Player’s Hand. Set it aside.</li>
-<li>Then They Steal any Card in Your Hand and add it to Their Hand.</li>
-<li>Add the Card You Stole to Your Hand.</li>
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>That Player shuffles any <a href="#glossary:deck-builder-table-card">Table Cards</a> They own into Their Hand and presents it face-down to You.</li>
+<li>You take 1 Random Card from Their presented Hand and set that newly Gained Card aside.</li>
+<li>You then shuffle any <a href="#glossary:deck-builder-table-card">Table Cards</a> You own into Your remaining Hand and present it face-down to the Targeted Player.</li>
+<li>That Player takes 1 Random Card from Your presented Hand and adds it to Their Hand, then You add Your set-aside Card to Your Hand.</li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>You must have a Card to Swap.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3276,22 +3310,30 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
 <li>Double Under's Effect:
 <ol type="i">
-<li>Return Your entire Hand to the Deck, Shuffle it and <a href="#glossary:deal">Deal</a> the same number of Cards to Yourself.</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> Your remaining Hand and <a href="#glossary:deck-builder-draw">Draw</a> the same number of Cards from Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
 </ol>
 </li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3308,36 +3350,39 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-elegant-generosity.webp">
+<img src="/assets/images/cards/00-core-game-chaos-03-elegant-generosity.webp">
 </div>
-</div>
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
 <li>Elegant Generosity's Effect:
 <ol type="i">
-<li><a href="#glossary:deck-builderdiscard">Discard</a> Half Your remaining Cards [round up the Cards You keep] from Your Hand.</li>
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
 </ol>
 </li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3354,35 +3399,30 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/01-core-extension-trap-eliminator.webp">
 </div>
+</div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose a Number from 0-9.</li>
-<li>In Play Order, all Players <a href="#glossary:deck-builderdiscard">Discard</a> all Coloured Cards that match that Number.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
+<ol type="1">
+<li>Choose a Number between 0–9. All other Players must <a href="#glossary:deck-builder-discard">Discard</a> all XP Cards in Their Hand matching that Number.</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Shuffle Eliminator back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
-</div>
-<div class="rules-box">
-<ol start="4">
-<li>Play continues from the last Card Discarded by User.</li>
-</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -3403,30 +3443,32 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-elixir.webp">
+<img src="/assets/images/cards/12-containment-expansion-trap-elixir.webp">
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>All Players with more than 3 Cards in Their Hand now <a href="#glossary:deck-builderdiscard">Discard</a> until they have 3 Cards in Their Hand.</li>
-<li>All Players with Less Than 3 Cards in Their Hand now <a href="#glossary:deal">Deal</a> to themselves until they have 3 Cards in Their Hand.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
+<ol type="1">
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-draw">Draw</a> 5 Cards each:
+<ol type="a">
+<li>They choose 3 to keep this Turn.</li>
+<li>They choose 1 Card to set aside until the Start of Their next Turn.</li>
+<li>They <a href="#glossary:deck-builder-discard">Discard</a> the last Card.</li>
+</ol>
+</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Shuffle Elixir back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
-</div>
-<div class="rules-box">
-<ol start="4">
-<li>Play continues from the last Card Discarded by User.</li>
-</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -3443,9 +3485,8 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Pandemic Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3453,64 +3494,21 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>In Turn Order all Players <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Epidemic back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-discard">Discard</a> 3 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
-<div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
-</div>
-</div>
-</div>
-
-<div id="deck-builder-field-transformation">
-<div class="rules-box">
-<div class="card-top-section">
-<div class="rules-box">
-<h4 class="card-title">FIELD TRANSFORMATION [x3]:</h4>
-<ul>
-<li><strong><span style="color: var(--color-card-class);">Field Deck Expansion</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-</ul>
-</div>
-<div class="image-container">
-<img src="/assets/images/cards/18-field-deck-9-field-of-trap-field-transformation.webp">
-</div>
-</div>
-<div class="discards-box">
-<ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol>
-<li>When Revealed, Flip the Top Card of the Field Deck over and Follow the New Rules.
- <div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>If the Field Deck is Empty, Shuffle the Field Discards and form a new Field Deck.</li>
-</ul>
-</div>
-</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
 </ol>
 </div>
 <div class="return-link-wrapper">
@@ -3535,20 +3533,27 @@ type: "cards"
 <img src="/assets/images/cards/01-core-extension-trap-foresight.webp">
 </div>
 </div>
+<div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
+<ul>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
+</ul>
+</div>
 <div class="rules-box">
-<ol>
-<li>All Players in Play Order Must guess the Colour of the next face-down Card [e.g.: any of the Coloured Sets in the Game such as Steel, Poison, Venom, Carbon, Stinger, Toxin or even Chaos (including Trap Class) ].
+<ol type="1">
+<li>In Turn Order, all Players must guess the Colour of the Top Face-Down Card of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> [e.g.: Their XP Card Colours (such as Steel, Poison, Venom, Carbon, Stinger, Toxin) or even Chaos]:
 <ol type="a">
-<li>If anyone guesses correctly, they Can now <a href="#glossary:deck-builderdiscard">Discard</a> 1 Card.</li>
-<li>If anyone guesses incorrectly, they Must <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
+<li>If They guess correctly, They can now Gain that Card to Their Hand.</li>
+<li>If They guess incorrectly, They must <a href="#glossary:deck-builder-discard">Discard</a> that Card.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Shuffle Foresight & the revealed top Card [face-down] back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3563,11 +3568,10 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">GENETIC MANIPULATION [x2]:</h4>
 <ul>
-<li><strong><span style="color: #3b82f6;">Core Extension</span></strong></li>
-<li><strong><span style="color: #3b82f6;">Normal Class</span></strong></li>
-<li><strong><span style="color: #3b82f6;">Unknown Targeting</span></strong></li>
-<li><strong><span style="color: #3b82f6;">Stackable</span></strong></li>
-<li><strong><span style="color: #3b82f6;">Counterable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3575,45 +3579,47 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Before activating Genetic Manipulation, <a href="#glossary:deal">Deal</a> X amount of Cards to Yourself, depending on the relevant Game Expansion:
-<ul>
-<li><strong><span style="color: #3b82f6;">1 Card:</span></strong> Core Game or Core Extension.</li>
-<li><strong><span style="color: #3b82f6;">2 Cards:</span></strong> Apocalypse Expansion [<a href="#cards:chaos-draw-2,chaos-draw-2-reverse,chaos-draw-2-skip">Chaos Draw +2</a> & <a href="#cards:deck-builder-chaos-draw-3,deck-builder-chaos-draw-3-reverse,deck-builder-chaos-draw-3-skip">Chaos Draw +3</a>].</li>
-<li><strong><span style="color: #3b82f6;">3 Cards:</span></strong> Warzone Expansion [<a href="#deck-builder-chaos-draw-2-specific-targeted">Chaos Draw +2 Specific Targeted</a>, <a href="#deck-builder-chaos-draw-2-specific-targeted">Chaos Draw +3 Specific Targeted</a> & <a href="#deck-builder-chaos-draw-2-specific-targeted">Chaos Draw +4 Specific Targeted</a>].</li>
-<li><strong><span style="color: #3b82f6;">4 Cards:</span></strong> Devastation Expansion [<a href="#deck-builder-chaos-draw-5">Chaos Draw +5</a> & <a href="#deck-builder-chaos-draw-10">Chaos Draw +10</a>].</li>
-<li><strong><span style="color: var(--color-card-class);">5 Cards:</span></strong> Catastrophe Expansion [<a href="#deck-builder-chaos-draw-5-specific-targeted">Chaos Draw +5</a> & <a href="#deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a>].</li>
-</ul>
+<ol type="1">
+<li>Choose One Target Source to Clone [listed from Most Expensive to Least Expensive]:
+<ol type="a">
+<li><strong>Any Core Game / Core Extension Chaos Card [even if not in a Trade Row]:</strong>
+<ol type="i">
+<li><a href="#glossary:deck-builder-discard">Discard</a> 3 Cards from Your Hand.</li>
+</ol>
 </li>
-<li>Following the Chaos Card Definitions that are outlined in this Soloverse Rulebook, Genetic Manipulation becomes the Chaos Card You named, for this Turn only.</li>
+<li><strong>OR any Card currently face-up in any Tiered Trade Row:</strong>
+<ol type="i">
+<li><strong>Any other Chaos Card in Tier 2–4 Trade Rows:</strong> <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from Your Hand.</li>
+<li><strong><a href="#card:deck-builder-clone">Clone</a> Chaos Card:</strong> <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from Your Hand.</li>
+<li><strong>Coloured XP Card:</strong> <a href="#glossary:deck-builder-discard">Discard</a> 0 Cards from Your Hand.</li>
 </ol>
-</div>
+</li>
+</ol>
+</li>
+<li>Following the Definitions outlined in this Soloverse Rulebook, Genetic Manipulation becomes the chosen Card for this Turn only.</li>
+<li>Follow the rules for the chosen Card.</li>
 <div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>This Effect excludes all Trap Class Chaos Cards & Chaos Cards from all other Expansions.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol start ="3">
-<li>Follow the rules for the named Chaos Card.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
-<div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Genetic Manipulation’s Effect Can be copied with <a href="#deck-builder-clone">Clone</a>.</li>
+<li>Genetic Manipulation’s Effect can be copied with <a href="#card:deck-builder-clone">Clone</a>.</li>
+<li>If an Offensive Class Specific Targeting Chaos Card is chosen [such as <a href="#card:deck-builder-stun">Stun</a>, <a href="#card:deck-builder-reverse-stun">Reverse Stun</a>, or <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>], the Targeted Player now Gains Genetic Manipulation to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 </ul>
+</div>
+<div class="advanced-box">
+<strong>COUNTERING NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:counter">Countered</a> unless <a href="#glossary:counter">Countering</a> the Effect of the chosen Card.</li>
+</ul>
+</div>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be used as a Pure Chaos Card [unless by it's own Effect].</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> unless Chosen from the Trade Row, via the Core Game/Core Extension option or if <a href="#card:deck-builder-clone">Cloned</a>.</li>
+<li>cannot Clone <a href="#card:deck-builder-chaos-draw-4-any">Chaos Draw +4</a> Cards by any means [despite being a Core Game Card].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3637,55 +3643,33 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-jacks-knight.webp">
 </div>
 </div>
+<div class="discards-box">
+<strong>ROYAL KNIGHT CLASS RULES:</strong>
+<ul>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Royal Knight Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Activated, Stolen, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Resolve its Effect then <a href="#glossary:deck-builder-discard">Discard</a> this <a href="#glossary:deck-builder-table-card">Table Card</a> from in front of You.</li>
+</ul>
+</div>
 <div class="rules-box">
+<strong>KINGDOM CREDIT:</strong>
 <ol type="1">
-<li>Choose one:
-<ol type="a">
-<li>Jack Knight's Kingdom Credit Effect:
-<ol type="i">
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You Start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
-<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership] and resolve it's Effects.</li>
-</ul>
-</div>
-<li>Play up to 3 playable Coloured Cards this Turn, one after the other [all Cards Must follow the Rules set out in this Soloverse Rulebook].</li>
 <div class="discards-box">
 <ul>
-<li>Return this Card to Your Hand.</li>
-</ul>
+<li>Activate at the End of Your Turn [after You have finished Playing and Buying Cards for this Turn].</li>
 </ul>
 </div>
-</ol>
-</li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
-</ol>
-</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> all Cards You Played this Turn, any Cards remaining in Your Hand, and this <a href="#glossary:deck-builder-table-card">Table Card</a>.</li>
+<li><a href="#glossary:deck-builder-draw">Draw</a> a fresh Hand of 5 Cards from Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> and immediately take an Extra Turn.</li>
 </ol>
 </div>
-<div class=restriction-box>
-<strong>UNIQUE RESTRICTION NOTES:</strong>
-<ul>
-<li>Action Class Cards Can only be Your last Card UNLESS You’re <a href="#glossary:respond-in-kind">Responding in Kind</a> to <a href="#glossary:stackable">Stackable</a> Effects, in which case You Can <a href="#glossary:stackable">Stack</a> all Playable Cards.
-<div class=example-box>
-<strong>EXAMPLES:</strong>
-<ul>
-<li>The Previous Player plays a Blue 4, so You Reveal Jack’s Knight to Play a Green 4, a Red 4, then a Red <a href="#deck-builder-reverse">Reverse</a>.</li>
-<li>You are charged <a href="#deck-builder-draw-2">Draw +2</a>, You reveal Jack’s Knight to play 3 additional <a href="#deck-builder-draw-2">Draw +2</a>s.</li>
-<li>The previous Player received a <a href="#deck-builder-skip">Skip</a>, now Your Turn, You Can reveal Jack’s Knight to play 3 additional <a href="#deck-builder-skip">Skips</a> forcing the next 3 Players to <a href="glossary:miss-their-turn">Miss Their Turn</a>.</li> 
-</ul>
-</div>
-</li>
-</ul>
-</div>
-<div class=restriction-box>
+<div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be Your last Card.</li>
-<li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
-<li>You Cannot Go Out with this Card Effect.</li>
+<li>You can only use one Royal Knight Effect per Turn, and it can only be used once each Turn.</li>
+<li>You cannot Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Cards with any of these Card Effects.</li>
+<li>They cannot leave Players’ Tables, except by Activation, Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, <a href="#card:deck-builder-paradigm-shift">Paradigm Shift</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>They cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Their Effects cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3701,76 +3685,86 @@ type: "cards"
 <h4 class="card-title">KING'S KNIGHT [x1]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Oblivion Expansion</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Royal Knight Class & Counter Class Lv4</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Royal Knight Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counter Class Lv4</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-counter-lv4-kings-knight.webp">
+<img src="/assets/images/cards/06-oblivion-expansion-kings-knight.webp">
 </div>
+</div>
+<div class="discards-box">
+<strong>ROYAL KNIGHT CLASS RULES:</strong>
+<ul>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Royal Knight Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Activated, Stolen, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Resolve its Effect then <a href="#glossary:deck-builder-discard">Discard</a> this <a href="#glossary:deck-builder-table-card">Table Card</a> from in front of You.</li>
+</ul>
 </div>
 <div class="rules-box">
+<strong>DIPLOMATIC IMMUNITY:</strong>
 <ol type="1">
-<li>Choose one:
+<div class="discards-box">
+<ul>
+<li>Activate on another Player's Turn when Targeted by a Counterable Card Effect.</li>
+</ul>
+</div>
+<li>Activate and <a href="#glossary:deck-builder-discard">Discard</a> this <a href="#glossary:deck-builder-table-card">Table Card</a> from in front of You when You are:
 <ol type="a">
-<li>King's Knight's Diplomatic Immunity Effect:
-<ol type="i">
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You start a Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:deck-builder-draw">Draw</a> or <a href="#glossary:counter">Counter Effect</a>.</li>
-<li>To use this Card's Effect, place it face-up on the table in front of You [as proof of ownership], resolve it's Effects.</li>
-</ul>
-</div>
-<li><strong><a href="#glossary:targeted">Next, Specific ir Counter Targeted</a>:</strong> Reveal this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
-<li><strong><a href="#glossary:targeted">Group Targeted</a>:</strong> Reveal this Card to be shielded from the Effects.</li>
-<div class="discards-box">
-<ul>
-<li>Return this Card to Your Hand.</li>
-</ul>
-</div>
-</ol>
-</li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
-</ol>
-</li>
-</ol>
-</div>
-<div class=compatibility-box>
-<strong>COMPATIBILITY NOTES:</strong>
-<ul>
-<li>Can be used against all <a href="#glossary:deck-builder-draw">Draw Effect</a> Cards, regardless of if it’s an Action Class Card [e.g.: <a href="#deck-builder-draw-2">"Coloured" Draw +2</a>] or Chaos Card [e.g.: <a href="#deck-builder-slap">Slap</a>, <a href="#deck-builder-united-we-fall">United We Fall</a>].</li>
-</ul>
-</div>
+<li><strong>Single, Specific, or Counter Targeted:</strong> <a href="#glossary:counter">Counter</a> and steal the Targeting Card’s Effect for Your own immediate Use.
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>Being the Highest-Level Counter Class Chaos Card [Lv4], the next Player Cannot use another Counter Class Chaos Card [such as <a href="#deck-builder-nou">Nou</a>] against King’s Knight.</li>
-<li>However, the next Player Can still <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
-</ul>
-</div>
-<div class=restriction-box>
-<strong>UNIQUE RESTRICTION NOTES:</strong>
-<ul>
-<li>King’s Knight Cannot <a href="#glossary:counter">Counter</a> <a href="#glossary:deal">Deal</a> Effects.</li>
-<li>You Can only use King’s Knight’s Diplomatic Immunity Effect once per <a href="#glossary:deck-builder-draw">Drawing</a> <a href="#glossary:stackable">Stack</a>.</li>
-<li>King’s Knight’s Diplomatic Immunity Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</a> again for the current <a href="#glossary:deck-builder-draw">Draw</a> <a href="#glossary:stackable">Stack</a>.
-<div class="advanced-box">
-<strong>LAST RESORT MEASURE EXCEPTION:</strong>
-<ul>
-<li>You May still Play <a href="#deck-builder-queens-knight">Queen's Knight's</a> Effect this <a href="#glossary:deck-builder-draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
+<li>You do not get a full Turn doing so; You simply resolve that one Card immediately.</li>
+<li>Play then returns to the Original User.</li>
 </ul>
 </div>
 </li>
+<li><strong>Group Targeted:</strong> You are shielded from the Effects.</li>
+</ol>
+</li>
+<div class="compatibility-box">
+<strong>COMPATIBILITY NOTES:</strong>
+<ul>
+<li>can <a href="#glossary:counter">Counter</a> any of the following:
+<ul>
+<li><a href="#card:deck-builder-not-me">Not Me</a>.</li>
+<li><a href="#card:deck-builder-nou">Nou</a>.</li>
+<li>Both <a href="#card:deck-builder-skip">Skip</a> Action Class Cards’ Next Targeting Skip Effects [by negating them].</li>
+</ul>
+</li>
+<li>cannot <a href="#glossary:counter">Counter</a> any of the following:
+<ul>
+<li>Any Effects of the <a href="#card:deck-builder-reverse">Reverse</a> Action Class Card.</li>
+<li>Any <a href="#card:deck-builder-anti-fun">Anti-Fun</a> Card Effects.</li>
+<li>Any Trap Class Chaos Card Effects.</li>
+<li>Any Chaos Card Effects that specifically state it cannot be Countered.</li>
+</ul>
+</li>
 </ul>
 </div>
-<div class=restriction-box>
+<div class="advanced-box">
+<strong>COUNTERING NOTES:</strong>
+<ul>
+<li>Being the Highest-Level Counter Class Chaos Card [Lv4], other Players cannot use another Counter Class Chaos Card [such as <a href="#card:deck-builder-nou">Nou</a>] against King’s Knight.</li>
+</ul>
+</div>
+</ol>
+</div>
+<div class="restriction-box">
+<strong>UNIQUE RESTRICTION NOTES:</strong>
+<ul>
+<li>King’s Knight cannot <a href="#glossary:counter">Counter</a> the Effects of Trap Class Chaos Cards.</li>
+</ul>
+</div>
+<div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
-<li>You Cannot Go Out with this Card Effect.</li>
+<li>You can only use one Royal Knight Effect per Turn, and it can only be used once each Turn.</li>
+<li>You cannot Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Cards with any of these Card Effects.</li>
+<li>They cannot leave Players’ Tables, except by Activation, Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, <a href="#card:deck-builder-paradigm-shift">Paradigm Shift</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>They cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Their Effects cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3787,8 +3781,8 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Instant Activation</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Instant</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3796,13 +3790,15 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>When revealed, Stop <a href="#glossary:deck-builder-draw">Drawing</a> Cards immediately [regardless of how many You were required to <a href="#glossary:deck-builder-draw">Draw</a>].</li>
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Mercy.</li>
+<li>Gain the Top Card from that Tiered Trade Deck to Your Hand for Free.</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Shuffle Mercy back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -3818,7 +3814,9 @@ type: "cards"
 <h4 class="card-title">NOT ME [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counter Class LV:3</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counter Class Lv3</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3826,38 +3824,63 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
-<li>NOT ME's Effect:
+<li>Not Me's Effect:
 <ol type="i">
-<li><strong><a href="#glossary:targeted"><a href="#glossary:targeted">Next, Specific ir Counter Targeted</a></a>:</strong> Play this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
-<li><strong><a href="#glossary:targeted">Group Targeted</a>:</strong> Reveal this Card to be shielded from the Effects.</li>
-</ol>
-</li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
-</ol>
-</li>
-</ol>
-</div>
 <div class="discards-box">
 <ul>
-<li>Reverse play from the Chaos Card’s User.</li>
-<li>Choose a Colour to continue.</li>
+<li>Activate on another Player's Turn when Targeted by a Counterable Card Effect.</li>
 </ul>
 </div>
-<div class=compatibility-box>
+<li><a href="#glossary:deck-builder-discard">Discard</a> this Card from Your Hand when You are:
+<ol type="a">
+<li><strong>Single, Specific, or Counter Targeted:</strong> <a href="#glossary:counter">Counter</a> and steal the Targeting Card’s Effect for Your own immediate Use.
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>You do not get a full Turn doing so; You simply resolve that one Card immediately.</li>
+<li>Play then returns to the Original User.</li>
+</ul>
+</div>
+</li>
+<li><strong>Group Targeted:</strong> You are shielded from the Effects.</li>
+</ol>
+</li>
+<div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Cannot <a href="#glossary:counter">Counter</a> <a href="#anti-fun">Anti-Fun<\a> if played as Your Last Card.</li>
-<li>Can <a href="#glossary:counter">Counter</a> <a href="#deck-builder-nou">Nou</a>.</li>
+<li>can <a href="#glossary:counter">Counter</a> any of the following:
+<ul>
+<li>Another <a href="#card:deck-builder-not-me">Not Me</a>.</li>
+<li><a href="#card:deck-builder-nou">Nou</a>.</li>
+<li>Both <a href="#card:deck-builder-skip">Skip</a> Action Class Cards’ Next Targeting Skip Effects [by negating them].</li>
+</ul>
+</li>
+<li>cannot <a href="#glossary:counter">Counter</a> any of the following:
+<ul>
+<li><a href="#card:deck-builder-kings-knight">King's Knight</a>.</li>
+<li>Any Effects of the <a href="#card:deck-builder-reverse">Reverse</a> Action Class Card.</li>
+<li>Any <a href="#card:deck-builder-anti-fun">Anti-Fun</a> Card Effects.</li>
+<li>Any Trap Class Chaos Card Effects.</li>
+<li>Any Chaos Card Effects that specifically state it cannot be Countered.</li>
+</ul>
+</li>
+</ul>
+</ol>
+</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
 </ul>
 </div>
-<div class=restriction-box>
-<strong>RESTRICTION NOTES:</strong>
-<ul>
-<li>NOT compatible with Action Class Cards [such as Draw +2s].</li>
-</ul>
+</li>
+</ol>
+</li>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -3872,7 +3895,9 @@ type: "cards"
 <h4 class="card-title">NOU [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counter Class LV:2</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counter Class Lv2</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -3880,41 +3905,67 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose One:
 <ol type="a">
-<li>NOU's Effect:
+<li>Nou's Effect:
 <ol type="i">
-<li><strong><span style="color: #3b82f6;">NEXT, SPECIFIC OR COUNTER TARGETED:</span></strong> Play this Card to Reflect the Effects of the Chaos Card back at said User, while Reversing Play from them at the same time.</li>
 <div class="discards-box">
 <ul>
-<li>Choose a Colour to continue.</li>
+<li>Activate on another Player's Turn when Targeted by a Counterable Card Effect.</li>
 </ul>
 </div>
-<li><strong><span style="color: #3b82f6;">GROUP TARGETED:</span></strong> Reveal this Card to be shielded from the Effects.</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> this Card from Your Hand when You are:
+<ol type="a">
+<li><strong>Single, Specific, or Counter Targeted:</strong> <a href="#glossary:counter">Counter</a> and steal the Targeting Card’s Effect for Your own immediate Use.
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>You do not get a full Turn doing so; You simply resolve that one Card immediately.</li>
+<li>Play then returns to the Original User.</li>
+</ul>
+</div>
+</li>
+<li><strong>Group Targeted:</strong> You are shielded from the Effects.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Play this Card Last as a <a href="#deck-builder-pure-chaos">Pure Chaos Card</a> to pre-emptively <a href="#glossary:counter">Counter</a> <a href="#deck-builder-anti-fun"><a href="#anti-fun">Anti-Fun<\a></a> and perform an Official Undefeatable Victory!</li>
-</ul>
-</div>
-</li>
-</ol>
-</li>
-</ol>
-</div>
-<div class=restriction-box>
-<strong>RESTRICTION NOTES:</strong>
+<li>can <a href="#glossary:counter">Counter</a> any of the following:
 <ul>
-<li>Cannot Counter <a href="#deck-builder-not-me">Not Me</a>.</li>
-<li>NOT compatible with Action Class Cards [such as <a href="#deck-builder-draw-2">Draw +2s</a>].</li>
+<li>Another <a href="#card:deck-builder-nou">Nou</a>.</li>
+<li><a href="#card:deck-builder-anti-fun">Anti-Fun</a> [only if <a href="#glossary:deck-builder-discard">Discarded</a> as part of the Cost to Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card].</li>
+<li>Both <a href="#card:deck-builder-skip">Skip</a> Action Class Cards’ Next Targeting Skip Effects [by negating them].</li>
 </ul>
+</li>
+<li>cannot <a href="#glossary:counter">Counter</a> any of the following:
+<ul>
+<li><a href="#card:deck-builder-kings-knight">King's Knight</a>.</li>
+<li><a href="#card:deck-builder-not-me">Not Me</a>.</li>
+<li>Any Effects of the <a href="#card:deck-builder-reverse">Reverse</a> Action Class Card.</li>
+<li>Any Trap Class Chaos Card Effects.</li>
+<li>Any Chaos Card Effects that specifically state it cannot be Countered.</li>
+</ul>
+</li>
+</ul>
+</div>
+</ol>
+</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
+</ol>
+</li>
+</ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -3928,7 +3979,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Pandemic Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -3937,32 +3987,28 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol type="1">
 <li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
 <ol type="i">
-<li><strong>USER:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 0 Cards.</li>
-<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
-<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 1 Card.</li>
+<li><strong>USER:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 0 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if Required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Outbreak back into the Deck.</li>
-</ul>
-</div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -3979,7 +4025,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Pandemic Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -3988,33 +4033,29 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol type="1">
 <li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
 <ol type="i">
-<li><strong>USER:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 0 Cards.</li>
-<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 3 Cards.</li>
-<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
-<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 1 Card.</li>
+<li><strong>USER:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 0 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 3 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>BESIDE THOSE:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if Required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Plague back into the Deck.</li>
-</ul>
-</div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4031,7 +4072,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">User Goes First, Then Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes First, then Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4039,21 +4080,18 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>All Players in Play Order pass Their Cards to the Player next to Them [according to the current Direction of Play], starting with the User and continuing until the User has received Cards from the previous Player.</li>
+<ol type="1">
+<li>All Players in Play Order pass Their Hand to the Player next to Them [according to the current Direction of Play], starting with the User and continuing until the User has received a Hand from the previous Player.</li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be Your last Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>You must have at least 1 Card to Swap.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4071,36 +4109,25 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Pandemic Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/11-pandemic-expansion-trap-02-pathogen-all.webp">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
-</ul>
-</div>
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Pandemic.</li>
 <div class="rules-box">
-<ol>
-<li>In Turn Order all Players <a href="#glossary:deck-builder-draw">Draw</a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Pathogen back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4116,8 +4143,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -4125,32 +4151,22 @@ type: "cards"
 <img src="/assets/images/cards/09-bio-hazard-expansion-trap-06-plague.webp">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
-</ul>
-</div>
 <div class="rules-box">
 <ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Plague.</li>
 <li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
 <ol type="i">
-<li><strong>USER:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 0 Cards.</li>
-<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
+<li><strong>ITS OWN TIERED TRADE DECK:</strong> <a href="#glossary:deck-builder-scrap">Scraps</a> 0 Cards.</li>
+<li><strong>ADJACENT TIERED TRADE DECKS [TOP AND/OR BOTTOM]:</strong> <a href="#glossary:deck-builder-scrap">Scraps</a> 2 Cards from the Top of each.</li>
 </ol>
 </li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if Required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Plague back into the Deck.</li>
-</ul>
-</div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4162,12 +4178,11 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">PLAGUE [SPECIFIC TARGETED] [x1]:</h4>
+<h4 class="card-title">PLAGUE SPECIFIC TARGETED [x2]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -4175,27 +4190,29 @@ type: "cards"
 <img src="/assets/images/cards/10-patient-zero-expansion-trap-06-plague-st.webp">
 </div>
 </div>
-<div class="rules-box">
-<ol type="1">
-<li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
-<ol type="i">
-<li><strong>USER:</strong> Choose a Player to <a href="#glossary:deck-builder-draw">Draw</a> 0 Cards.</li>
-<li><strong>EITHER SIDE OF THE CHOSEN PLAYER:</strong> <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
-</ol>
-</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if Required.</li>
-</ol>
-</div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>Shuffle Plague back into the Deck.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
+<div class="rules-box">
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li><strong><span style="color: #3b82f6;">MIASMA:</span></strong>
+<ol type="i">
+<li><strong>TARGETED PLAYER:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 0 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li><strong>EITHER SIDE OF THEM:</strong> <a href="#glossary:deck-builder-discard">Discards</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+</ol>
+</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4211,9 +4228,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4221,14 +4236,15 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li><a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Poison.</li>
+<li>Then <a href="#glossary:deck-builder-scrap">Scrap</a> the Top 3 Cards from its Tiered Trade Deck.</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Shuffle Poison back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4241,12 +4257,11 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">POISON [RERELEASE] [x1]:</h4>
+<h4 class="card-title">POISON [x1]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -4254,27 +4269,17 @@ type: "cards"
 <img src="/assets/images/cards/09-bio-hazard-expansion-trap-03-poison.webp">
 </div>
 </div>
-<div class="advanced-box">
-<ul>
-<li>Remove The Original Poison Cards from the Game during Setup as it has been re-released in the Bio-Hazard Expansion with a new Design.</li>
-</ul>
-</div>
 <div class="rules-box">
-<ol>
-<li><a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Poison back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Poison.</li>
+<li>Then <a href="#glossary:deck-builder-scrap">Scrap</a> the Top 3 Cards from its Tiered Trade Deck.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4286,12 +4291,11 @@ type: "cards"
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">POISON [SPECIFIC TARGETED] [x1]:</h4>
+<h4 class="card-title">POISON SPECIFIC TARGETED [x1]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -4299,22 +4303,24 @@ type: "cards"
 <img src="/assets/images/cards/10-patient-zero-expansion-trap-03-poison-st.webp">
 </div>
 </div>
-<div class="rules-box">
-<ol>
-<li>Choose a Player to <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>Shuffle Poison back into the Deck.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
+<div class="rules-box">
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 3 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4329,29 +4335,28 @@ type: "cards"
 <h4 class="card-title">PROJECT INSIGHT [x2]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/01-core-extension-project-insight.webp">
+<img src="/assets/images/cards/02-core-booster-pack-project-insight.webp">
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>Name a Chaos Card. All other Players Must give You all copies They have of it in Their Hands.</li>
+<ol type="1">
+<li>Name a Chaos Card. In Turn Order, all other Players must give You all Copies They have of it in Their Hands.</li>
+<li><a href="#glossary:deck-builder-scrap">Scrap</a> this Card [regardless of whether You Gained a Chaos Card or not].</li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4369,17 +4374,23 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos.webp">
+<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-01.webp">
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>When played You get to choose the Colour that continues play [That's it I'm afraid].</li>
+<ol type="1">
+<li>You may Gain a Card from the Tier 1 Trade Row to Your Hand for Free.</li>
 </ol>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+</ul>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4395,37 +4406,42 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.webp">
+<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-02-reverse.webp">
 </div>
-</div>
-<div class="discards-box">
-<ul>
-<li>Acts as Pure Chaos & Reverse.</li>
-</ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>The Direction of Play Reverses.</li>
-</ol>
-</div>
-<div class="discards-box">
+<ol type="1">
+<li>Choose One:
+<ol type="a">
+<li>Reverse Play.
+<div class="compatibility-box">
+<strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
-<div class="advanced-box">
-<ul>
-<li>Must use Reverse Effect.</li>
+<li>Reverse and similar Effects always activate before Effects similar to Skip, regardless of Play Order.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>The Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+<li>Reverse Effect no longer works.</li>
+</ul>
+</div>
+</li>
+<li>Or, <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from Your Hand then <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
+<li>Or, Gain any 1 Card from Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> to Your Hand.</li>
+</ol>
+</li>
+<li>You may Gain a Card from the Tier 1 Trade Row to Your Hand for Free.</li>
+</ol>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4442,32 +4458,58 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Next & Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self &amp; Next Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-skip.webp">
+<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-03-skip.webp">
 </div>
-</div>
-<div class="discards-box">
-<ul>
-<li>Acts as Pure Chaos & Skip.</li>
-</ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>The next Player must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
+<ol type="1">
+<li>Choose One:
+<ol type="a">
+<li>Force the Next Player to <a href="#glossary:miss-their-turn">Miss Their Turn</a>.
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>They still keep Their Hand.</li>
+<li>All <a href="#glossary:deck-builder-table-card">Table Cards</a> are <a href="#glossary:deck-builder-discard">Discarded</a>.</li>
+</ul>
+</div>
+</li>
+<li>Or, force the Next Player to <a href="#glossary:deck-builder-discard">Discard</a> Their Hand and <a href="#glossary:deck-builder-draw">Re-Draw</a>.
+<div class="note-box">
+<strong>NOTES:</strong>
+<ul>
+<li>They still keep Their Turn.</li>
+<li>All <a href="#glossary:deck-builder-table-card">Table Cards</a> are <a href="#glossary:deck-builder-discard">Discarded</a>.</li>
+</ul>
+</div>
+</li>
 </ol>
-</div>
-<div class="discards-box">
+<div class="compatibility-box">
+<strong>COMPATIBILITY NOTE:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
+<li>If playing more than 1 Skip Effect Card, They do not <a href="#glossary:stackable">Stack</a> on that Target, but continue to Affect each subsequent Player instead.</li>
+<li>Furthermore, each additional Skip Effect can be different from the previous.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>You Play 3 Skip Effect Cards, forcing the next 2 Players to <a href="#glossary:deck-builder-discard">Discard</a> Their Hands, and the third Player to <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
 </ul>
 </div>
-<div class="advanced-box">
-<ul>
-<li>Must use Skip Effect.</li>
+</li>
 </ul>
+</div>
+<ol type="a" start="3">
+<li>Or, <a href="#glossary:deck-builder-draw">Draw</a> 1 Card and set it aside until the Start of Your next Turn.</li>
+</ol>
+</li>
+<li>You may Gain a Card from the Tier 1 Trade Row to Your Hand for Free.</li>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -4483,32 +4525,24 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self &amp; Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.webp">
+<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-04-shuffle-hands.webp">
 </div>
-</div>
-<div class="discards-box">
-<ul>
-<li>Acts as Pure Chaos & Shuffle Hands.</li>
-</ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>The User collects all Player’s Cards.</li>
-<li>Then Shuffles and RE-DEALS them equally to all Players as possible, regardless of how many they had previously.</li>
+<ol type="1">
+<li>In Turn Order, all Players shuffle Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> into Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a> and <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
+<li>You may Gain a Card from the Tier 1 Trade Row to Your Hand for Free.</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
-</ul>
-</div>
-<div class="advanced-box">
-<ul>
-<li>Must use Shuffle Hands Effect.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4525,7 +4559,7 @@ type: "cards"
 <h4 class="card-title">QUEEN'S KNIGHT [x1]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Oblivion Expansion</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive & Royal Knight Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Royal Knight Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
 </ul>
 </div>
@@ -4533,69 +4567,47 @@ type: "cards"
 <img src="/assets/images/cards/06-oblivion-expansion-queens-knight.webp">
 </div>
 </div>
+<div class="discards-box">
+<strong>ROYAL KNIGHT CLASS RULES:</strong>
+<ul>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Royal Knight Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Activated, Stolen, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Resolve its Effect then <a href="#glossary:deck-builder-discard">Discard</a> this <a href="#glossary:deck-builder-table-card">Table Card</a> from in front of You.</li>
+</ul>
+</div>
 <div class="rules-box">
 <ol type="1">
-<li>Choose one:
+<div class="discards-box">
+<ul>
+<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+</ul>
+</div>
+<li>Choose One:
 <ol type="a">
-<li>Queen's Knight's Death Effect:
+<li><strong>DEATH:</strong>
 <ol type="i">
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You start a Non-Playable Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:deck-builder-draw">Draw Effect</a>.</li>
-</ul>
-</div>
-<li><a href="#glossary:deck-builderdiscard">Discard</a> any Chaos Card in Your Hand.</li>
-<li>That Card now becomes a “Legally <a href="#glossary:stackable">Stackable</a>” <a href="#deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted"</a> Card, continuing the <a href="#glossary:deck-builder-draw">Draw</a> <a href="#glossary:stackable">Stack</a> in Play.</li>
-<li>Follow the Rules for the <a href="#deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card.</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> any Chaos Card in Your Hand.</li>
+<li>Take ownership of any Card in any Tiered Trade Row by Gaining it to Your Hand.</li>
+<li>At the End of Your Turn, <a href="#glossary:deck-builder-scrap">Scrap</a> the Gained Card.</li>
 </ol>
 </li>
-<li>Queen's Knight's Taxes Effect:
+<li><strong>TAXES:</strong>
 <ol type="i">
-<div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
-<ul>
-<li>Activate before You start a Non-Playable Turn while facing a <a href="#glossary:stackable">Stackable</a> <a href="#glossary:deck-builder-draw">Draw Effect</a>.</li>
-</ul>
-</div>
-<li><a href="#glossary:deck-builderdiscard">Discard</a> any Coloured Card in Your Hand.</li>
-<li>That Card now becomes the Previous <a href="#glossary:deck-builder-draw">Draw Effect</a> Card on the Discards.</li>
-<li>Follow the Rules for the Previous Card.</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> any Chaos Card in Your Hand.</li>
+<li>Force all other Players to immediately <a href="#glossary:deck-builder-discard">Discard</a> 3 Cards [from Their Hand and/or <a href="#glossary:deck-builder-table-card">Table Cards</a> in front of Them].</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
 </div>
-<div class=two-player-note-box>
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>Queen’s Knight Can only <a href="#glossary:targeted">Target</a> the other Player every second Turn.</li>
-</ul>
-</div>
-<div class=restriction-box>
-<strong>UNIQUE RESTRICTION NOTES:</strong>
-<ul>
-<li>You Can only use either of Queen’s Knight’s Death or Taxes Effects once per <a href="#glossary:deck-builder-draw">Drawing</a> <a href="#glossary:stackable">Stack</a> [regardless of which was used].</li>
-<li>Queen’s Knight’s Death & Taxes Effect is a “Last Resort Measure”. Once You’ve used it You Cannot <a href="#glossary:respond-in-kind">Respond in Kind</a> or <a href="#glossary:counter">Counter</a> again for the current <a href="#glossary:deck-builder-draw">Draw</a> <a href="#glossary:stackable">Stack</a>.
-<div class="advanced-box">
-<strong>LAST RESORT MEASURE EXCEPTION:</strong>
-<ul>
-<li>You May still Play <a href="#deck-builder-kings-knight">King's Knight</a>'s Effect this <a href="#glossary:deck-builder-draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
-</ul>
-</div>
-</li>
-</ul>
-</div>
-<div class=restriction-box>
+<div class="restriction-box">
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#deck-builder-kings-knight">King's Knight</a>'s Effect.</li>
-<li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
-<li>You Cannot Go Out with this Card Effect.</li>
+<li>You can only use one Royal Knight Effect per Turn, and it can only be used once each Turn.</li>
+<li>You cannot Gain the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Cards with any of these Card Effects.</li>
+<li>They cannot leave Players’ Tables, except by Activation, Card Swapping Effects [e.g.: A Unification Class Chaos Card Effect, <a href="#card:deck-builder-paradigm-shift">Paradigm Shift</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>They cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Their Effects cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4611,8 +4623,10 @@ type: "cards"
 <h4 class="card-title">REVERSE STUN [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Specific & Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4620,63 +4634,39 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
+<ol type="1">
 <div class="discards-box">
 <ul>
-<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+<li>Play in Front of any Player.</li>
 </ul>
 </div>
-<li><a href="#glossary:targeted">Specific Target</a> any Player.
-<div class="tip-box">
-<strong>TIP:</strong>
+<li>Target any Player at the Table.</li>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, Reverse Play.</li>
+<li>Once this Card has been <a href="#glossary:finalise">Finalised</a>, the Targeted Player Gains this Card to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#deck-builder-stun">Stun</a> and <a href="#deck-builder-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
+<li>Acts as the <a href="#card:deck-builder-stun">Stun</a> Chaos Card.</li>
 </ul>
-</div>
-</li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, They <a href="#glossary:miss-their-turn">Miss Their Turn</a> and the Direction of Play will instantly Reverse.
-<div class="discards-box">
-<ul>
-<li>Place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
-</ul>
-</div>
-</li>
-<li>Play continues from the previous Player.</li>
-</ol>
 </div>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#deck-builder-stun">Stun</a>, <a href="#deck-builder-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-deck-builder-deck-builder-rules#deck-builder-important-notes-03">Important Notes: Rule 3</a>].
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:deck-builder-skip,deck-builder-pure-chaos-skip">Skip</a> or <a href="#glossary:deck-builder-draw">Draw Effect</a> Card used on them before Reverse Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>NOT only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also Stacks with <a href="#card:deck-builder-stun">Stun</a>, <a href="#card:deck-builder-super-stun">Super Stun</a>, and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card Played must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [see: <a href="/games/05-deck-builder-rules#deck-builder-important-notes-03">(05) Soloverse - Deck-Builder (Game Rulebook): Important Notes: Rule 3</a>].</li>
 </ul>
 </div>
-</li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-deck-builder-cards/deck-builder-reverse">Reverse Card</a>.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
-</ul>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:deck-builder-draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Add only 1 Copy of this Card for every 2 Players in the Game [see: <a href="/games/05-deck-builder-rules#deck-builder-setup-rule-6">(05) Soloverse - Deck-Builder (Game Rulebook): Setup: Rule 6</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -4690,6 +4680,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4697,22 +4688,24 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>All Players Place 1 Coloured Card [Any] and 1 Chaos Card [Any] in a Pile.</li>
-<li>The Pile is Shuffled and <a href="#glossary:deal">Dealt</a> back to all Players one Card at a time.</li>
-</ol>
-</div>
-<div class="discards-box">
+<ol type="1">
+<li>In Turn Order, all Players place 1 x Coloured XP Card [Any] and 1 x Chaos Card [Any] from Their Hand face-down into a Pile.
+<div class="note-box">
+<strong>NOTES:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
+<li>If You cannot place 1 of each Type of Card, place 2 Cards of whichever Type You do have [or as many Cards as You have if fewer than 2].</li>
 </ul>
+</div>
+</li>
+<li>The Pile is shuffled and distributed face-down back to all Players, one Card at a time [starting with the next Player in Play Order and ending with the User].</li>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li>Cannot be Your last Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be included in the Pile.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4729,7 +4722,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Oblivion Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Unknown Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4737,30 +4730,22 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When this Card is revealed, any Royal Knight Class Chaos Cards in Player’s Hands Must be revealed to the group.</li>
-<li>Optionally, if all four Royal Knight Class Chaos Cards are NOT revealed, the User Can choose to search the Deck or Discards for any Royal Knight Class Chaos Card that May be there, choose one and give it to any Player with the least number of Royal Knight Class Chaos Cards in Their Hand [including themselves if possible].</li>
+<li>In Turn Order, all Players can search Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a> and/or <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> to find Their Royal Knight Class Chaos Card/s, and immediately place Them face-up into Play as a <a href="#glossary:deck-builder-table-card">Table Card</a> in front of Them.</li>
+<li>Each Player that did so must now shuffle Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> and <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> together to re-form their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 </ol>
 </div>
-<div class="note-box">
-<strong>NOTES:</strong>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>If there is no Royal Knight Class Chaos Card in the Location You searched, You Cannot make another choice.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ol start="3">
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Royal Knights – Call To Arms back into the Deck.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4775,40 +4760,43 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">SCAVENGER [x3]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
 <img src="/assets/images/cards/00-core-game-scavenger.webp">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>Play to the Side of the Discards.</li>
-</ul>
-</div>
 <div class="rules-box">
-<ol>
-<li>Choose one:
+<ol type="1">
+<li>Choose 1 Effect from the following:
 <ol type="a">
-<li>Recover any Chaos Card from the Discards.</li>
-<li>Alternatively, “Revive” the <a href="#recycle">Recycle Setup Card</a..</li>
+<li>Recover any Card from the <a href="#glossary:deck-builder-scrap">Scrap</a> Pile and place it in Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
+<li>Recover any Card from Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> and Gain it to Your Hand.</li>
+<li>Recover any Card from any other Player’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> and place it in Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
+<li>Alternatively, “Revive” the <a href="#card:deck-builder-recycle">Recycle</a> Chaos Card.</li>
 </ol>
 </li>
+<div class="advanced-box">
+<strong>COUNTERING NOTES:</strong>
+<ol type="1">
+<li>Once another Player uses this Card’s Effect to Gain or Recover a Card, You can <a href="#glossary:deck-builder-discard">Discard</a> a Level 2 or Higher Counter Class Chaos Card [<a href="#card:deck-builder-nou">Nou</a>, <a href="#card:deck-builder-not-me">Not Me</a>, or <a href="#card:deck-builder-kings-knight">King's Knight</a>] from Your Hand or <a href="#glossary:deck-builder-table-card">Table Cards</a>.</li>
+<li>Doing so allows You to Steal the chosen Card and add it to Your Hand.</li>
+<li>Furthermore, only Scavenger’s User, should They wish to do so, can choose to <a href="#glossary:deck-builder-discard">Discard</a> a Higher-Level Counter Class Chaos Card to keep the chosen Card in response.</li>
+<li>Once Scavenger’s Effect is <a href="#glossary:finalise">Finalised</a> via this Countering Note, the Targeted Player Gains the Counter Class Chaos Card used against Them to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 </ol>
 </div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4823,8 +4811,8 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">SLAP [x3]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes First</span></strong></li>
 </ul>
@@ -4833,34 +4821,36 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-slap.webp">
 </div>
 </div>
-<div class="advanced-box">
+<div class="note-box">
+<strong>NOTES:</strong>
 <ul>
-<li>NOTE THE SPELLING – BEST USED WITH 5 PLAYERS OR MORE</li>
+<li>Note the spelling — best used with 5 Players or more!</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#deck-builder-snap">Snap</a> Chaos Card].
-<div class="advanced-box">
-<strong>IMPORTANT:</strong>
+<ol type="1">
+<li>Physically Slap the table and Yell: <strong>"Slap the Table!"</strong> [Just as You would do for the <a href="#card:deck-builder-snap">Snap</a> Chaos Card].</li>
+<li>The last Player to do so must <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>Telling others to "Slap the Table!" is required to make both the Slap & <a href="#deck-builder-snap">Snap</a> Chaos Cards work interchangably.</li>
+<li>In a 2-Player Game [or whenever only 2 Players remain due to other Players being eliminated from the Game], Slap operates as an <a href="#glossary:emulated">Emulated</a> Trap Class Chaos Card within Players’ <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>:
+<ul>
+<li><strong>In a 2-Player Game:</strong> Slap is still Bought from the Tiered Trade Row as normal, but when Gained, place it face-down into Your face-up <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> [so it will be face-up once shuffled into Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>].</li>
+<li><strong>When Only 2 Players Remain:</strong> Immediately flip any Slap Cards in Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> face-down, and whenever You <a href="#glossary:deck-builder-draw">Draw</a> a Slap Card from Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>, immediately shuffle it face-up into Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card.</li>
 </ul>
-</div>
 </li>
-<li>The last Player to do so <a href="#glossary:deck-builder-draw">Draws</a> 2 Cards.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
+<li>The instant a face-up Slap Card is Revealed from a <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>, either Player may react—the first Player to see it must physically Slap the Table, and the losing Player must <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li>Place Slap face-down back into its Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> after resolving so it continues to trigger on future cycles.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4875,8 +4865,8 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">SNAP [x3]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes First</span></strong></li>
 </ul>
@@ -4885,38 +4875,38 @@ type: "cards"
 <img src="/assets/images/cards/01-core-extension-snap.webp">
 </div>
 </div>
-<div class="advanced-box">
+<div class="note-box">
+<strong>NOTES:</strong>
 <ul>
-<li>NOTE THE SPELLING – BEST USED WITH 5 PLAYERS OR MORE</li>
+<li>Note the spelling — best used with 5 Players or more!</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#deck-builder-slap">Slap</a> Chaos Card].
-<div class="advanced-box">
-<strong>IMPORTANT:</strong>
-<ul>
-<li>Telling others to "Slap the Table!" is required to make both the <a href="#deck-builder-slap">Slap</a> & Snap Chaos Cards work interchangably.</li>
-</ul>
-</div>
+<ol type="1">
+<li>Physically Slap the table and Yell: <strong>"Slap the Table!"</strong> [Just as You would do for the <a href="#card:deck-builder-slap">Slap</a> Chaos Card]:
 <ol type="a">
-<li>If ANY other Player Slaps the table as well, they Must <a href="#glossary:deck-builder-draw">Draw</a> 2 Cards each.</li>
-<li>If ALL other Players Slap the table, they Must <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards each instead.</li>
-<li>If NO other Player Slaps the table, the User Must <a href="#glossary:deck-builder-draw">Draw</a> 2 Cards.</li>
+<li>If ANY other Player Slaps the table as well, They must <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>.</li>
+<li>If ALL other Players Slap the table, They must <a href="#glossary:deck-builder-discard">Discard</a> 3 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a> instead.</li>
+<li>If NO other Player Slaps the table, the User must <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> instead.</li>
 </ol>
 </li>
-</ol>
-</div>
-<div class="discards-box">
+<div class="two-player-note-box">
+<strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>Choose a Colour to continue.</li>
+<li>cannot be used in a 2-Player Game [or whenever only 2 Players remain due to other Players being eliminated from the Game]:
+<ul>
+<li><strong>In a 2-Player Game:</strong> Remove Snap from the Game before starting play.</li>
+<li><strong>When Only 2 Players Remain:</strong> Remove any Snap Cards in Your Hand or <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> from the Game [and whenever You <a href="#glossary:deck-builder-draw">Draw</a> or Reveal a Snap Card from Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> or a Tiered Trade Deck, remove it from the Game and <a href="#glossary:deck-builder-draw">Draw</a>/refill a replacement Card].</li>
+<li><strong>If Additional Players Are Re-Added:</strong> Shuffle any removed Snap Cards back into their Tiered Trade Deck [or into their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> if previously owned].</li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -4933,7 +4923,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Singularity Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Unification Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self &amp; Specific Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -4941,18 +4931,19 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
+<strong>UNIFICATION CLASS RULES:</strong>
 <ul>
-<li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Unification Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Stolen, Swapped, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Before You start a <a href="#glossary:playable-turn">Playable Turn</a>, turn the Card sideways and resolve its Effect. Turn it right-side up again at the end of Your Turn.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose 1 of the following Effects:
+<p><strong>SHARED EFFECT — UNIFICATION:</strong></p>
+<ol type="1">
+<li>Choose from the following:
 <ol type="a">
-<li>Swap 1 Card in Your Hand for 1 random Card from any other Player [in order to collect all the Unification Class Chaos Cards to win].</li>
-<li>Swap this face-up Unification Card for 1 random Card from any other Player [in order to win via normal means].</li>
+<li>Swap 1 Card in Your Hand for 1 random Card from any other Player’s Hand.</li>
+<li>Or, swap 2 Cards in Your Hand for any face-up <a href="#glossary:deck-builder-table-card">Table Card</a> from any other Player’s side of the Table.</li>
 </ol>
 </li>
 <li>Then continue Your Turn as normal.</li>
@@ -4961,47 +4952,40 @@ type: "cards"
 <div class="advanced-box">
 <strong>OPTIONAL ADVANCED UNIQUE EFFECT NOTES:</strong>
 <ul>
-<li>As a group, You May choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
-<li>Using these Unique Effects Can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
+<li>As a group, You may choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
+<li>Using these Unique Effects can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
 </ul>
 </div>
 <div class="advanced-box">
-<strong>OPTIONAL ADVANCED UNIQUE EFFECT: REPARATION:</strong>
+<strong>OPTIONAL ADVANCED UNIQUE EFFECT — REPARATION [SELF TARGETING]:</strong>
 <ol type="a">
-<li>If You Lose this Card to another Player by any means, You Must <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
-<li>Furthermore, if You gain this Card from another Player by any means [not including <a href="#glossary:deck-builder-draw">Drawing</a> it from the Deck], You Can <a href="#glossary:deck-builderdiscard">Discard</a> 1 Card.</li>
+<li>If You lose this Card to another Player by any means, You must <a href="#glossary:deck-builder-discard">Discard</a> 1 Card.</li>
+<li>Furthermore, if You gain this Card from another Player by any means [not including Gaining it from the Tiered Trade Rows, Tiered Trade Decks, or <a href="#glossary:deck-builder-scrap">Scrap</a> Pile], You can <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
 </ol>
-</div>
-<div class="restriction-box">
-<strong>CLASS RESTRICTION NOTES:</strong>
-<ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#deck-builder-paradigm-shift">Paradigm Shift</a>, <a href="#deck-builder-double-under">Double Under</a>, etc…].</li>
-<li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>All Unification Class Chaos Cards Can only <a href="#glossary:targeted">Target</a> the other Player every second Turn.</li>
-</ul>
 </div>
 <div class="special-victory-condition-note-box">
 <strong>SPECIAL VICTORY CONDITION:</strong>
 <ul>
-<li>Possessing all three Unification Class Chaos Cards at once Instantly Wins You the game [regardless of the number of Cards You possess; or whose Turn it actually is].</li>
+<li>Possessing all three Unification Class Chaos Cards face-up on Your side of the Table at once Instantly Wins You the Game [regardless of whether You possess the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card, or whose Turn it actually is].
+<div class="advanced-box">
+<strong>SPECIAL VICTORY CONDITION COUNTER NOTES:</strong>
+<ul>
+<li>The Unification Class Chaos Card Special Victory Condition can be <a href="#glossary:counter">Countered</a> by <a href="#card:deck-builder-anti-fun">Anti-Fun</a> [in which case, <a href="#glossary:deck-builder-discard">Discard</a> all Unification Class <a href="#glossary:deck-builder-table-card">Table Cards</a> on Your side of the Table and end Your Turn immediately].</li>
+</ul>
+</div>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
-<strong>PENALTY NOTES:</strong>
+<strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>, <a href="#deck-builder-discard-chaos-cards"><a href="#glossary:deck-builderdiscard">Discard</a> Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#deck-builder-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
+<li>You can only use one Unification Effect per Turn, and it can only be used once each Turn; however, You can re-use it on subsequent Turns while the Card remains in Play.</li>
+<li>Unification Class Chaos Card Effects cannot be <a href="#glossary:counter">Countered</a> [except for Their Special Victory Condition via <a href="#card:deck-builder-anti-fun">Anti-Fun</a>].</li>
+<li>Cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Cannot be <a href="#glossary:deck-builder-scrap">Scrapped</a> by any means.</li>
+<li>They cannot leave Players’ Tables, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#card:deck-builder-black-knight">Black Knight</a>, <a href="#card:deck-builder-cyclone">Cyclone</a>, <a href="#card:deck-builder-double-edged">Double Edged</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5018,7 +5002,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Singularity Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Unification Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self &amp; Specific Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -5026,18 +5010,19 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
+<strong>UNIFICATION CLASS RULES:</strong>
 <ul>
-<li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Unification Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Stolen, Swapped, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Before You start a <a href="#glossary:playable-turn">Playable Turn</a>, turn the Card sideways and resolve its Effect. Turn it right-side up again at the end of Your Turn.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose 1 of the following Effects:
+<p><strong>SHARED EFFECT — UNIFICATION:</strong></p>
+<ol type="1">
+<li>Choose from the following:
 <ol type="a">
-<li>Swap 1 Card in Your Hand for 1 random Card from any other Player [in order to collect all the Unification Class Chaos Cards to win].</li>
-<li>Swap this face-up Unification Card for 1 random Card from any other Player [in order to win via normal means].</li>
+<li>Swap 1 Card in Your Hand for 1 random Card from any other Player’s Hand.</li>
+<li>Or, swap 2 Cards in Your Hand for any face-up <a href="#glossary:deck-builder-table-card">Table Card</a> from any other Player’s side of the Table.</li>
 </ol>
 </li>
 <li>Then continue Your Turn as normal.</li>
@@ -5046,46 +5031,39 @@ type: "cards"
 <div class="advanced-box">
 <strong>OPTIONAL ADVANCED UNIQUE EFFECT NOTES:</strong>
 <ul>
-<li>As a group, You May choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
-<li>Using these Unique Effects Can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
+<li>As a group, You may choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
+<li>Using these Unique Effects can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
 </ul>
 </div>
 <div class="advanced-box">
-<strong>OPTIONAL ADVANCED UNIQUE EFFECT: RETRIBUTION:</strong>
-<ol>
-<li>If You gain this Card from another Player by any means [not including <a href="#glossary:deck-builder-draw">Drawing</a> it from the Deck], You Must <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
+<strong>OPTIONAL ADVANCED UNIQUE EFFECT — RETRIBUTION [SELF TARGETING]:</strong>
+<ol type="1">
+<li>If You gain this Card from another Player by any means [not including Gaining it from the Tiered Trade Rows, Tiered Trade Decks, or <a href="#glossary:deck-builder-scrap">Scrap</a> Pile], You can <a href="#glossary:deck-builder-draw">Draw</a> 3 Cards.</li>
 </ol>
-</div>
-<div class="restriction-box">
-<strong>CLASS RESTRICTION NOTES:</strong>
-<ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#deck-builder-paradigm-shift">Paradigm Shift</a>, <a href="#deck-builder-double-under">Double Under</a>, etc…].</li>
-<li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>All Unification Class Chaos Cards Can only <a href="#glossary:targeted">Target</a> the other Player every second Turn.</li>
-</ul>
 </div>
 <div class="special-victory-condition-note-box">
 <strong>SPECIAL VICTORY CONDITION:</strong>
 <ul>
-<li>Possessing all three Unification Class Chaos Cards at once Instantly Wins You the game [regardless of the number of Cards You possess; or whose Turn it actually is].</li>
+<li>Possessing all three Unification Class Chaos Cards face-up on Your side of the Table at once Instantly Wins You the Game [regardless of whether You possess the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card, or whose Turn it actually is].
+<div class="advanced-box">
+<strong>SPECIAL VICTORY CONDITION COUNTER NOTES:</strong>
+<ul>
+<li>The Unification Class Chaos Card Special Victory Condition can be <a href="#glossary:counter">Countered</a> by <a href="#card:deck-builder-anti-fun">Anti-Fun</a> [in which case, <a href="#glossary:deck-builder-discard">Discard</a> all Unification Class <a href="#glossary:deck-builder-table-card">Table Cards</a> on Your side of the Table and end Your Turn immediately].</li>
+</ul>
+</div>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
-<strong>PENALTY NOTES:</strong>
+<strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>, <a href="#deck-builder-discard-chaos-cards"><a href="#glossary:deck-builderdiscard">Discard</a> Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#deck-builder-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
+<li>You can only use one Unification Effect per Turn, and it can only be used once each Turn; however, You can re-use it on subsequent Turns while the Card remains in Play.</li>
+<li>Unification Class Chaos Card Effects cannot be <a href="#glossary:counter">Countered</a> [except for Their Special Victory Condition via <a href="#card:deck-builder-anti-fun">Anti-Fun</a>].</li>
+<li>Cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Cannot be <a href="#glossary:deck-builder-scrap">Scrapped</a> by any means.</li>
+<li>They cannot leave Players’ Tables, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#card:deck-builder-black-knight">Black Knight</a>, <a href="#card:deck-builder-cyclone">Cyclone</a>, <a href="#card:deck-builder-double-edged">Double Edged</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5094,7 +5072,7 @@ type: "cards"
 </div>
 </div>
 
-<div id="deck-builder-soloverse-3-of-3-sol">
+<div id="deck-builder-soloverse-3-of-3-rse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5102,7 +5080,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Singularity Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Unification Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self &amp; Specific Targeting</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -5110,18 +5088,19 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
-<strong>ACTIVATION NOTES:</strong>
+<strong>UNIFICATION CLASS RULES:</strong>
 <ul>
-<li>To use one of these Card’s Effects, Place it on the Table in front of You [as proof of ownership], resolve its Effect and Then Return it to Your Hand [if required].</li>
-<li>Activate before You start a <a href="#glossary:playable-turn">Playable Turn</a>.</li>
+<li><strong>ON YOUR TURN: WHEN GAINED OR RE-DRAWN:</strong> Unification Class Chaos Cards are immediately Placed Face-Up into Play in front of You as a <a href="#glossary:deck-builder-table-card">Table Card</a> where They stay until Stolen, Swapped, or <a href="#glossary:deck-builder-discard">Discarded</a> by Card Effects.</li>
+<li><strong>ACTIVATION:</strong> Before You start a <a href="#glossary:playable-turn">Playable Turn</a>, turn the Card sideways and resolve its Effect. Turn it right-side up again at the end of Your Turn.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose 1 of the following Effects:
+<p><strong>SHARED EFFECT — UNIFICATION:</strong></p>
+<ol type="1">
+<li>Choose from the following:
 <ol type="a">
-<li>Swap 1 Card in Your Hand for 1 random Card from any other Player [in order to collect all the Unification Class Chaos Cards to win].</li>
-<li>Swap this face-up Unification Card for 1 random Card from any other Player [in order to win via normal means].</li>
+<li>Swap 1 Card in Your Hand for 1 random Card from any other Player’s Hand.</li>
+<li>Or, swap 2 Cards in Your Hand for any face-up <a href="#glossary:deck-builder-table-card">Table Card</a> from any other Player’s side of the Table.</li>
 </ol>
 </li>
 <li>Then continue Your Turn as normal.</li>
@@ -5130,51 +5109,44 @@ type: "cards"
 <div class="advanced-box">
 <strong>OPTIONAL ADVANCED UNIQUE EFFECT NOTES:</strong>
 <ul>
-<li>As a group, You May choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
-<li>Using these Unique Effects Can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
+<li>As a group, You may choose whether to use the Unique Effects listed on each individual Unification Class Chaos Card.</li>
+<li>Using these Unique Effects can become complicated and is intended to add increased Difficulty for those up for the Challenge!</li>
 </ul>
 </div>
 <div class="advanced-box">
-<strong>OPTIONAL ADVANCED UNIQUE EFFECT: RECLAMATION:</strong>
-<ol>
-<li>If You gain this Card from another Player by any means [not including <a href="#glossary:deck-builder-draw">Drawing</a> it from the Deck], all Players Must:
+<strong>OPTIONAL ADVANCED UNIQUE EFFECT — RECLAMATION [GROUP TARGETING]:</strong>
+<ol type="1">
+<li>If You gain this Card from another Player by any means [not including Gaining it from the Tiered Trade Rows, Tiered Trade Decks, or <a href="#glossary:deck-builder-scrap">Scrap</a> Pile], in Turn Order all Players must:
 <ol type="i">
-<li><a href="#glossary:deck-builderdiscard">Discard</a> 1 Chaos Card [if able].</li>
-<li><a href="#glossary:deal">Deal</a> 1 Card to themselves [regardless of whether they Discarded a Chaos Card or not].</li>
+<li><a href="#glossary:deck-builder-discard">Discard</a> 1 Chaos Card [if able].</li>
+<li><a href="#glossary:deck-builder-draw">Draw</a> 1 Card from Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a> [regardless of whether They <a href="#glossary:deck-builder-discard">Discarded</a> a Chaos Card or not].</li>
 </ol>
 </li>
 </ol>
 </div>
-<div class="restriction-box">
-<strong>CLASS RESTRICTION NOTES:</strong>
-<ul>
-<li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#deck-builder-paradigm-shift">Paradigm Shift</a>, <a href="#deck-builder-double-under">Double Under</a>, etc…].</li>
-<li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
-<li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
-<li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>All Unification Class Chaos Cards Can only <a href="#glossary:targeted">Target</a> the other Player every second Turn.</li>
-</ul>
-</div>
 <div class="special-victory-condition-note-box">
 <strong>SPECIAL VICTORY CONDITION:</strong>
 <ul>
-<li>Possessing all three Unification Class Chaos Cards at once Instantly Wins You the game [regardless of the number of Cards You possess; or whose Turn it actually is].</li>
+<li>Possessing all three Unification Class Chaos Cards face-up on Your side of the Table at once Instantly Wins You the Game [regardless of whether You possess the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card, or whose Turn it actually is].
+<div class="advanced-box">
+<strong>SPECIAL VICTORY CONDITION COUNTER NOTES:</strong>
+<ul>
+<li>The Unification Class Chaos Card Special Victory Condition can be <a href="#glossary:counter">Countered</a> by <a href="#card:deck-builder-anti-fun">Anti-Fun</a> [in which case, <a href="#glossary:deck-builder-discard">Discard</a> all Unification Class <a href="#glossary:deck-builder-table-card">Table Cards</a> on Your side of the Table and end Your Turn immediately].</li>
+</ul>
+</div>
+</li>
 </ul>
 </div>
 <div class="restriction-box">
-<strong>PENALTY NOTES:</strong>
+<strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
-<li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#deck-builder-black-hole">Black Hole</a>, <a href="#deck-builder-discard-chaos-cards"><a href="#glossary:deck-builderdiscard">Discard</a> Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#deck-builder-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
+<li>You can only use one Unification Effect per Turn, and it can only be used once each Turn; however, You can re-use it on subsequent Turns while the Card remains in Play.</li>
+<li>Unification Class Chaos Card Effects cannot be <a href="#glossary:counter">Countered</a> [except for Their Special Victory Condition via <a href="#card:deck-builder-anti-fun">Anti-Fun</a>].</li>
+<li>Cannot be played as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Cannot be <a href="#glossary:deck-builder-scrap">Scrapped</a> by any means.</li>
+<li>They cannot leave Players’ Tables, except by Card Swapping Effects [e.g.: A <a href="#cards:deck-builder-soloverse-1-of-3-sol,deck-builder-soloverse-2-of-3-ove,deck-builder-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#card:deck-builder-black-knight">Black Knight</a>, <a href="#card:deck-builder-cyclone">Cyclone</a>, <a href="#card:deck-builder-double-edged">Double Edged</a>], or by being <a href="#glossary:deck-builder-discard">Discarded</a> to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> with Discard Effects [e.g.: <a href="#card:deck-builder-skip">Skip</a>, <a href="#card:deck-builder-discard-chaos-cards">Discard Chaos Cards</a>].</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5192,6 +5164,7 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">User Goes First, then Last</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -5199,27 +5172,27 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>If they have one, all Players Must place 1 Chaos Card of Their choice from Their Hand in a pile which is then Shuffled and <a href="#glossary:deal">Dealt</a> back to all participating Players.</li>
-</ol>
-</div>
+<ol type="1">
+<li>In Turn Order, all Players give 1 Chaos Card of Their choice from Their Hand or <a href="#glossary:deck-builder-table-card">Table Cards</a> to the next Player in Play Order.
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>If a Player does NOT have a Chaos Card, they do NOT participate. If they do, they Must.</li>
+<li>The User must have a Chaos Card to give.</li>
+<li>The Chaos Card You give must be different from the one You just received.</li>
+<li>Any other Player without a Chaos Card to give still Gains one from the previous Player, but does not give one to the next Player.</li>
 </ul>
 </div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
+</li>
+<li>Continue around the Table until the User receives a Chaos Card from the last Player.</li>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
-<li>Cannot be used as a Pure Chaos Card.</li>
-<li>Cannot be Your last Card.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5234,33 +5207,27 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">STINGER [x1]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Bio-Hazard Extension</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-satinger.webp">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-stinger.webp">
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li><a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Stinger back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Stinger.</li>
+<li>Then <a href="#glossary:deck-builder-scrap">Scrap</a> the Top Card from its Tiered Trade Deck.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5277,7 +5244,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -5286,26 +5252,23 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose a Player to <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Stinger back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5320,8 +5283,10 @@ type: "cards"
 <h4 class="card-title">STUN [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -5329,63 +5294,42 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
+<ol type="1">
 <div class="discards-box">
 <ul>
-<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+<li>Play in Front of any Player.</li>
 </ul>
 </div>
-<li><a href="#glossary:targeted">Specific Target</a> any Player.
+<li>Target any Player at the Table.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#deck-builder-reverse-stun">Reverse Stun</a>, Stun and <a href="#deck-builder-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards like <a href="#card:deck-builder-reverse-stun">Reverse Stun</a>, Stun, and <a href="#card:deck-builder-super-stun">Super Stun</a>, literally pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only resolve the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a> and They <a href="#glossary:miss-their-turn">Miss Their Turn</a>.
-<div class="discards-box">
-<ul>
-<li>Place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
-</ul>
-</div>
-</li>
-<li>Play continues from the next Player.</li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, the Targeted Player <a href="#glossary:deck-builder-discard">Discards</a> Their Hand and <a href="#glossary:deck-builder-draw">Re-Draws</a>.</li>
+<li>They then <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
+<li>Once this Card has been <a href="#glossary:finalise">Finalised</a>, the Targeted Player Gains this Card to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#deck-builder-reverse-stun">Reverse Stun</a>, <a href="#deck-builder-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-deck-builder-deck-builder-rules#deck-builder-important-notes-03">Important Notes: Rule 3</a>].
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:deck-builder-skip,deck-builder-pure-chaos-skip">Skip</a> or <a href="#glossary:deck-builder-draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>NOT only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also Stacks with <a href="#card:deck-builder-reverse-stun">Reverse Stun</a>, <a href="#card:deck-builder-super-stun">Super Stun</a>, and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card Played must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [see: <a href="/games/05-deck-builder-rules#deck-builder-important-notes-03">Universal Game Notes: Important Notes: Rule 3</a>].</li>
 </ul>
 </div>
-</li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-deck-builder-cards/deck-builder-skip">Skip</a> Card.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
-</ul>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:deck-builder-draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Add only 1 Copy of this Card for every 2 Players in the Game [see: <a href="/games/05-deck-builder-rules#deck-builder-setup-rule-6">(05) Soloverse - Deck-Builder (Game Rulebook): Setup: Rule 6</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -5397,72 +5341,87 @@ type: "cards"
 <h4 class="card-title">SUPER STUN [x3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-stun.webp">
+<img src="/assets/images/cards/00-core-game-super-stun.webp">
 </div>
 </div>
 <div class="rules-box">
-<ol>
+<ol type="1">
 <div class="discards-box">
 <ul>
-<li>Play in front of the Player You are <a href="#glossary:targeted">Specific Targeting</a>.</li>
+<li>Play in Front of any Player.</li>
 </ul>
 </div>
-<li><a href="#glossary:targeted">Specific Target</a> any Player.
+<li>Target any Player at the Table.
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#deck-builder-reverse-stun">Reverse Stun</a>, <a href="#deck-builder-stun">Stun</a> and <a href="#deck-builder-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
-<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards like <a href="#card:deck-builder-reverse-stun">Reverse Stun</a>, <a href="#card:deck-builder-stun">Stun</a>, and Super Stun, literally pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only resolve the Top Card.</li>
 </ul>
 </div>
 </li>
-<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, this Card <a href="#glossary:deactivate">Deactivates</a>, not only do They <a href="#glossary:miss-their-turn">Miss Their Turn</a> but You now take Your Turn as normal.
-<div class="discards-box">
-<ul>
-<li>Place this Card on top of the Discards.</li>
-<li>The <a href="#glossary:targeted">Targeted</a> Player chooses a Colour to continue.</li>
-</ul>
-</div>
-</li>
-<li>Play continues from You.</li>
-</ol>
-</div>
+<li>When Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, the Targeted Player <a href="#glossary:deck-builder-discard">Discards</a> Their Hand and <a href="#glossary:deck-builder-draw">Re-Draws</a>.</li>
+<li>Not only do They <a href="#glossary:miss-their-turn">Miss Their Turn</a>, but Turn Order now shifts to You so You take Your Turn as normal [and Play continues from You afterwards].</li>
+<li>Once this Card has been <a href="#glossary:finalise">Finalised</a>, the Targeted Player Gains this Card to Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#deck-builder-reverse-stun">Reverse Stun</a>, <a href="#deck-builder-stun">Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-deck-builder-deck-builder-rules#deck-builder-important-notes-03">Important Notes: Rule 3</a>].
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:deck-builder-skip,deck-builder-pure-chaos-skip">Skip</a> or <a href="#glossary:deck-builder-draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>NOT only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also Stacks with <a href="#card:deck-builder-reverse-stun">Reverse Stun</a>, <a href="#card:deck-builder-stun">Stun</a>, and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card Played must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [see: <a href="/games/05-deck-builder-rules#deck-builder-important-notes-03">Universal Game Notes: Important Notes: Rule 3</a>].</li>
 </ul>
 </div>
-</li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-deck-builder-cards/deck-builder-skip">Skip</a> Card.</li>
-</ul>
-</div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
-<ul>
-<li>They must <a href="#glossary:miss-their-turn">Miss Their Turn</a> instead.</li>
-</ul>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be played as a Pure Chaos Card.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players cannot use <a href="#glossary:counter">Counter Classs</a> Chaos Cards.</li>
-<li><a href="#glossary:targeted">Targeted</a> Players can <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:deck-builder-draw">Draw Effects</a> only by continuing the <a href="#glossary:stackable">Stack</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Add only 1 Copy of this Card for every 2 Players in the Game [see: <a href="/games/05-deck-builder-rules#deck-builder-setup-rule-6">(05) Soloverse - Deck-Builder (Game Rulebook): Setup: Rule 6</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+</div>
+</div>
+</div>
+
+<div id="deck-builder-toxin">
+<div class="rules-box">
+<div class="card-top-section">
+<div class="rules-box">
+<h4 class="card-title">TOXIN [x1]:</h4>
+<ul>
+<li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
+</ul>
+</div>
+<div class="image-container">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-05-toxin.webp">
+</div>
+</div>
+<div class="rules-box">
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Toxin.</li>
+<li>Then <a href="#glossary:deck-builder-scrap">Scrap</a> the Top 5 Cards from its Tiered Trade Deck.</li>
+<div class="advanced-box">
+<strong>COUNTERING NOTES:</strong>
+<ul>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
+</ul>
+</div>
+</ol>
+</div>
+<div class="return-link-wrapper">
+<a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
@@ -5476,7 +5435,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -5485,26 +5443,23 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose a Player to <a href="#glossary:deck-builder-draw">Draw</a> 5 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Toxin back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 5 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5519,7 +5474,7 @@ type: "cards"
 <h4 class="card-title">UNITED WE FALL [x2]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive & Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
 </ul>
@@ -5529,20 +5484,18 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>All Players in Play Order <a href="#glossary:deck-builder-draw">Draw</a> 2 Cards each.</li>
+<ol type="1">
+<li>In Turn Order, each Player chooses 1 Random Card from the next Player’s Hand and adds it to Their Hand.</li>
+<li>Continue until the Previous Player has taken a random Card from the User.</li>
 </ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Choose a Colour to continue.</li>
-</ul>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be used as a Pure Chaos Card.</li>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Level Up Deck Cards [e.g.: <a href="#card:deck-builder-draw-2">Coloured Draw +2</a>, <a href="#card:deck-builder-chaos-draw-2-any">Random Chaos Draw +2</a>] cannot be Stolen or Swapped [including if <a href="#card:deck-builder-clone">Cloned</a>].</li>
+<li>They are Discarded to Their Owner’s <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> instead.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
@@ -5557,11 +5510,10 @@ type: "cards"
 <div class="rules-box">
 <h4 class="card-title">VACCINE [x2]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Offensive & Normal Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Containment Expansion</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-
 </ul>
 </div>
 <div class="image-container">
@@ -5569,20 +5521,40 @@ type: "cards"
 </div>
 </div>
 <div class="rules-box">
-<ol>
-<li>While this Card is in play, no other Chaos Cards Can be activated [including Trap Class Chaos Cards; Shuffle them back into the Deck without activating Their Effects].</li>
-</ol>
-</div>
+<ol type="1">
+<li>Choose One:
+<ol type="a">
+<li>Vaccine's Effect:
+<ol type="i">
 <div class="discards-box">
 <ul>
-<li>At the start of the User’s next <a href="#glossary:playable-turn">Playable Turn</a>, this Card deactivates and is placed on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
+<li>Place face-up in front of You as an <a href="#glossary:emulated">Emulated</a> <a href="#glossary:deck-builder-table-card">Table Card</a>.</li>
 </ul>
+</div>
+<li>While this Card is in Play, all Chaos Cards cannot be activated or resolved:
+<ol type="a">
+<li>If a Trap Class Chaos Card is Revealed from a Tiered Trade Deck, shuffle it back into its Tiered Trade Deck without activating its Effect [and Reveal the next Card].</li>
+<li>If a Trap Class Chaos Card is Revealed from a Player’s <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>, place it onto Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> without activating its Effect [and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card].</li>
+</ol>
+</li>
+<li>At the Start of Your next <a href="#glossary:playable-turn">Playable Turn</a>, this Card <a href="#glossary:deactivate">Deactivates</a> and is placed onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
+</ol>
+</li>
+<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.
+<div class="note-box">
+<strong>ALTERNATE USE NOTES:</strong>
+<ul>
+<li>You can only use each Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a> once per Turn this way [e.g.: 1 x <a href="#deck-builder-pure-chaos-reverse">Pure Chaos Reverse</a>, then 1 x <a href="#deck-builder-pure-chaos-shuffle-hands">Pure Chaos Shuffle Hands</a>].</li>
+</ul>
+</div>
+</li>
+</ol>
+</li>
+</ol>
 </div>
 <div class="restriction-box">
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot be used as a Pure Chaos Card.</li>
 <li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
 </ul>
 </div>
@@ -5600,8 +5572,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Bio-Hazard Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Trade Deck Targeting</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -5609,27 +5580,17 @@ type: "cards"
 <img src="/assets/images/cards/09-bio-hazard-expansion-trap-02-venom.webp">
 </div>
 </div>
-<div class="discards-box">
-<ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
-</ul>
-</div>
 <div class="rules-box">
-<ol>
-<li><a href="#glossary:deck-builder-draw">Draw</a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Venom back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>When Revealed from one of the Trade Decks, <a href="#glossary:deck-builder-scrap">Scrap</a> Venom.</li>
+<li>Then <a href="#glossary:deck-builder-scrap">Scrap</a> the Top 2 Cards from its Tiered Trade Deck.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5646,7 +5607,6 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Patient Zero Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Specific Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
@@ -5655,26 +5615,23 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>Choose a Player to <a href="#glossary:deck-builder-draw">Draw</a> 2 Cards.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Venom back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>Target any Player at the Table.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 2 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5691,9 +5648,8 @@ type: "cards"
 <li><strong><span style="color: var(--color-card-class);">Pandemic Expansion</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Trap Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">User Goes Last</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -5701,26 +5657,22 @@ type: "cards"
 </div>
 </div>
 <div class="discards-box">
+<strong>TRAP CLASS RULES:</strong>
 <ul>
-<li>When Revealed, remove from the Deck Temporarily.</li>
+<li><strong>WHEN REVEALED FROM A TIERED TRADE DECK:</strong> Immediately resolve its Effect, then leave this Trap Class Chaos Card on its Tiered Trade Deck, where it will filter into its Trade Row to be bought at that Trade Row's normal Cost.</li>
+<li><strong>WHEN REVEALED FROM YOUR PERSONAL DECK:</strong> Immediately resolve its Effect, then place this Trap Class Chaos Card onto Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, and <a href="#glossary:deck-builder-draw">Draw</a> a replacement Card, if needed.</li>
 </ul>
 </div>
 <div class="rules-box">
-<ol>
-<li>In Turn Order all Players <a href="#glossary:deck-builder-draw">Draw</a> 1 Card.</li>
-<li>Continue to <a href="#glossary:deck-builder-draw">Draw</a> if required.</li>
-</ol>
-</div>
-<div class="discards-box">
-<ul>
-<li>Shuffle Virus back into the Deck.</li>
-</ul>
-</div>
+<ol type="1">
+<li>In Turn Order, all Players <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Decks</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
 <li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#deck-builder-cure">Cure's</a> Effect.</li>
 </ul>
+</div>
+</ol>
 </div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
@@ -5746,31 +5698,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>Choose one:
-<ol type="a">
-<li>White Hole's Effect:
-<ol type="i">
-<div class="discards-box">
-<ul>
-<li>Play to the side of the Discards.</li>
-</ul>
-</div>
-<li>All Players in Play Order secretly choose any Card from the Discards and add it to Their Hand.</li>
-<div class="discards-box">
-<ul>
-<li>Then place this Card on top of the Discards.</li>
-</ul>
-</div>
-</ol>
-</li>
-<li>Or simply Play as any Type of <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
-</ol>
-</li>
+<li>In Turn Order, all Players may recover 1 Card of Their choice from the <a href="#glossary:deck-builder-scrap">Scrap</a> Pile and place it onto Their <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>.</li>
 </ol>
 </div>
-<div class="discards-box">
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Choose a Colour to Continue.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Cannot be used as a <a href="#deck-builder-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">

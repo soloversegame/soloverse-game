@@ -36,6 +36,12 @@ type: "rules"
 <a href="#deck-builder-victory-conditions" class="matrix-link">VICTORY CONDITIONS</a>
 </li>
 <li class="matrix-item-heading">
+<a href="#deck-builder-important-notes" class="matrix-link">IMPORTANT NOTES</a>
+</li>
+<li class="matrix-item-heading">
+<a href="#deck-builder-turn-overview-definitions" class="matrix-link">TURN OVERVIEW DEFINITIONS</a>
+</li>
+<li class="matrix-item-heading">
 <a href="#deck-builder-compat-expansions" class="matrix-link">COMPATIBLE EXPANSIONS</a>
 </li>
 <li class="matrix-item-heading">
@@ -145,6 +151,7 @@ type: "rules"
 <li>Now take everyone's Spare Coloured Half-Decks and Shuffle them together thoroughly to create the Tier 1 Trade Deck; placing it at the bottom Right of the Play Area.</li>
 </ol>
 </li>
+<div id="deck-builder-setup-rule-6">
 <li><div class="advanced-box">
 <strong>IMPORTANT NOTE:</strong>
 <ul>
@@ -198,13 +205,13 @@ loading="lazy"
 </ul>
 </div>
 <ol>
-<p><strong>OBLIVION EXPANSION:</strong></p>
+<strong>OBLIVION EXPANSION:</strong>
 <ol>
-<li>Remove the <a href="#card:deck-builder-royal-knights-call-to-arms">Royal Knights - A Call to Arms</a> Revealing Trap Class Chaos Card.</li>
+<li>Choose whether or not to include the <a href="#card:deck-builder-royal-knights-call-to-arms">Royal Knights - A Call to Arms</a> Revealing Trap Class Chaos Card before initial Shuffling and Trade Deck Setup.</li>
 </ol>
-<p><strong>SINGULARITY EXPANSION:</strong></p>
+<strong>SINGULARITY EXPANSION:</strong>
 <ol>
-<li>Remove the <a href="#card:deck-builder-call-of-the-soloverse">Call of the Soloverse</a> Revealing Trap Class Chaos Card.
+<li>Choose whether or not to include the <a href="#card:deck-builder-call-of-the-soloverse">Call of the Soloverse</a> Revealing Trap Class Chaos Card before initial Shuffling and Trade Deck Setup.
 <div class="tip-box">
 <strong>TIP NOTES:</strong>
 <ul>
@@ -213,7 +220,7 @@ loading="lazy"
 </div>
 </li>
 </ol>
-<p><strong>BIO-HAZARD EXPANSION:</strong></p>
+<strong>BIO-HAZARD EXPANSION:</strong>
 <ol>
 <li>Remove both <a href="#card:deck-builder-poison">Poison</a> Trap Class Chaos Cards from the Core Game, as they have been re-released with a new design in this Expansion Pack.</li>
 </ol>
@@ -393,8 +400,12 @@ loading="lazy"
 <div class="rules-box">
 <h4>VICTORY CONDITIONS</h4>
 <div class="rules-box">
-<ol>
+<div id="deck-builder-victory-conditions-rule-1">
+<ol start="1>>
 <li>Obtaining either the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> [depending on Your choice at the Start of the Game] Wins You the Game!</li>
+</ol>
+<div id="deck-builder-victory-conditions-rule-2">
+<ol start="2">
 <li>Special Victory Conditions.
 <ul>
 <li>Some Expansions have Special Victory Conditions that exceed the normal means of Winning. For example:
@@ -406,6 +417,9 @@ loading="lazy"
 <li>In any of these situations, doing so automatically, and instantly, Wins You the game!</li>
 </ul>
 </li>
+</ol>
+<div id="deck-builder-victory-conditions-rule-3">
+<ol start="3">
 <li>The game ends Without a Clear Winner.
 <ol type="a">
 <li>The game ends Without a Clear Winner [such as all Tiered Trade Rows run out of Gainable Cards]. In any situation without a clear Winner:
@@ -423,6 +437,191 @@ loading="lazy"
 <div class="return-link-wrapper">
 <a href="#deck-builder-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
 </div>
+</div>
+</div>
+</div>
+
+<!-- IMPORTANT NOTES SECTION -->
+<div id="deck-builder-important-notes">
+<div class="rules-box">
+<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
+<div class="rules-box">
+<div id="deck-builder-important-notes-01">
+<ol>
+<li><strong>Never Re-Shuffle the Discards into the Deck as this has the potential for the game to not end.</strong>
+<ul>
+<li>If the Deck runs out of Drawable Cards, the Game Ends and everyone loses! [e.g.: (01-A) Soloverse (Crazy 8's) (Game Rulebook): Victory Conditions: Rule 5].
+<div class="tip-box">
+<strong>TIP:</strong>
+<ul>
+<li>“The <a href="#card:deck-builder-recycle">Recycle</a> Setup Card from the Core Extension can give you options here.”</li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+<div id="deck-builder-important-notes-02">
+<li>There are no <a href="#glossary:deal">Deal Effects</a>.</li>
+</ul>
+</li>
+</div>
+<div id="deck-builder-important-notes-03">
+<li><strong>In some cases, Card Effects can Override and/or Delay others.</strong>
+<ul>
+<li>When this happens, the last Card Always takes Priority.
+<div class="example-box">
+<strong>EXAMPLES:</strong>
+<ul>
+<li>If the <a href="#card:deck-builder-stun">Stun</a> Chaos Card is in play and <a href="#card:deck-builder-vaccine">Vaccine</a> is played, the <a href="#card:deck-builder-stun">Stun</a> Chaos Card cannot Deactivate [and Stun its target’s Turn] until <a href="#card:deck-builder-vaccine">Vaccine</a> has finished.</li>
+<li>If the <a href="#card:deck-builder-vaccine">Vaccine</a> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Thier Next Turn</a>, the <a href="#card:deck-builder-vaccine">Vaccine</a> Chaos Card cannot Deactivate [allowing Chaos Cards to be played/activated again] due to its User not having a <a href="#glossary:playable-turn">Playable Turn</a> that round.</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div id="deck-builder-important-notes-04">
+<li><strong>Playable Turn Notes:</strong>
+<ul>
+<li>A <a href="#glossary:playable-turn">Playable Turn</a> describes a Turn that the Player can freely choose for themselves what Card to play.</li>
+<li>A <a href="#glossary:playable-turn">Playable Turn</a> does not describe a Turn where a Player is facing Card Effects.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>Such as having their Turn Skipped or needing to <a href="#glossary:counter">Counter</a> a Card Effect.</li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+</div>
+<div id="deck-builder-important-notes-05">
+<li><strong>Turn Order x Discard Timing:</strong>
+<ul>
+<li>It is important to follow the Turn Order when such events like Group Discarding occurs.</li>
+</ul>
+</div>
+<div id="deck-builder-important-notes-06">
+<li><strong>Trap Class Chaos Card Notes:</strong>
+<ul>
+<li>All Trap Class Chaos Cards are Dual-Sided and therefore appear face-up in the Deck when Shuffled.</li>
+<li>When revealed, <a href="#deck-builder-glossary-scrapping">Scrap</a> it.</li>
+<li>If any are revealed while <a href="#glossary:deal">Dealing</a> [including during the initial Flip to form the Trade Rows], return them randomly to the Deck.</li>
+<li>All Trap Class Chaos Cards cannot be <a href="#glossary:counter">Countered</a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
+</ul>
+</li>
+</div>
+<div id="deck-builder-important-notes-07">
+<li><strong>Multiple Trap Class Chaos Card Activations:</strong>
+<ul>
+<li>If multiple Trap Class Chaos Cards are triggered, place the latest Trap Class Chaos Card on top of the previous and complete its Effects first.</li>
+<li>Place each Trap Class Chaos Card in a separate “used pile” as their Effects are Finalised before returning to the previous Trap Class Chaos Card.</li>
+<li>Then <a href="#deck-builder-glossary-scrapping">Scrap</a> all Trap Class Chaos Cards once all Effects have been Finalised.</li>
+</ul>
+</li>
+</div>
+<div id="deck-builder-important-notes-08">
+<li><strong>Some Cards have Secondary Effect Icons:</strong>
+<ul>
+<li>Their details will list these Effects First, in Order of Priority and Second, in the Order they Happen.</li>
+</ul>
+</li>
+</div>
+<div id="deck-builder-important-notes-09">
+<li><strong>Counter Class Chaos Card Levels:</strong>
+<ul>
+<li>Each Counter Class Chaos Card will have its own Level [e.g.: Lv1, Lv3, etc]. </li>
+<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
+<div class="example-box">
+<strong>EXAMPLES:</strong>
+<ul>
+<li>Compare <a href="#card:deck-builder-nou">NOU</a> [a Lv2 Counter Class Chaos Card from the Core Game] and <a href="#card:deck-builder-not-me">NOT ME</a> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
+<li><a href="#card:deck-builder-not-me">NOT ME</a> [Lv3] can Counter Itself &amp; <a href="#card:deck-builder-nou">NOU</a> [Lv2].</li>
+<li>Whereas <a href="#card:deck-builder-nou">NOU</a> [Lv2] can Counter Itself but cannot Counter <a href="#card:deck-builder-not-me">NOT ME</a> [Lv3].</li>
+</ul>
+</div>
+<div class="advanced-box">
+<strong>IMPORTANT:</strong>
+<ul>
+<li>Keep in mind that there are Specifically <a href="#glossary:counter">Countered</a> situations that contradict this Important Note.
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li><a href="#card:deck-builder-anti-fun">Anti-Fun</a> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <a href="#card:deck-builder-nou">NOU</a> can Counter <a href="#card:deck-builder-anti-fun">Anti-Fun</a> if played as your last Card.</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+</div>
+</ol>
+<div class="return-link-wrapper">
+<a href="#deck-builder-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
+</div>
+</div>
+</div>
+
+<!-- TURN OVERVIEW DEFINITIONS SECTION -->
+<div id="deck-builder-turn-overview-definitions">
+<div class="rules-box">
+<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
+<div class="rules-box">
+<div class="tip-box">
+[“These Turn Overview Definitions will almost never be needed, but in instances where disputes arise, they will come in Handy”].
+</div>
+<div class="rules-box">
+<h3 class="rulebook-subheading">OPENING PHASE:</h3>
+<strong>Definition:</strong>
+<ul>
+<li>After the previous Player’s End Phase, but before your Turn actually starts.</li>
+</ul>
+<strong>Required For:</strong>
+<ol>
+<li>Carry Over Effects:
+<ul>
+<li>Some Card Effects Carry Over between Player's Turns and Activate during the Opening Phase of the next Player’s Turn [“As in you face them before your Turn actually starts”].</li>
+</ul>
+</li>
+<li>Activate Before Starting Your Turn:
+<ul>
+<li>Certain Chaos Cards activate in the Opening Phase if they state: Activate before you start a <a href="#glossary:playable-turn">Playable Turn</a>. Your turn’s Main Phase only starts after such Chaos Cards’ Effects are activated.</li>
+</ul>
+</li>
+</div>
+<div class="rules-box">
+<h3 class="rulebook-subheading">MAIN PHASE:</h3>
+<strong>Definition:</strong>
+<ul>
+<li>Basically, your actual Turn; the Card or Cards you play.</li>
+</ul>
+</div>
+<div class="rules-box">
+<h3 class="rulebook-subheading">END PHASE:</h3>
+<strong>Definition:</strong>
+<ul>
+<li>The last step in your Turn; it sits between your Main Phase and the next Player’s Opening Phase.</li>
+</ul>
+<strong>Required For:</strong>
+<ol>
+<li>Clean Up>: You will have to <a href="#glossary:deck-builder-discard">Discard</a> all Cards Played and any left in Your Hand.</li>
+<li>Victory Conditions: Victory Conditions are checked during this Phase.</li>
+<li>Chaos Card Activation: “Most Cards do not use this, but one does come to mind.”
+<div class="example-box">
+<strong>EXAMPLE:</strong>
+<ul>
+<li>That example is the Counter Class Chaos Card: <a href="#card:deck-builder-anti-fun">Anti-Fun</a>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to Return the Winning Chaos Draw Card, completing your Turn’s End Phase.</li>
+</ul>
+</div>
+</li>
+<li>Carry Over Effects: Many Effects are forwarded onto the next Player’s Opening Phase [see: Opening Phase above].</li>
+</li>Such Carry Over Effects cause the Next Player to not have a <a href="#glossary:playable-turn">Playable Turn</a>
+</ol>
+</div>
+</div>
+<div class="return-link-wrapper">
+<a href="#deck-builder-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
 </div>
 </div>
 </div>

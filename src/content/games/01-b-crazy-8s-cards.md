@@ -6705,7 +6705,7 @@ type: "cards"
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Extension</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Offensive Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self & Specific Targeting [<a href="#glossary:emulated">Emulated</a>]</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
@@ -8812,7 +8812,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-satinger.webp">
+<img src="/assets/images/cards/09-bio-hazard-expansion-trap-01-stinger.webp">
 </div>
 </div>
 <div class="rules-box">
