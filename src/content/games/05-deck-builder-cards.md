@@ -2224,7 +2224,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/10-patient-zero-expansion-trap-01-acid-st.webp">
+<img src="/assets/images/cards/10-patient-zero-expansion-trap-04-acid-st.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -2237,7 +2237,7 @@ type: "cards"
 <div class="rules-box">
 <ol type="1">
 <li>Target any Player at the Table.</li>
-<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 1 Card from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
+<li>The Targeted Player must <a href="#glossary:deck-builder-discard">Discard</a> 4 Cards from the Top of Their <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>.</li>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
@@ -2784,7 +2784,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-core-booster-pack-black-hole.webp">
+<img src="/assets/images/cards/01-core-extension-black-hole.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -3355,7 +3355,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-03-elegant-generosity.webp">
+<img src="/assets/images/cards/00-core-game-elegant-generosity.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -3443,7 +3443,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/12-containment-expansion-trap-elixir.webp">
+<img src="/assets/images/cards/12-containment-expansion-elixir.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -3691,7 +3691,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/06-oblivion-expansion-kings-knight.webp">
+<img src="/assets/images/cards/06-oblivion-expansion-counter-lv4-kings-knight.webp">
 </div>
 </div>
 <div class="discards-box">
@@ -4341,7 +4341,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/02-core-booster-pack-project-insight.webp">
+<img src="/assets/images/cards/01-core-extension-project-insight.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -4378,7 +4378,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-01.webp">
+<img src="/assets/images/cards/00-core-game-pure-chaos.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -4410,7 +4410,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-02-reverse.webp">
+<img src="/assets/images/cards/00-core-game-pure-chaos-reverse.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -4464,7 +4464,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-03-skip.webp">
+<img src="/assets/images/cards/00-core-game-pure-chaos-skip.webp">
 </div>
 </div>
 <div class="rules-box">
@@ -4530,7 +4530,7 @@ type: "cards"
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/00-core-game-chaos-04-pure-chaos-04-shuffle-hands.webp">
+<img src="/assets/images/cards/00-core-game-pure-chaos-shuffle-hands.webp">
 </div>
 </div>
 <div class="rules-box">
