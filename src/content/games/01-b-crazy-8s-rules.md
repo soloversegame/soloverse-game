@@ -568,6 +568,7 @@ The more Players you have the longer the game takes, but the more points you’l
 </div>
 </div>
 </div>
+</div>
 
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="crazy-8s-turn-overview-definitions">

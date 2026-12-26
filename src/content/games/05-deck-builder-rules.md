@@ -242,7 +242,7 @@ loading="lazy"
 <strong>IMPORTANT NOTES:</strong>
 <ul>
 <li>Never Play Your Cards to Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, only ever in front of You.</li>
-<li>There will be times that You can <a href="#glossary:deck-builder-scrap">Scrap</a> from Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, or even need to Shuffle Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> to re-form Your Deck, breaking the State of Play of waiting to Re-Draw Your Cards.</li>
+<li>There will be times that You can <a href="#glossary:deck-builder-scrap">Scrap</a> from Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a>, or even need to Shuffle Your <a href="#glossary:deck-builder-personal-discards">Personal Discards</a> to re-form Your <a href="#glossary:deck-builder-personal-deck">Personal Deck</a>, breaking the State of Play of waiting to <a href="#glossary:deck-builder-draw">Re-Draw</a> Your Cards.</li>
 </ul>
 </div>
 <ol type="a">
@@ -401,9 +401,10 @@ loading="lazy"
 <h4>VICTORY CONDITIONS</h4>
 <div class="rules-box">
 <div id="deck-builder-victory-conditions-rule-1">
-<ol start="1>>
+<ol start="1">
 <li>Obtaining either the <a href="#card:deck-builder-chaos-draw-5-any">Random Chaos Draw +5</a> or the <a href="#card:deck-builder-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> [depending on Your choice at the Start of the Game] Wins You the Game!</li>
 </ol>
+</div>
 <div id="deck-builder-victory-conditions-rule-2">
 <ol start="2">
 <li>Special Victory Conditions.
@@ -418,6 +419,7 @@ loading="lazy"
 </ul>
 </li>
 </ol>
+</div>
 <div id="deck-builder-victory-conditions-rule-3">
 <ol start="3">
 <li>The game ends Without a Clear Winner.
@@ -434,6 +436,7 @@ loading="lazy"
 </ol>
 </li>
 </ol>
+</div>
 <div class="return-link-wrapper">
 <a href="#deck-builder-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
 </div>
@@ -562,6 +565,7 @@ loading="lazy"
 </div>
 </div>
 </div>
+</div>
 
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="deck-builder-turn-overview-definitions">
@@ -605,7 +609,7 @@ loading="lazy"
 </ul>
 <strong>Required For:</strong>
 <ol>
-<li>Clean Up>: You will have to <a href="#glossary:deck-builder-discard">Discard</a> all Cards Played and any left in Your Hand.</li>
+<li>Clean Up: You will have to <a href="#glossary:deck-builder-discard">Discard</a> all Cards Played and any left in Your Hand.</li>
 <li>Victory Conditions: Victory Conditions are checked during this Phase.</li>
 <li>Chaos Card Activation: “Most Cards do not use this, but one does come to mind.”
 <div class="example-box">
