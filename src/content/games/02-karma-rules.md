@@ -230,8 +230,8 @@ loading="lazy"
 <li>But Always Start Play with the Lowest Valued Coloured Number that Player Possesses.</li>
 </ul>
 </div>
-<div class="note-box">
-<strong>NOTES:</strong>
+<div class="advanced-box">
+<strong>IMPORTANT NOTES:</strong>
 <ul>
 <li>Colours no longer have any impact on the game.</li>
 </ul>
