@@ -23,7 +23,7 @@ export const glossary: Record<string, GlossaryEntry> = {
   },
   "playable-turn": {
     title: "Playable Turn",
-    definition: "Start Your Turn while NOT facing Card Effects, allowing You to chose any Card You want to Play."
+    definition: "Start Your Turn while not facing Card Effects, allowing You to chose any Card You want to Play."
   },
   "miss-their-turn": {
     title: "Miss Their Turn",
@@ -62,7 +62,7 @@ export const glossary: Record<string, GlossaryEntry> = {
   },
   "respond-in-kind": {
     title: "Respond in Kind",
-    definition: 'The action of placing a Playable Card that allows You to <a href="#glossary:stackable">Stack</a> an Effect onto another Player or <a href="#glossary:counter">Counter</a> that Effect back at the previous Player. Responding in Kind is NOT considered a Playable Turn.'
+    definition: 'The action of placing a Playable Card that allows You to <a href="#glossary:stackable">Stack</a> an Effect onto another Player or <a href="#glossary:counter">Counter</a> that Effect back at the previous Player. Responding in Kind is not considered a Playable Turn.'
   },
   "counter": {
     title: "Counter",
@@ -168,5 +168,21 @@ export const glossary: Record<string, GlossaryEntry> = {
   "deck-builder-table-card": {
     title: "Table Cards in the Deck-Builder",
     definition: "These Cards are Played face-up in front of You when either Gained from the Trade Rows or Drawn from the Deck. They will stay there until Activated or Discard by another Card Effect.",
+  },
+  "karma-burn-the-discards": {
+    title: "Burn the Discards",
+    definition: "Remove the entire Discards from the Game, creating the Burn Deck.",
+  },
+  "karma-reset-the-discards": {
+    title: "Reset the Discards",
+    definition: "Allows the next Player to Play any Numbered Valued Card They wish, no matter how Low [or High…]. But does not Remove/Burn the Discards from the Game.",
+  },
+  "karma-face-up-table-cards": {
+    title: "Face Up Table Cards",
+    definition: "You must Discard Your Hand Cards to start Discarding Your face-up Table Cards. When You do, Each face-up Table Card must be Playable & Finalisable. If not, Pick Up the entire Discards.",
+  },
+  "karma-face-down-table-cards": {
+    title: "Face Down Table Cards",
+    definition: "You must Discard Your Hand Cards and Your face-up Table Cards to start Discarding Your face-down Table Cards. When You do, Each face-down Table Card must be Playable & Finalisable. If not, Pick Up the entire Discards.",
   }
 };

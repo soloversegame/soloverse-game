@@ -419,7 +419,7 @@ loading="lazy"
 <li><strong>Counter Class Chaos Card Levels:</strong>
 <ul>
 <li>Each Counter Class Chaos Card will have its own Level [e.g.: Lv1, Lv3, etc]. </li>
-<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
+<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, if the Responding Counter Class Chaos Card is the Same Level or Higher.
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>

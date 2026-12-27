@@ -24,6 +24,7 @@ const gamesList = [
     cardsId: "01-a-crazy-8s-tutorial-cards",
     soloId: null,
     variationId: null,
+    teamId: null,
   },
   {
     id: "01-b-crazy-8s",
@@ -38,6 +39,7 @@ const gamesList = [
     cardsId: "01-b-crazy-8s-cards",
     soloId: "01-b-crazy-8s-solo-mode-rules",
     variationId: "01-b-crazy-8s-variations-rulebook",
+    teamId: "00-e-team-gameplay-rules",
   },
   {
     id: "01-c-crazy-8s-utter-chaos",
@@ -52,6 +54,7 @@ const gamesList = [
     cardsId: "01-c-crazy-8s-utter-chaos-cards",
     soloId: null,
     variationId: "01-c-crazy-8s-variations-rulebook",
+    teamId: null,
   },
   {
     id: "02-karma",
@@ -66,6 +69,7 @@ const gamesList = [
     cardsId: "02-karma-cards",
     soloId: "02-karma-solo-mode-rules",
     variationId: "02-karma-variations-rulebook",
+    teamId: "00-e-team-gameplay-rules",
   },
   {
     id: "03-cheat",
@@ -80,6 +84,7 @@ const gamesList = [
     cardsId: "03-cheat-cards",
     soloId: null,
     variationId: "03-cheat-variations-rulebook",
+    teamId: null,
   },
   {
     id: "04-battle-solitaire",
@@ -94,6 +99,7 @@ const gamesList = [
     cardsId: "04-battle-solitaire-cards",
     soloId: "04-battle-solitaire-solo-mode-rules",
     variationId: "04-battle-solitaire-variations-rulebook",
+    teamId: null,
   },
   {
     id: "05-deck-builder",
@@ -108,6 +114,7 @@ const gamesList = [
     cardsId: "05-deck-builder-cards",
     soloId: null,
     variationId: null,
+    teamId: null,
   },
   {
     id: "06-nominations",
@@ -122,6 +129,7 @@ const gamesList = [
     cardsId: "06-nominations-cards",
     soloId: null,
     variationId: "06-nominations-variations-rulebook",
+    teamId: null,
   },
   {
     id: "00-b-full-game-contents",
@@ -136,6 +144,7 @@ const gamesList = [
     cardsId: null,
     soloId: null,
     variationId: null,
+    teamId: null,
   },
   {
     id: "00-c-recommended-divider-setup",
@@ -150,6 +159,7 @@ const gamesList = [
     cardsId: null,
     soloId: null,
     variationId: null,
+    teamId: null,
   },
   {
     id: "00-e-patch-notes",
@@ -164,6 +174,7 @@ const gamesList = [
     cardsId: null,
     soloId: null,
     variationId: null,
+    teamId: null,
   },
   {
     id: "00-f-contact-us",
@@ -178,6 +189,7 @@ const gamesList = [
     cardsId: null,
     soloId: null,
     variationId: null,
+    teamId: null,
   }
 ];
 
@@ -205,12 +217,14 @@ const renderedGames = await Promise.all(
     
     // 2. NEW: Safe Global Collection Document Lookups
     const variationMatch = game.variationId ? allGameFiles.find((f) => f.id === game.variationId) : null;
+    const teamMatch = game.teamId ? allGameFiles.find((f) => f.id === game.teamId) : null;
 
     // 3. Render Channels
     const rulesRender = rulesMatch ? await render(rulesMatch) : null;
     const cardsRender = cardsMatch ? await render(cardsMatch) : null;
     const soloRender = soloMatch ? await render(soloMatch) : null;
     const variationRender = variationMatch ? await render(variationMatch) : null;
+    const teamRender = teamMatch ? await render(teamMatch) : null;
 
     return {
       ...game,
@@ -219,6 +233,7 @@ const renderedGames = await Promise.all(
       SoloComponent: soloRender ? soloRender.Content : null,
       // 4. Binds the new markdown HTML components to your page layout output loop
       VariationComponent: variationRender ? variationRender.Content : null,
+      TeamComponent: teamRender ? teamRender.Content : null,
     };
   })
 );
@@ -230,6 +245,7 @@ const finalizedGames = renderedGames.map((game) => {
     game.CardsComponent,
     game.SoloComponent,
     game.VariationComponent,
+    game.TeamComponent,
   ].filter(Boolean).length;
 
   const isSingleColumnDefault = componentCount <= 1;
@@ -240,6 +256,7 @@ const finalizedGames = renderedGames.map((game) => {
     else if (game.CardsComponent) initialLayout = "cards-only";
     else if (game.SoloComponent) initialLayout = "solo-only";
     else if (game.VariationComponent) initialLayout = "variation-only";
+    else if (game.TeamComponent) initialLayout = "team-only";
   }
 
   return {
@@ -396,72 +413,62 @@ const finalizedGames = renderedGames.map((game) => {
             const Cards = game.CardsComponent;
             const Solo = game.SoloComponent;
             const Variation = game.VariationComponent;
+            const Team = game.TeamComponent;
 
-            // Check metadata rules directly to see if Solo features are supported for this game card
+            // Check metadata rules directly to see if Solo, Variation, or Team features are supported for this game card
             const hasSoloCapability = game.soloId !== null;
             const hasVariationCapability = game.variationId !== null;
+            const hasTeamCapability = game.teamId !== null;
 
             return (
                 <div 
                     id={`vault-${game.id}`} 
                     class={`game-panel ${index === 0 ? '' : 'hidden'}`} 
-                    data-active-layout={game.initialLayout}
+                    data-game-id={game.id}
+                    data-main-slot={game.defaultMain}
+                    data-side-slot={game.defaultSide}
                 >
-                   <div class="panel-accent-header" style={`border-left: 6px solid ${game.boxColor}; background: #16171e; padding: 15px; border-radius: 4px; margin-bottom: 20px;`}>
+                    <div class="panel-accent-header" style={`border-left: 6px solid ${game.boxColor}; background: #16171e; padding: 15px; border-radius: 4px; margin-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;`}>
                         <h2 style="margin: 0; color: #fff;">{game.title} - Operational Database</h2>
-                    
+    
                         {!game.isSingleColumnDefault && (
-                            <div style="position: relative;" class="layout-menu-container">
-                                <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
-                                    📋 View Options
-                                </button>
-
-                                {/* Stylized Dropdown Container matching your native rules layout cleanly */}
-                                <div class="layout-dropdown rules-popup-box hidden">
-                                    <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
-                                        Select Layout Matrix
+                            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                                {/* MAIN VIEW SELECTOR */}
+                                <div style="position: relative;" class="layout-menu-container">
+                                    <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
+                                        📖 Main View
+                                    </button>
+                                    <div class="layout-dropdown rules-popup-box hidden">
+                                        <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
+                                            Select Main Panel
+                                        </div>
+                                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                                            {Rules && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="rules">📜 Game Rulebook</button>}
+                                            {Cards && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="cards">🃏 Card Definitions</button>}
+                                            {hasSoloCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="solo">🕹️ Solo Mode</button>}
+                                            {hasVariationCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="variation">🃏 Variations</button>}
+                                            {hasTeamCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="team">🤝 Team Rules</button>}
+                                        </div>
                                     </div>
-                                    <div style="display: flex; flex-direction: column; gap: 8px;">
-                                        {Rules && Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-cards">
-                                                Standard: Game + Cards
-                                            </button>
-                                        )}
-                                        {hasSoloCapability && Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="solo-cards">
-                                                Solo Mode + Cards
-                                            </button>
-                                        )}
-                                        {Rules && hasSoloCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-solo">
-                                                Game + Solo Mode
-                                            </button>
-                                        )}
-                                        {Rules && hasVariationCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-variation">
-                                                Game + Game Variation Rules
-                                            </button>
-                                        )}
-                                        {Rules && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-only">
-                                                Only Game Rules
-                                            </button>
-                                        )}
-                                        {Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="cards-only">
-                                                Only Card Definitions
-                                            </button>
-                                        )}
-                                        {hasSoloCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="solo-only">
-                                                Only Solo Mode
-                                            </button>
-                                        )}
-                                        {hasVariationCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="variation-only">
-                                                Only Variation Rules
-                                            </button>
-                                        )}
+                                </div>
+
+                                {/* SIDE VIEW SELECTOR */}
+                                <div style="position: relative;" class="layout-menu-container">
+                                    <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
+                                        📑 Side View
+                                    </button>
+                                    <div class="layout-dropdown rules-popup-box hidden">
+                                        <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
+                                            Select Side Panel
+                                        </div>
+                                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                                            <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="none">❌ None (Single View)</button>
+                                            {Rules && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="rules">📜 Game Rulebook</button>}
+                                            {Cards && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="cards">🃏 Card Definitions</button>}
+                                            {hasSoloCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="solo">🕹️ Solo Mode</button>}
+                                            {hasVariationCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="variation">🃏 Variations</button>}
+                                            {hasTeamCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="team">🤝 Team Rules</button>}
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -502,6 +509,15 @@ const finalizedGames = renderedGames.map((game) => {
                                 <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>🃏 Game Variations</h3>
                                 <div class="text-layer">
                                     {Variation ? <Variation /> : <p style="color: #a4a6b5; font-style: italic;">Parsing variation data rule tracks...</p>}
+                                </div>
+                            </section>
+                        )}
+
+                        {hasTeamCapability && (
+                            <section class="content-block view-slot-team" data-doc-id={game.teamId}>
+                                <h3 style={`color: ${game.boxColor}; border-bottom: 1px solid #2a2d3d; padding-bottom: 10px;`}>🤝 Team Gameplay Rules</h3>
+                                <div class="text-layer">
+                                    {Team ? <Team /> : <p style="color: #a4a6b5; font-style: italic;">Parsing team gameplay rule tracks...</p>}
                                 </div>
                             </section>
                         )}
@@ -814,6 +830,73 @@ const finalizedGames = renderedGames.map((game) => {
                 }
             });
         }
+
+        // ==========================================
+        // 7. SPLIT VIEW MEMORY ENGINE (PER GAME PANEL)
+        // ==========================================
+
+        const STORAGE_KEY = "soloverse_split_views";
+        const savedViews = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+        function applyPanelSlots(panel, mainSlot, sideSlot) {
+            // Prevent duplicate pane selection (if user picks the same slot for both, close side view)
+            if (mainSlot === sideSlot) sideSlot = "none";
+
+            panel.setAttribute("data-main-slot", mainSlot);
+            panel.setAttribute("data-side-slot", sideSlot);
+
+            // Highlight active buttons in both dropdowns
+            panel.querySelectorAll(".slot-opt-btn").forEach((btn) => {
+                const pane = btn.getAttribute("data-target-pane");
+                const slot = btn.getAttribute("data-slot");
+                const isActive = (pane === "main" && slot === mainSlot) || (pane === "side" && slot === sideSlot);
+                btn.classList.toggle("active-opt", isActive);
+            });
+        }
+
+        // 1. Restore saved views per game on page load
+        document.querySelectorAll(".game-panel").forEach((panel) => {
+            const gameId = panel.getAttribute("data-game-id");
+            const defaultMain = panel.getAttribute("data-main-slot") || "rules";
+            const defaultSide = panel.getAttribute("data-side-slot") || "cards";
+            const saved = savedViews[gameId];
+
+            applyPanelSlots(
+                panel,
+                saved?.main || defaultMain,
+                saved?.side || defaultSide
+            );
+        });
+
+        // 2. Handle Main / Side dropdown clicks and save per game
+        document.querySelectorAll(".slot-opt-btn").forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                const panel = btn.closest(".game-panel");
+                const gameId = panel.getAttribute("data-game-id");
+                const targetPane = btn.getAttribute("data-target-pane");
+                const chosenSlot = btn.getAttribute("data-slot");
+
+                let mainSlot = panel.getAttribute("data-main-slot");
+                let sideSlot = panel.getAttribute("data-side-slot");
+
+                if (targetPane === "main") mainSlot = chosenSlot;
+                if (targetPane === "side") sideSlot = chosenSlot;
+
+                applyPanelSlots(panel, mainSlot, sideSlot);
+
+                // Save to localStorage for this specific game
+                savedViews[gameId] = {
+                    main: panel.getAttribute("data-main-slot"),
+                    side: panel.getAttribute("data-side-slot"),
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(savedViews));
+
+                // Close dropdown menu
+                btn.closest(".layout-dropdown")?.classList.add("hidden");
+            });
+        });
+
     </script>
 
 </body>

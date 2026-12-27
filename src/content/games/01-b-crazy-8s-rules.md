@@ -1,6 +1,6 @@
 ---
-gameId: "01-soloverse-crazy-8s"
-title: "01-A Soloverse Crazy 8s Game Rules"
+gameId: "01-b-soloverse-crazy-8s"
+title: "01-B Soloverse Crazy 8s Game Rules"
 type: "rules"
 ---
 
@@ -235,7 +235,7 @@ loading="lazy"
 <div class="rules-box">
 <h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
 <div class="rules-box">
-<div id="victory-conditions-01">
+<div id="crazy-8s-victory-conditions-01">
 <ol>
 <li>While placing your second last Card, choose whether to indicate that you have one Card left to the group or not by stating “Solo!”
 <ul>
@@ -245,17 +245,17 @@ loading="lazy"
 </li>
 </ol>
 </div>
-<div id="victory-conditions-02">
+<div id="crazy-8s-victory-conditions-02">
 <ol start="2">
 <li>Possessing no Cards at the end of your Turn.
 <ul>
 <li>If at the end of your Turn you still have no Cards, the game ends and you win!</li>
-<li>Points can be scored if desired [see: <a href="#crazy-8s-scoring">Scoring</a>], and play can restart if desired.</li>
+<li>Points can be scored if desired [see: <a href="#card:crazy-8s-scoring">Scoring</a>], and play can restart if desired.</li>
 </ul>
 </li>
 </ol>
 </div>
-<div id="victory-conditions-03">
+<div id="crazy-8s-victory-conditions-03">
 <ol start="3">
 <li>If the last Card played in a round has a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a>, continue play until someone is forced to <a href="#glossary:draw">Draw</a> Cards.
 <ul>
@@ -271,14 +271,19 @@ loading="lazy"
 </ul>
 </li>
 </ol>
-</div><div id="victory-conditions-04">
+</div>
+<div id="crazy-8s-victory-conditions-04">
 <ol start="4">
 <li>The game ends Without a Clear Winner.
 <ol type="a">
+<li>As stated in <a href="#crazy-8s-important-notes-01">Important Game Notes: Rule 1</a>, the Deck could run out of Drawable Cards.</li>
+<li>The Doomsday Expansion Pack has the <a href="#card:crazy-8s-soloversal-destruction">Soloversal Destruction</a> Chaos Card that can cause Everyone to lose.</li>
 <li>In any situation without a clear Winner:
 <ul>
-<li>The Player with the least number of Cards Wins.</li>
-<li>If more than one Player has equal Cards to Win, They Draw.</li>
+<li>The Player with the least number of Cards Wins.<br>
+If Scoring, do so normally [but do not count your own Cards].</li>
+<li>If more than one Player has equal Cards to Win, They Draw.<br>
+If Scoring, count the other winning Player’s Cards as well [but not your own].</li>
 </ul>
 </li>
 </ol>
@@ -536,7 +541,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <li><strong>Counter Class Chaos Card Levels:</strong>
 <ul>
 <li>Each Counter Class Chaos Card will have its own Level [e.g.: Lv1, Lv3, etc]. </li>
-<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
+<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, if the Responding Counter Class Chaos Card is the Same Level or Higher.
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
