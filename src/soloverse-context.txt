@@ -6,6 +6,7 @@ import '../styles/global.css';
 import { getCollection, render } from 'astro:content';
 import GlossaryModal from '../components/GlossaryModal.astro';
 import RulebookSearch from '../components/RulebookSearch.astro';
+import { Smartphone, Download, BookOpen } from 'lucide-astro';
 
 // 1. Pull your markdown collection files natively
 const allGameFiles = await getCollection('games');
@@ -277,6 +278,10 @@ const finalizedGames = renderedGames.map((game) => {
     <title>Soloverse Rulebook Hub</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#0f1015" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 
     <!-- Pure, native PWA registration. No custom code download hooks to break on mobile webviews -->
     <script is:inline>
@@ -323,11 +328,11 @@ const finalizedGames = renderedGames.map((game) => {
 
     <div class="offline-sync-wrapper" style="display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 15px auto 25px auto;">
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-            <button id="manual-install-btn" class="theme-btn" style="border-color: #10b981; background: #16171e;">
-                📲 Install App
+            <button id="manual-install-btn" class="theme-btn" style="border-color: #10b981; background: #16171e; display: inline-flex; align-items: center; gap: 8px;">
+                <Smartphone size={17} /> Install App
             </button>
-            <button id="download-offline-btn" class="theme-btn" style="border-color: #3b82f6; background: #16171e;">
-                📥 Download All Offline Assets
+            <button id="download-offline-btn" class="theme-btn" style="border-color: #3b82f6; background: #16171e; display: inline-flex; align-items: center; gap: 8px;">
+                <Download size={17} /> Download All Offline Assets
             </button>
         </div>
         <span id="offline-sync-status" style="font-size: 0.82rem; color: #a4a6b5; min-height: 1.2em; text-align: center;"></span>
@@ -397,8 +402,9 @@ const finalizedGames = renderedGames.map((game) => {
                     </div>
                     
                     <div class="box-contents">
-                        <p style="margin: 0; padding: 10px; color: #ced4da; font-size: 0.9rem;">
-                            👉 Tap to open the live Rulebook and Card Database interface.
+                        <p style="margin: 0; padding: 10px; color: #ced4da; font-size: 0.9rem; display: flex; align-items: center; gap: 8px;">
+                            <BookOpen size={16} style="color: #60a5fa; flex-shrink: 0;" />
+                            <span>Tap to open the live Rulebook and Card Database interface.</span>
                         </p>
                     </div>
                 </button>
@@ -904,7 +910,7 @@ const finalizedGames = renderedGames.map((game) => {
 </body>
 </html>
 
-=== FILE: src/styles.css ===
+=== FILE: src/styles/global.css ===
 
 .hero-center {
   display: flex;
@@ -930,11 +936,19 @@ const finalizedGames = renderedGames.map((game) => {
 body {
   background-color: var(--bg-main);
   color: var(--text-primary);
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
   margin: 0;
   padding: 20px;
   max-width: 100vw;
   overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 .vault-container {
@@ -1986,592 +2000,112 @@ header {
   }
 }
 
-=== FILE: src/games/[slug].astro ===
-
----
-import '../../styles/global.css';
-import { getCollection, render } from 'astro:content';
-
-export async function getStaticPaths() {
-  const games = await getCollection('games');
-  return games.map((game) => ({
-    params: { slug: game.id },
-    props: { game },
-  }));
+/* 1. Apply Orbitron to main titles, split-panel headers & major rulebook sections (##) */
+h1,
+h2,
+h3,
+h4,
+.game-title,
+.blueprint-title,
+.section-divider {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 0.04em;
 }
 
-const { game } = Astro.props;
-const { Content } = await render(game);
----
-
-<!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{game.data.title}</title>
-  </head>
-  <body>
-    <div class="vault-container">
-      <div class="game-panel">
-        <div class="content-block">
-          <article class="text-layer">
-            <Content />
-          </article>
-        </div>
-      </div>
-    </div>
-  </body>
-</html>
-
-=== FILE: src/layouts/layout.astro ===
-
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
-
-=== FILE: src/components/GlossaryModal ===
-
----
-// src/components/GlossaryModal.astro
----
-
-<dialog id="glossary-modal" class="glossary-dialog">
-  <div class="modal-header">
-    <div class="modal-title-group">
-      <button id="modal-back" aria-label="Go back" style="display: none;">←</button>
-      <h3 id="modal-title"></h3>
-    </div>
-    <button id="close-modal" aria-label="Close">✕</button>
-  </div>
-  <p id="modal-definition"></p>
-  <ul id="modal-subtypes" class="subtype-list"></ul>
-  <p id="modal-example" class="modal-example"></p>
-  <div id="modal-card-body" class="text-layer"></div>
-</dialog>
-
-<script>
-  import { glossary } from "../data/glossary";
-
-  type HistoryItem =
-    | { type: "glossary"; key: string }
-    | { type: "section"; key: string; label?: string }
-    | { type: "multi-card"; keys: string[]; label?: string }
-    | { type: "full-doc"; docId: string; label?: string };
-
-  let popupHistory: HistoryItem[] = [];
-  let currentItem: HistoryItem | null = null;
-
-  function styleRulebookLinks() {
-    document
-      .querySelectorAll('a[href^="#glossary:"], a[href^="#card:"], a[href^="#cards:"], a[href^="/games/"]')
-      .forEach((link) => {
-        if (
-          !link.classList.contains("matrix-link") &&
-          !link.classList.contains("return-link") &&
-          !link.classList.contains("hub-link-button")
-        ) {
-          link.classList.add("glossary-term");
-        }
-      });
-  }
-
-  function extractTargetContent(targetEl: HTMLElement, keepFirstHeading = false): { title: string; content: HTMLElement } {
-    const wrapper = document.createElement("div");
-
-    if (/^H[1-6]$/.test(targetEl.tagName)) {
-      const headingLevel = parseInt(targetEl.tagName[1], 10);
-      const title = targetEl.textContent?.trim() || "Rule Reference";
-      let sibling = targetEl.nextElementSibling;
-
-      while (sibling) {
-        if (/^H[1-6]$/.test(sibling.tagName) && parseInt(sibling.tagName[1], 10) <= headingLevel) {
-          break;
-        }
-        if (!sibling.classList.contains("return-link-wrapper")) {
-          wrapper.appendChild(sibling.cloneNode(true));
-        }
-        sibling = sibling.nextElementSibling;
-      }
-      return { title, content: wrapper };
-    }
-
-    const clone = targetEl.cloneNode(true) as HTMLElement;
-    clone.removeAttribute("id");
-
-    const heading = clone.querySelector("h2, h3, h4");
-    const title = heading?.textContent?.trim() || "Rule Reference";
-    if (heading && !keepFirstHeading) {
-      heading.remove();
-    }
-
-    clone.querySelectorAll(".return-link-wrapper").forEach((el) => el.remove());
-    wrapper.appendChild(clone);
-
-    return { title, content: wrapper };
-  }
-
-  function extractFullDocContent(docSection: HTMLElement): { title: string; content: HTMLElement } {
-    const wrapper = document.createElement("div");
-    const panelHeading =
-      docSection
-        .closest(".game-panel")
-        ?.querySelector(".panel-accent-header h2")
-        ?.textContent?.replace(" - Operational Database", "")
-        .trim() || "Rulebook";
-
-    const textLayer = docSection.querySelector(".text-layer");
-    if (textLayer) {
-      const clone = textLayer.cloneNode(true) as HTMLElement;
-      clone.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
-      clone.querySelectorAll(".hub-link-button, .return-link-wrapper").forEach((el) => {
-        const parentNav = el.closest("nav");
-        if (parentNav && parentNav.children.length === 1) {
-          parentNav.remove();
-        } else {
-          el.remove();
-        }
-      });
-      wrapper.appendChild(clone);
-    }
-
-    return { title: panelHeading, content: wrapper };
-  }
-
-  function openPopup(item: HistoryItem, isBackNavigation = false) {
-    const modal = document.getElementById("glossary-modal") as HTMLDialogElement | null;
-    const titleEl = document.getElementById("modal-title");
-    const defEl = document.getElementById("modal-definition");
-    const subtypesEl = document.getElementById("modal-subtypes");
-    const exampleEl = document.getElementById("modal-example");
-    const cardBodyEl = document.getElementById("modal-card-body");
-    const backBtn = document.getElementById("modal-back");
-
-    if (!modal || !titleEl || !defEl || !subtypesEl || !exampleEl || !cardBodyEl || !backBtn) return;
-
-    // 1. Validate before clearing existing modal content
-    if (item.type === "glossary" && !glossary[item.key]) {
-      console.warn(`Glossary term not found: "${item.key}"`);
-      return;
-    }
-    if (item.type === "section" && !document.getElementById(item.key)) {
-      console.warn(`Target section not found: "#${item.key}"`);
-      return;
-    }
-    if (item.type === "multi-card" && item.keys.length === 0) {
-      return;
-    }
-    if (item.type === "full-doc" && !document.querySelector(`[data-doc-id="${item.docId}"]`)) {
-      console.warn(`Target rulebook not found: "${item.docId}"`);
-      return;
-    }
-
-    // 2. Reset modal sections
-    defEl.style.display = "none";
-    subtypesEl.style.display = "none";
-    exampleEl.style.display = "none";
-    cardBodyEl.style.display = "none";
-    cardBodyEl.innerHTML = "";
-    
-    // 3. Render requested type
-    if (item.type === "glossary") {
-      const entry = glossary[item.key];
-      titleEl.textContent = entry.title;
-      defEl.style.display = "block";
-      defEl.innerHTML = entry.definition;
-
-      if (entry.subtypes && entry.subtypes.length > 0) {
-        subtypesEl.style.display = "block";
-        subtypesEl.innerHTML = entry.subtypes
-          .map((sub) => {
-            const nestedHtml = sub.nested
-              ? `<ul>${sub.nested.map((n) => `<li>${n}</li>`).join("")}</ul>`
-              : "";
-            const descHtml = sub.description ? `: ${sub.description}` : ":";
-            return `<li><strong>${sub.name}</strong>${descHtml}${nestedHtml}</li>`;
-          })
-          .join("");
-      }
-
-      if (entry.example) {
-        exampleEl.style.display = "block";
-        exampleEl.innerHTML = `<em>Example:</em> ${entry.example}`;
-      }
-    } else if (item.type === "section") {
-      const targetEl = document.getElementById(item.key)!;
-      const { title, content } = extractTargetContent(targetEl, false);
-      titleEl.textContent = item.label && title === "Rule Reference" ? item.label : title;
-      cardBodyEl.style.display = "block";
-      cardBodyEl.appendChild(content);
-    } else if (item.type === "multi-card") {
-      titleEl.textContent = item.label || "Card Group Reference";
-      cardBodyEl.style.display = "block";
-
-      item.keys.forEach((cardId) => {
-        const targetEl = document.getElementById(cardId);
-        if (!targetEl) {
-          console.warn(`Multi-card ID not found: "#${cardId}"`);
-          return;
-        }
-        const { content } = extractTargetContent(targetEl, true);
-        content.classList.add("multi-card-item");
-        cardBodyEl.appendChild(content);
-      });
-    } else if (item.type === "full-doc") {
-      const docSection = document.querySelector(`[data-doc-id="${item.docId}"]`) as HTMLElement;
-      const { title, content } = extractFullDocContent(docSection);
-      titleEl.textContent = item.label || title;
-      cardBodyEl.style.display = "block";
-      cardBodyEl.appendChild(content);
-    }
-
-    // 4. Track history
-    const isSameItem =
-      currentItem &&
-      currentItem.type === item.type &&
-      JSON.stringify(currentItem) === JSON.stringify(item);
-
-    if (!isBackNavigation && modal.open && currentItem && !isSameItem) {
-      popupHistory.push(currentItem);
-    } else if (!modal.open) {
-      popupHistory = [];
-    }
-
-    currentItem = item;
-    backBtn.style.display = popupHistory.length > 0 ? "inline-block" : "none";
-
-    styleRulebookLinks();
-
-    if (!modal.open) {
-      modal.showModal();
-    }
-    modal.scrollTop = 0;
-  }
-
-  styleRulebookLinks();
-  document.addEventListener("astro:page-load", styleRulebookLinks);
-
-  document.addEventListener("click", (e) => {
-    const target = e.target as HTMLElement;
-    const link = target.closest('a[href^="#"], a[href^="/games/"]') as HTMLAnchorElement | null;
-    if (!link) return;
-
-    if (
-      link.classList.contains("matrix-link") ||
-      link.classList.contains("return-link") ||
-      link.classList.contains("hub-link-button")
-    ) {
-      return;
-    }
-
-    const href = link.getAttribute("href") || "";
-
-    // 1. Glossary popup link (#glossary:term)
-    if (href.startsWith("#glossary:")) {
-      e.preventDefault();
-      openPopup({ type: "glossary", key: href.replace("#glossary:", "") });
-      return;
-    }
-
-    // 2. Multi-card cherry-picked popup link (#cards:id1,id2,id3)
-    if (href.startsWith("#cards:")) {
-      e.preventDefault();
-      const keys = href
-        .replace("#cards:", "")
-        .split(",")
-        .map((id) => id.trim())
-        .filter(Boolean);
-      openPopup({
-        type: "multi-card",
-        keys,
-        label: link.textContent?.trim() || "Card Reference",
-      });
-      return;
-    }
-
-    // 3. Cross-game referral link (/games/some-rulebook OR /games/some-rulebook#section-id)
-    if (href.startsWith("/games/")) {
-      const [pathPart, hashId] = href.split("#");
-      const docId = pathPart.replace(/^\/games\//, "").replace(/\/$/, "");
-
-      if (hashId && document.getElementById(hashId)) {
-        e.preventDefault();
-        openPopup({
-          type: "section",
-          key: hashId,
-          label: link.textContent?.trim() || "Rule Reference",
-        });
-        return;
-      }
-
-      if (docId && document.querySelector(`[data-doc-id="${docId}"]`)) {
-        e.preventDefault();
-        openPopup({
-          type: "full-doc",
-          docId,
-          label: link.textContent?.trim() || undefined,
-        });
-        return;
-      }
-      return;
-    }
-
-    // 4. Same-file card/rule popup link (#card:id OR #id)
-    const rawId = href.startsWith("#card:") ? href.replace("#card:", "") : href.replace("#", "");
-    const targetEl = rawId ? document.getElementById(rawId) : null;
-    if (targetEl && (href.startsWith("#card:") || targetEl.querySelector(".rules-box"))) {
-      e.preventDefault();
-      openPopup({
-        type: "section",
-        key: rawId,
-        label: link.textContent?.trim() || "Rule Reference",
-      });
-    }
-  });
-
-  const modal = document.getElementById("glossary-modal") as HTMLDialogElement | null;
-  const closeBtn = document.getElementById("close-modal");
-  const backBtn = document.getElementById("modal-back");
-
-  backBtn?.addEventListener("click", () => {
-    const previous = popupHistory.pop();
-    if (previous) openPopup(previous, true);
-  });
-
-  closeBtn?.addEventListener("click", () => modal?.close());
-  modal?.addEventListener("click", (e) => {
-    if (e.target === modal) modal.close();
-  });
-</script>
-
-=== FILE: src/components/RulebookSearch.astro ===
-
----
-// src/components/RulebookSearch.astro
----
-
-<div class="soloverse-search-wrapper">
-  <div class="search-controls-row">
-    <select class="soloverse-game-filter" aria-label="Filter by game">
-      <option value="all">All Games & Glossary</option>
-      <option value="glossary">Glossary Terms Only</option>
-    </select>
-
-    <div class="search-input-box">
-      <span class="search-icon">🔍</span>
-      <input
-        type="search"
-        class="soloverse-search-input"
-        placeholder="Search terms, cards, or rules..."
-        autocomplete="off"
-      />
-      <button class="soloverse-search-clear" aria-label="Clear search" style="display: none;">✕</button>
-    </div>
-  </div>
-
-  <div class="soloverse-search-results search-results-dropdown hidden"></div>
-</div>
-
-<script>
-  import { glossary } from "../data/glossary";
-
-  interface SearchItem {
-    type: "glossary" | "section";
-    gameId: string;
-    key: string;
-    title: string;
-    subtitle: string;
-    searchText: string;
-  }
-
-  function buildSearchData() {
-    const items: SearchItem[] = [];
-    const games: { id: string; name: string }[] = [];
-    const seenKeys = new Set<string>();
-
-    // 1. Index all Glossary terms from glossary.ts
-    for (const [key, entry] of Object.entries(glossary)) {
-      if (entry.searchable === false) continue; // Skip non-searchable help entries
-      const plainDef = entry.definition.replace(/<[^>]*>/g, " ");
-      const subText = entry.subtypes
-        ? entry.subtypes.map((s) => `${s.name} ${s.description} ${(s.nested || []).join(" ")}`).join(" ")
-        : "";
-
-      items.push({
-        type: "glossary",
-        gameId: "glossary",
-        key,
-        title: entry.title,
-        subtitle: "Glossary Term",
-        searchText: `${entry.title} ${plainDef} ${subText}`.toLowerCase(),
-      });
-    }
-
-    // 2. Index all rendered Cards & Rule sections from the DOM
-    document.querySelectorAll(".vault-panels-holder .game-panel").forEach((panel) => {
-      const panelId = panel.id;
-      const gameHeading = panel.querySelector(".panel-accent-header h2")?.textContent || "";
-      const gameName = gameHeading.replace(" - Operational Database", "").trim();
-
-      if (panelId && gameName) {
-        games.push({ id: panelId, name: gameName });
-      }
-
-      panel.querySelectorAll("[id]").forEach((el) => {
-        const id = el.id;
-        if (!id || id.startsWith("vault-") || id.endsWith("-contents") || el.hasAttribute("data-no-search") || seenKeys.has(id)) return;
-
-        const isCard = el.querySelector(".rules-box") !== null;
-        const isBox = /-(box)$/.test(el.className);
-        const isHeading = /^H[2-4]$/.test(el.tagName);
-
-        if (!isCard && !isBox && !isHeading) return;
-
-        const headingEl = isHeading ? el : el.querySelector("h2, h3, h4, strong");
-        const rawTitle = headingEl?.textContent?.replace(/:\s*$/, "").trim() || id;
-        const bodyText = el.textContent || "";
-
-        seenKeys.add(id);
-        items.push({
-          type: "section",
-          gameId: panelId,
-          key: id,
-          title: rawTitle,
-          subtitle: isCard ? `Card • ${gameName}` : `Rule • ${gameName}`,
-          searchText: `${rawTitle} ${gameName} ${bodyText}`.toLowerCase(),
-        });
-      });
-    });
-
-    return { items, games };
-  }
-
-  function initAllSearchBars() {
-    const { items: searchIndex, games } = buildSearchData();
-
-    document.querySelectorAll(".soloverse-search-wrapper").forEach((wrapper) => {
-      const input = wrapper.querySelector(".soloverse-search-input") as HTMLInputElement | null;
-      const filterSelect = wrapper.querySelector(".soloverse-game-filter") as HTMLSelectElement | null;
-      const clearBtn = wrapper.querySelector(".soloverse-search-clear") as HTMLButtonElement | null;
-      const resultsBox = wrapper.querySelector(".soloverse-search-results") as HTMLElement | null;
-
-      if (!input || !filterSelect || !clearBtn || !resultsBox) return;
-
-      // Populate dynamic game options for this search bar instance
-      filterSelect.querySelectorAll('option[data-dynamic="true"]').forEach((opt) => opt.remove());
-      games.forEach((g) => {
-        const opt = document.createElement("option");
-        opt.value = g.id;
-        opt.textContent = g.name;
-        opt.setAttribute("data-dynamic", "true");
-        filterSelect.appendChild(opt);
-      });
-
-      function runSearch() {
-        const query = input!.value.trim().toLowerCase();
-        const selectedGame = filterSelect!.value;
-        clearBtn!.style.display = query.length > 0 ? "block" : "none";
-
-        if (query.length < 2) {
-          resultsBox!.classList.add("hidden");
-          resultsBox!.innerHTML = "";
-          return;
-        }
-
-        const matches = searchIndex
-          .filter((item) => {
-            if (selectedGame === "glossary" && item.gameId !== "glossary") return false;
-            if (selectedGame !== "all" && selectedGame !== "glossary") {
-              if (item.gameId !== selectedGame && item.gameId !== "glossary") return false;
-            }
-            return item.searchText.includes(query);
-          })
-          .sort((a, b) => {
-            const aTitle = a.title.toLowerCase().includes(query) ? 0 : 1;
-            const bTitle = b.title.toLowerCase().includes(query) ? 0 : 1;
-            return aTitle - bTitle;
-          })
-          .slice(0, 15);
-
-        if (matches.length === 0) {
-          resultsBox!.innerHTML = `<div class="search-empty">No matching rules, cards, or glossary terms found.</div>`;
-        } else {
-          resultsBox!.innerHTML = matches
-            .map(
-              (m) => `
-              <button type="button" class="search-result-item" data-type="${m.type}" data-key="${m.key}" data-title="${m.title.replace(/"/g, "&quot;")}">
-                <span class="search-result-title">${m.title}</span>
-                <span class="search-result-badge ${m.type}">${m.subtitle}</span>
-              </button>
-            `
-            )
-            .join("");
-        }
-
-        resultsBox!.classList.remove("hidden");
-      }
-
-      input.addEventListener("input", runSearch);
-      filterSelect.addEventListener("change", runSearch);
-
-      clearBtn.addEventListener("click", () => {
-        input.value = "";
-        clearBtn.style.display = "none";
-        resultsBox.classList.add("hidden");
-        resultsBox.innerHTML = "";
-        input.focus();
-      });
-
-      resultsBox.addEventListener("click", (e) => {
-        const target = e.target as HTMLElement;
-        const btn = target.closest(".search-result-item") as HTMLButtonElement | null;
-        if (!btn) return;
-
-        const type = btn.getAttribute("data-type");
-        const key = btn.getAttribute("data-key");
-        const title = btn.getAttribute("data-title") || "";
-        if (!type || !key) return;
-
-        const tempLink = document.createElement("a");
-        tempLink.href = type === "glossary" ? `#glossary:${key}` : `#card:${key}`;
-        tempLink.textContent = title;
-        tempLink.style.display = "none";
-        document.body.appendChild(tempLink);
-        tempLink.click();
-        tempLink.remove();
-
-        resultsBox.classList.add("hidden");
-      });
-
-      document.addEventListener("click", (e) => {
-        const target = e.target as HTMLElement;
-        if (!wrapper.contains(target)) {
-          resultsBox.classList.add("hidden");
-        }
-      });
-    });
-  }
-
-  initAllSearchBars();
-  document.addEventListener("astro:page-load", initAllSearchBars);
-</script>
+/* 2. Keep h3 subheadings (###) INSIDE your Markdown rulebooks in the clean body font */
+.text-layer h3 {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: normal;
+}
+
+/* Subtle Glass Depth & Card Top Edge */
+.game-card {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.rules-popup-box,
+.search-results-dropdown,
+.glossary-dialog {
+  background: rgba(22, 23, 30, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ==========================================================================
+   SUBTLE DEPTH, GLASSMORPHISM & INTERACTIVE POLISH
+   ========================================================================== */
+
+/* 1. Override inline border: none on .game-card and add hover lift */
+.game-card {
+  border-top: 1px solid rgba(255, 255, 255, 0.22) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
+
+.game-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55) !important;
+  border-top-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* 2. Frosted glass blur on floating popups, search results & modals */
+.rules-popup-box,
+.search-results-dropdown,
+.glossary-dialog {
+  background: rgba(22, 23, 30, 0.82) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* 3. Clean tactile hover lift on action buttons */
+.theme-btn {
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.theme-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Prevent horizontal scrollbars inside split-screen columns while keeping side-by-side cards */
+.split-view.flex-layout-engine .content-block {
+  overflow-x: hidden !important;
+}
+
+.text-layer h2,
+.game-panel h2,
+.game-panel h3,
+.text-layer h4 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  max-width: 100%;
+  line-height: 1.25;
+}
+
+.text-layer h2 {
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+}
+
+/* Keep card image + rules box side-by-side inside split panes */
+.text-layer .card-top-section,
+.game-panel .card-top-section {
+  flex-wrap: nowrap !important;
+  align-items: flex-start !important;
+}
+
+.text-layer .card-top-section > .rules-box,
+.game-panel .card-top-section > .rules-box {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+}
+
+/* Slightly compact card title inside narrow side-by-side boxes so it fits cleanly */
+.text-layer .card-top-section h4,
+.game-panel .card-top-section h4 {
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+}
