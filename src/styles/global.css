@@ -515,6 +515,30 @@ header {
   justify-content: flex-end !important;
 }
 
+/* Auto-size split-view dropdown menus to fit their text cleanly */
+.layout-dropdown {
+  width: max-content !important;
+  min-width: 175px !important;
+  max-width: calc(100vw - 32px) !important;
+}
+
+.layout-dropdown .slot-opt-btn {
+  white-space: nowrap;
+}
+
+/* Keep split-view dropdown menus inside the viewport on narrow portrait phones */
+@media (max-width: 600px) {
+  .layout-menu-container:first-child .layout-dropdown {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  .layout-menu-container:last-child .layout-dropdown {
+    left: auto !important;
+    right: 0 !important;
+  }
+}
+
 .rules-popup-box {
   position: absolute;
   right: 0 !important;
