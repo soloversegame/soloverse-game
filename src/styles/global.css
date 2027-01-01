@@ -526,17 +526,15 @@ header {
   white-space: nowrap;
 }
 
-/* Keep split-view dropdown menus inside the viewport on narrow portrait phones */
-@media (max-width: 600px) {
-  .layout-menu-container:first-child .layout-dropdown {
-    right: auto !important;
-    left: 0 !important;
-  }
+/* Open Main View rightward (left-aligned) and Side View leftward (right-aligned) on all screens */
+.layout-menu-container:first-child .layout-dropdown {
+  right: auto !important;
+  left: 0 !important;
+}
 
-  .layout-menu-container:last-child .layout-dropdown {
-    left: auto !important;
-    right: 0 !important;
-  }
+.layout-menu-container:last-child .layout-dropdown {
+  left: auto !important;
+  right: 0 !important;
 }
 
 .rules-popup-box {
