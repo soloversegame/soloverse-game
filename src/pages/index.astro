@@ -263,7 +263,9 @@ const finalizedGames = renderedGames.map((game) => {
   return {
     ...game,
     isSingleColumnDefault,
-    initialLayout
+    initialLayout,
+    defaultMain: (game as any).defaultMain ?? "rules",
+    defaultSide: (game as any).defaultSide ?? (isSingleColumnDefault ? "none" : "cards"),
   };
 });
 ---
