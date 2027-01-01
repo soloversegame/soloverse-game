@@ -57,7 +57,7 @@ type: "rules"
 <!-- OBJECT -->
 <div id="karma-object">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">OBJECT</span></h4>
+<h2><span style="color: #3b82f6;">OBJECT</span></h2>
 <div class="rules-box">
 <ul>
 <li>This game follows and enhances Karma’s style of “Card Shedding” Play, meaning Players have to get rid of their Cards and the Game continues until the last Player is left – who is the only Loser.</li>
@@ -73,7 +73,7 @@ type: "rules"
 <!-- SETUP -->
 <div id="karma-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SETUP</span></h4>
+<h2><span style="color: #3b82f6;">SETUP</span></h2>
 <div class="rules-box">
 <ol>
 <li>Then choose which Optional Expansions will be used in the Game.
@@ -118,7 +118,7 @@ loading="lazy"
 <!-- EXPANSION SETUP -->
 <div id="karma-expansion-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -201,7 +201,7 @@ loading="lazy"
 <!-- HOW TO PLAY -->
 <div id="karma-how-to-play">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">HOW TO PLAY</span></h4>
+<h2><span style="color: #3b82f6;">HOW TO PLAY</span></h2>
 <div class="rules-box">
 <ol>
 <li>The Player with the Lowest Valued Card goes first by Playing it to the Discards in the middle.
@@ -285,7 +285,7 @@ loading="lazy"
 <!-- GOING OUT -->
 <div id="karma-going-out">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">GOING OUT</span></h4>
+<h2><span style="color: #3b82f6;">GOING OUT</span></h2>
 <div class="rules-box">
 <ol>
 <li>Once a Player has cleared Their Hand Cards, They must now work on Their face-up <a href="#glossary:karma-table-cards">Table Cards</a>.
@@ -313,7 +313,7 @@ loading="lazy"
 <!-- FINISHING THE GAME -->
 <div id="karma-finishing-the-game">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">FINISHING THE GAME</span></h4>
+<h2><span style="color: #3b82f6;">FINISHING THE GAME</span></h2>
 <div class="rules-box">
 <ol>
 <li>Play continues until only one Player has Cards remaining, who is declared the Loser!
@@ -339,7 +339,7 @@ loading="lazy"
 <!-- VICTORY CONDITIONS -->
 <div id="karma-victory-conditions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
+<h2><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h2>
 <div class="rules-box">
 <div id="karma-victory-conditions-01">
 <ol>
@@ -410,7 +410,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- SCORING - WINNING THE GAME -->
 <div id="karma-scoring-winning">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING – WINNING THE GAME</span></h4>
+<h2><span style="color: #3b82f6;">SCORING – WINNING THE GAME</span></h2>
 <div class="rules-box">
 <ul>
 <li>If You feel up to it, mix things up by tracking Your progress by accumulating Your score as rounds progress.
@@ -440,7 +440,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- IMPORTANT NOTES SECTION -->
 <div id="karma-important-notes">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
+<h2><span style="color: #3b82f6;">IMPORTANT NOTES</span></h2>
 <div class="rules-box">
 <div id="karma-important-notes-01">
 <ol>
@@ -594,7 +594,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="karma-turn-overview-definitions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
+<h2><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h2>
 <div class="rules-box">
 <div class="tip-box">
 [“These Turn Overview Definitions will almost never be needed, but in instances where disputes arise, they will come in Handy”].
@@ -678,7 +678,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- COMPATIBLE EXPANSIONS -->
 <div id="karma-compat-expansions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <ul>
 <li class="matrix-item-heading">
@@ -823,7 +823,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- GLOSSARY -->
 <div id="karma-glossary">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
+<h2><span style="color: #3b82f6;">GLOSSARY</span></h2>
 <div class="rules-box">
 <div id="karma-glossary-draw">
 <ol start="1">

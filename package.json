@@ -12,7 +12,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@vite-pwa/astro": "^1.2.0",
-    "astro": "^7.3.8"
+    "@vite-pwa/astro": "^2.0.5",
+    "astro": "^5.15.9",
+    "lucide-astro": "^0.556.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "sharp@0.34.5": true
   }
 }

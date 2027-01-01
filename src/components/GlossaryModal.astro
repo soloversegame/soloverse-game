@@ -1,14 +1,19 @@
 ---
 // src/components/GlossaryModal.astro
+import { ArrowLeft, X } from 'lucide-astro';
 ---
 
 <dialog id="glossary-modal" class="glossary-dialog">
   <div class="modal-header">
     <div class="modal-title-group">
-      <button id="modal-back" aria-label="Go back" style="display: none;">←</button>
+      <button id="modal-back" aria-label="Go back" style="display: none; align-items: center; justify-content: center;">
+        <ArrowLeft size={16} />
+      </button>
       <h3 id="modal-title"></h3>
     </div>
-    <button id="close-modal" aria-label="Close">✕</button>
+    <button id="close-modal" aria-label="Close" style="display: inline-flex; align-items: center; justify-content: center;">
+      <X size={18} />
+    </button>
   </div>
   <p id="modal-definition"></p>
   <ul id="modal-subtypes" class="subtype-list"></ul>

@@ -43,7 +43,7 @@ type: "rules"
 <!-- OBJECT -->
 <div id="tutorial-object">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">OBJECT</span></h4>
+<h2><span style="color: #3b82f6;">OBJECT</span></h2>
 <div class="rules-box">
 <ul>
 <li>This game follows the Crazy 8’s style of “Card Shedding” play [You might be reminded of other Hand Shedding Card Games].</li>
@@ -59,7 +59,7 @@ type: "rules"
 <!-- SETUP -->
 <div id="tutorial-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SETUP</span></h4>
+<h2><span style="color: #3b82f6;">SETUP</span></h2>
 <div class="rules-box">
 <ol>
 <li>For this Tutorial Game, please choose and separate any 4 Colours in the Game [let's assume You chose: Blue, Red, Yellow and Green]. Each Colour Set contains 26 Cards, including 2 Copies of each of the following:
@@ -191,7 +191,7 @@ loading="lazy"
 <!-- HOW TO PLAY -->
 <div id="tutorial-how-to-play">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">HOW TO PLAY</span></h4>
+<h2><span style="color: #3b82f6;">HOW TO PLAY</span></h2>
 <div class="rules-box">
 <ol>
 <li>Play starts clockwise from the Dealer.</li>
@@ -229,7 +229,7 @@ loading="lazy"
 <!-- VICTORY CONDITIONS -->
 <div id="tutorial-victory-conditions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
+<h2><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h2>
 <div class="rules-box">
 <div id="tutorial-victory-conditions-01">
 <ol>
@@ -292,7 +292,7 @@ loading="lazy"
 <!-- IMPORTANT NOTES SECTION -->
 <div id="tutorial-important-notes">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
+<h2><span style="color: #3b82f6;">IMPORTANT NOTES</span></h2>
 <div class="rules-box">
 <div id="tutorial-important-notes-01">
 <ol>
@@ -453,7 +453,7 @@ loading="lazy"
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="tutorial-turn-overview-definitions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
+<h2><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h2>
 <div class="rules-box">
 <div class="tip-box">
 <strong>TIP NOTES:</strong>
@@ -547,7 +547,7 @@ loading="lazy"
 <!-- GLOSSARY NOTES SECTION -->
 <div id="tutorial-glossary">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
+<h2><span style="color: #3b82f6;">GLOSSARY</span></h2>
 <div class="rules-box">
 <div id="tutorial-glossary-draw">
 <ol start="1">

@@ -1,5 +1,6 @@
 ---
 // src/components/RulebookSearch.astro
+import { Search, X } from 'lucide-astro';
 ---
 
 <div class="soloverse-search-wrapper">
@@ -10,14 +11,22 @@
     </select>
 
     <div class="search-input-box">
-      <span class="search-icon">🔍</span>
+      <span class="search-icon" style="display: inline-flex; align-items: center;">
+        <Search size={16} />
+      </span>
       <input
         type="search"
         class="soloverse-search-input"
         placeholder="Search terms, cards, or rules..."
         autocomplete="off"
       />
-      <button class="soloverse-search-clear" aria-label="Clear search" style="display: none;">✕</button>
+      <button
+        class="soloverse-search-clear"
+        aria-label="Clear search"
+        style="display: none; align-items: center; justify-content: center;"
+      >
+        <X size={15} />
+      </button>
     </div>
   </div>
 

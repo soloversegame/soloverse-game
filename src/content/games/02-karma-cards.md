@@ -12,18 +12,18 @@ type: "cards"
 <a href="/" class="hub-link-button">📂 Return to Rulebook Hub</a>
 </nav>
 
-<div id="crazy-8s-cards-contents"></div>
+<div id="karma-cards-contents"></div>
 <div class="matrix-toc-box">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - SETUP CARDS:</span></h2>
 <ul class="matrix-toc-sub-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-direction-of-play" class="matrix-link">DIRECTION OF PLAY</a>
+<a href="#karma-direction-of-play" class="matrix-link">DIRECTION OF PLAY</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-play-to-the-side-of-the-discards" class="matrix-link">PLAY TO THE SIDE OF THE DISCARDS</a>
+<a href="#karma-play-to-the-side-of-the-discards" class="matrix-link">PLAY TO THE SIDE OF THE DISCARDS</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-recycle" class="matrix-link">RECYCLE</a>
+<a href="#karma-recycle" class="matrix-link">RECYCLE</a>
 </li>
 </div>
 
@@ -31,13 +31,13 @@ type: "cards"
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - SIDE DECKS</span></h2>
 <ul class="matrix-toc-sub-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-architect" class="matrix-link">THE ARCHITECT OF THE SOLOVERSE</a>
+<a href="#karma-architect" class="matrix-link">THE ARCHITECT OF THE SOLOVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-ancient-stones" class="matrix-link">ANCIENT STONES</a>
+<a href="#karma-ancient-stones" class="matrix-link">ANCIENT STONES</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-deck" class="matrix-link">FIELD DECK</a>
+<a href="#karma-field-deck" class="matrix-link">FIELD DECK</a>
 </li>
 </div>
 
@@ -45,13 +45,16 @@ type: "cards"
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - NON-NUMBERED COLOURED ACTION CLASS:</span></h2>
 <ul class="matrix-toc-sub-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-draw-2" class="matrix-link">DRAW +2</a>
+<a href="#karma-0" class="matrix-link">0</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-reverse" class="matrix-link">REVERSE</a>
+<a href="#karma-draw-2" class="matrix-link">DRAW +2</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-skip" class="matrix-link">SKIP</a>
+<a href="#karma-reverse" class="matrix-link">REVERSE</a>
+</li>
+<li class="matrix-item-heading">
+<a href="#karma-skip" class="matrix-link">SKIP</a>
 </li>
 </div>
 
@@ -59,64 +62,64 @@ type: "cards"
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - CHAOS DRAW</span></h2>
 <ul class="matrix-toc-sub-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-2" class="matrix-link">CHAOS DRAW +2</a>
+<a href="#karma-chaos-draw-2" class="matrix-link">CHAOS DRAW +2</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-2-reverse" class="matrix-link">CHAOS DRAW +2 REVERSE</a>
+<a href="#karma-chaos-draw-2-reverse" class="matrix-link">CHAOS DRAW +2 REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-2-skip" class="matrix-link">CHAOS DRAW +2 SKIP</a>
+<a href="#karma-chaos-draw-2-skip" class="matrix-link">CHAOS DRAW +2 SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-2-specific-targeted" class="matrix-link">CHAOS DRAW +2 SPECIFIC TARGETED</a>
+<a href="#karma-chaos-draw-2-specific-targeted" class="matrix-link">CHAOS DRAW +2 SPECIFIC TARGETED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-3" class="matrix-link">CHAOS DRAW +3</a>
+<a href="#karma-chaos-draw-3" class="matrix-link">CHAOS DRAW +3</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-3-reverse" class="matrix-link">CHAOS DRAW +3 REVERSE</a>
+<a href="#karma-chaos-draw-3-reverse" class="matrix-link">CHAOS DRAW +3 REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-3-skip" class="matrix-link">CHAOS DRAW +3 SKIP</a>
+<a href="#karma-chaos-draw-3-skip" class="matrix-link">CHAOS DRAW +3 SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-3-specific-targeted" class="matrix-link">CHAOS DRAW +3 SPECIFIC TARGETED</a>
+<a href="#karma-chaos-draw-3-specific-targeted" class="matrix-link">CHAOS DRAW +3 SPECIFIC TARGETED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-4" class="matrix-link">CHAOS DRAW +4</a>
+<a href="#karma-chaos-draw-4" class="matrix-link">CHAOS DRAW +4</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-4-reverse" class="matrix-link">CHAOS DRAW +4 REVERSE</a>
+<a href="#karma-chaos-draw-4-reverse" class="matrix-link">CHAOS DRAW +4 REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-4-skip" class="matrix-link">CHAOS DRAW +4 SKIP</a>
+<a href="#karma-chaos-draw-4-skip" class="matrix-link">CHAOS DRAW +4 SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-4-specific-targeted" class="matrix-link">CHAOS DRAW +4 SPECIFIC TARGETED</a>
+<a href="#karma-chaos-draw-4-specific-targeted" class="matrix-link">CHAOS DRAW +4 SPECIFIC TARGETED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-5" class="matrix-link">CHAOS DRAW +5</a>
+<a href="#karma-chaos-draw-5" class="matrix-link">CHAOS DRAW +5</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-5-reverse" class="matrix-link">CHAOS DRAW +5 REVERSE</a>
+<a href="#karma-chaos-draw-5-reverse" class="matrix-link">CHAOS DRAW +5 REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-5-skip" class="matrix-link">CHAOS DRAW +5 SKIP</a>
+<a href="#karma-chaos-draw-5-skip" class="matrix-link">CHAOS DRAW +5 SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-5-specific-targeted" class="matrix-link">CHAOS DRAW +5 SPECIFIC TARGETED</a>
+<a href="#karma-chaos-draw-5-specific-targeted" class="matrix-link">CHAOS DRAW +5 SPECIFIC TARGETED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-10" class="matrix-link">CHAOS DRAW +10</a>
+<a href="#karma-chaos-draw-10" class="matrix-link">CHAOS DRAW +10</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-10-reverse" class="matrix-link">CHAOS DRAW +10 REVERSE</a>
+<a href="#karma-chaos-draw-10-reverse" class="matrix-link">CHAOS DRAW +10 REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-10-skip" class="matrix-link">CHAOS DRAW +10 SKIP</a>
+<a href="#karma-chaos-draw-10-skip" class="matrix-link">CHAOS DRAW +10 SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-chaos-draw-10-specific-targeted" class="matrix-link">CHAOS DRAW +10 SPECIFIC TARGETED</a>
+<a href="#karma-chaos-draw-10-specific-targeted" class="matrix-link">CHAOS DRAW +10 SPECIFIC TARGETED</a>
 </li>
 </div>
 
@@ -124,696 +127,696 @@ type: "cards"
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">CARD DEFINITIONS - A-Z:</span></h2>
 <ul class="matrix-toc-sub-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-a" class="matrix-link">A</a>
+<a href="#karma-a" class="matrix-link">A</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-b" class="matrix-link">B</a>
+<a href="#karma-b" class="matrix-link">B</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-c" class="matrix-link">C</a>
+<a href="#karma-c" class="matrix-link">C</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-d" class="matrix-link">D</a>
+<a href="#karma-d" class="matrix-link">D</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-e" class="matrix-link">E</a>
+<a href="#karma-e" class="matrix-link">E</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-f" class="matrix-link">F</a>
+<a href="#karma-f" class="matrix-link">F</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-g" class="matrix-link">G</a>
+<a href="#karma-g" class="matrix-link">G</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-i" class="matrix-link">I</a>
+<a href="#karma-i" class="matrix-link">I</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-j" class="matrix-link">J</a>
+<a href="#karma-j" class="matrix-link">J</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-k" class="matrix-link">K</a>
+<a href="#karma-k" class="matrix-link">K</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-l" class="matrix-link">L</a>
+<a href="#karma-l" class="matrix-link">L</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-m" class="matrix-link">M</a>
+<a href="#karma-m" class="matrix-link">M</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-n" class="matrix-link">N</a>
+<a href="#karma-n" class="matrix-link">N</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-o" class="matrix-link">O</a>
+<a href="#karma-o" class="matrix-link">O</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-p" class="matrix-link">P</a>
+<a href="#karma-p" class="matrix-link">P</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-q" class="matrix-link">Q</a>
+<a href="#karma-q" class="matrix-link">Q</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-r" class="matrix-link">R</a>
+<a href="#karma-r" class="matrix-link">R</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-s" class="matrix-link">S</a>
+<a href="#karma-s" class="matrix-link">S</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-t" class="matrix-link">T</a>
+<a href="#karma-t" class="matrix-link">T</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-u" class="matrix-link">U</a>
+<a href="#karma-u" class="matrix-link">U</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-v" class="matrix-link">V</a>
+<a href="#karma-v" class="matrix-link">V</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-w" class="matrix-link">W</a>
+<a href="#karma-w" class="matrix-link">W</a>
 </li>
 </ul>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX ARCHITECT-->
-<div id="crazy-8s-architect"></div>
+<div id="karma-architect"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents Architect">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: THE ARCHITECT OF THE SOLOVERSE</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-soloversal-blueprint" class="matrix-link"><span style="color: #0000ff;">THE SOLOVERSAL BLUEPRINT</span></a>
+<a href="#karma-the-soloversal-blueprint" class="matrix-link"><span style="color: #0000ff;">THE SOLOVERSAL BLUEPRINT</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-architectural-glitch" class="matrix-link"><span style="color: #8cfffb;">ARCHITECTURAL GLITCH</span></a>
+<a href="#karma-architectural-glitch" class="matrix-link"><span style="color: #8cfffb;">ARCHITECTURAL GLITCH</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-soloverse-loophole" class="matrix-link"><span style="color: #aded8f;">THE SOLOVERSE LOOPHOLE</span></a>
+<a href="#karma-the-soloverse-loophole" class="matrix-link"><span style="color: #aded8f;">THE SOLOVERSE LOOPHOLE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-architects-source-code" class="matrix-link"><span style="color: #0ed145;">THE ARCHITECT'S SOURCE CODE</span></a>
+<a href="#karma-the-architects-source-code" class="matrix-link"><span style="color: #0ed145;">THE ARCHITECT'S SOURCE CODE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-architects-protocol" class="matrix-link"><span style="color: #fff200;">THE ARCHITECT'S PROTOCOL</span></a>
+<a href="#karma-the-architects-protocol" class="matrix-link"><span style="color: #fff200;">THE ARCHITECT'S PROTOCOL</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloversal-engine-overdrive" class="matrix-link"><span style="color: #ff7f27;">SOLOVERSAL ENGINE OVERDRIVE</span></a>
+<a href="#karma-soloversal-engine-overdrive" class="matrix-link"><span style="color: #ff7f27;">SOLOVERSAL ENGINE OVERDRIVE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-defragmented-reality" class="matrix-link"><span style="color: #b97a56;">DEFRAGMENTED REALITY</span></a>
+<a href="#karma-defragmented-reality" class="matrix-link"><span style="color: #b97a56;">DEFRAGMENTED REALITY</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-architects-quarantine" class="matrix-link"><span style="color: #84471a;">THE ARCHITECT'S QUARANTINE</span></a>
+<a href="#karma-the-architects-quarantine" class="matrix-link"><span style="color: #84471a;">THE ARCHITECT'S QUARANTINE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-architects-deletion" class="matrix-link"><span style="color: #e63946;">THE ARCHITECT'S DELETION</span></a>
+<a href="#karma-the-architects-deletion" class="matrix-link"><span style="color: #e63946;">THE ARCHITECT'S DELETION</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-unstable-soloversal-paradox" class="matrix-link"><span style="color: #ffaec8;">UNSTABLE SOLOVERSAL PARADOX</span></a>
+<a href="#karma-unstable-soloversal-paradox" class="matrix-link"><span style="color: #ffaec8;">UNSTABLE SOLOVERSAL PARADOX</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-the-architects-mirage" class="matrix-link"><span style="color: #b497ef;">THE ARCHITECT'S MIRAGE</span></a>
+<a href="#karma-the-architects-mirage" class="matrix-link"><span style="color: #b497ef;">THE ARCHITECT'S MIRAGE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloversal-singularity" class="matrix-link"><span style="color: #9d00ff;">SOLOVERSAL SINGULARITY</span></a>
+<a href="#karma-soloversal-singularity" class="matrix-link"><span style="color: #9d00ff;">SOLOVERSAL SINGULARITY</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-system-absolute-zero" class="matrix-link"><span style="color: #b2b2b2;">SYSTEM ABSOLUTE ZERO<span></a>
+<a href="#karma-system-absolute-zero" class="matrix-link"><span style="color: #b2b2b2;">SYSTEM ABSOLUTE ZERO<span></a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX ANCIENT STONES-->
-<div id="crazy-8s-ancient-stones"></div>
+<div id="karma-ancient-stones"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents Ancient Stones">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: ANCIENT STONES</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-repetition-stone" class="matrix-link"><span style="color: #0000ff;">REPETITION STONE</span></a>
+<a href="#karma-repetition-stone" class="matrix-link"><span style="color: #0000ff;">REPETITION STONE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-teleportation-stone" class="matrix-link"><span style="color: #0ed145;">TELEPORTATION STONE</span></a>
+<a href="#karma-teleportation-stone" class="matrix-link"><span style="color: #0ed145;">TELEPORTATION STONE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-illumination-stone" class="matrix-link"><span style="color: #fff200;">ILLUMINATION STONE</span></a>
+<a href="#karma-illumination-stone" class="matrix-link"><span style="color: #fff200;">ILLUMINATION STONE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-unrestriction-stone" class="matrix-link"><span style="color: #ff7f27;">UNRESTRICTION STONE</span></a>
+<a href="#karma-unrestriction-stone" class="matrix-link"><span style="color: #ff7f27;">UNRESTRICTION STONE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-substitution-stone" class="matrix-link"><span style="color: #e63946;">SUBSTITUTION STONE</span></a>
+<a href="#karma-substitution-stone" class="matrix-link"><span style="color: #e63946;">SUBSTITUTION STONE</span></a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-duplication-stone" class="matrix-link"><span style="color: #9d00ff;">DUPLICATION STONE</span></a>
+<a href="#karma-duplication-stone" class="matrix-link"><span style="color: #9d00ff;">DUPLICATION STONE</span></a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX FIELD DECK-->
-<div id="crazy-8s-field-deck"></div>
+<div id="karma-field-deck"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents Field Deck">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: FIELD DECK</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-addition" class="matrix-link">FIELD OF ADDITION</a>
+<a href="#karma-field-of-addition" class="matrix-link">FIELD OF ADDITION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-deception" class="matrix-link">FIELD OF DECEPTION</a>
+<a href="#karma-field-of-deception" class="matrix-link">FIELD OF DECEPTION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-escalation" class="matrix-link">FIELD OF ESCALATION</a>
+<a href="#karma-field-of-escalation" class="matrix-link">FIELD OF ESCALATION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-normalisation" class="matrix-link">FIELD OF NORMALISATION</a>
+<a href="#karma-field-of-normalisation" class="matrix-link">FIELD OF NORMALISATION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-reduction" class="matrix-link">FIELD OF REDUCTION</a>
+<a href="#karma-field-of-reduction" class="matrix-link">FIELD OF REDUCTION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-replication" class="matrix-link">FIELD OF REPLICATION</a>
+<a href="#karma-field-of-replication" class="matrix-link">FIELD OF REPLICATION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-subtraction" class="matrix-link">FIELD OF SUBTRACTION</a>
+<a href="#karma-field-of-subtraction" class="matrix-link">FIELD OF SUBTRACTION</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-of-succession" class="matrix-link">FIELD OF SUCCESSION</a>
+<a href="#karma-field-of-succession" class="matrix-link">FIELD OF SUCCESSION</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX A -->
-<div id="crazy-8s-a"></div>
+<div id="karma-a"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents A">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: A</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-acid" class="matrix-link">ACID +4 [TRAP CLASS]</a>
+<a href="#karma-acid" class="matrix-link">ACID +4 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-acid-st" class="matrix-link">ACID +4 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-acid-st" class="matrix-link">ACID +4 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-ancient-inversion" class="matrix-link">ANCIENT INVERSION [TRAP CLASS]</a>
+<a href="#karma-ancient-inversion" class="matrix-link">ANCIENT INVERSION [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-ancient-war" class="matrix-link">ANCIENT WAR [INSTANT TRAP CLASS]</a>
+<a href="#karma-ancient-war" class="matrix-link">ANCIENT WAR [INSTANT TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-anti-fun" class="matrix-link">ANTI-FUN [COUNTER CLASS LV1]</a>
+<a href="#karma-anti-fun" class="matrix-link">ANTI-FUN [COUNTER CLASS LV1]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-yellow" class="matrix-link">ANTIBIOTIC YELLOW</a>
+<a href="#karma-antibiotic-yellow" class="matrix-link">ANTIBIOTIC YELLOW</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-red" class="matrix-link">ANTIBIOTIC RED</a>
+<a href="#karma-antibiotic-red" class="matrix-link">ANTIBIOTIC RED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-purple" class="matrix-link">ANTIBIOTIC PURPLE</a>
+<a href="#karma-antibiotic-purple" class="matrix-link">ANTIBIOTIC PURPLE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-orange" class="matrix-link">ANTIBIOTIC ORANGE</a>
+<a href="#karma-antibiotic-orange" class="matrix-link">ANTIBIOTIC ORANGE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-blue" class="matrix-link">ANTIBIOTIC GREEN</a>
+<a href="#karma-antibiotic-blue" class="matrix-link">ANTIBIOTIC GREEN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibiotic-blue" class="matrix-link">ANTIBIOTIC BLUE</a>
+<a href="#karma-antibiotic-blue" class="matrix-link">ANTIBIOTIC BLUE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-yellow" class="matrix-link">ANTIBODY YELLOW</a>
+<a href="#karma-antibody-yellow" class="matrix-link">ANTIBODY YELLOW</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-red" class="matrix-link">ANTIBODY RED</a>
+<a href="#karma-antibody-red" class="matrix-link">ANTIBODY RED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-purple" class="matrix-link">ANTIBODY PURPLE</a>
+<a href="#karma-antibody-purple" class="matrix-link">ANTIBODY PURPLE</a>
 </li>
 <li class="matrix-item-heading">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-orange" class="matrix-link">ANTIBODY ORANGE</a>
+<a href="#karma-antibody-orange" class="matrix-link">ANTIBODY ORANGE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-green" class="matrix-link">ANTIBODY GREEN</a>
+<a href="#karma-antibody-green" class="matrix-link">ANTIBODY GREEN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-antibody-blue" class="matrix-link">ANTIBODY BLUE</a>
+<a href="#karma-antibody-blue" class="matrix-link">ANTIBODY BLUE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-assassin" class="matrix-link">ASSASSIN [INSTANT TRAP CLASS]</a>
+<a href="#karma-assassin" class="matrix-link">ASSASSIN [INSTANT TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX B -->
-<div id="crazy-8s-b"></div>
+<div id="karma-b"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents B">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: B</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-badge-collector" class="matrix-link">BADGE COLLECTOR</a>
+<a href="#karma-badge-collector" class="matrix-link">BADGE COLLECTOR</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-black-hole" class="matrix-link">BLACK HOLE</a>
+<a href="#karma-black-hole" class="matrix-link">BLACK HOLE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-black-knight" class="matrix-link">BLACK KNIGHT [ROYAL KNIGHT CLASS]</a>
+<a href="#karma-black-knight" class="matrix-link">BLACK KNIGHT [ROYAL KNIGHT CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-bodyguard" class="matrix-link">BODYGUARD [COUNTER CLASS LV1]</a>
+<a href="#karma-bodyguard" class="matrix-link">BODYGUARD [COUNTER CLASS LV1]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX C -->
-<div id="crazy-8s-c"></div>
+<div id="karma-c"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents C">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: C</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-call-of-the-soloverse" class="matrix-link">CALL OF THE SOLOVERSE [TRAP CLASS]</a>
+<a href="#karma-call-of-the-soloverse" class="matrix-link">CALL OF THE SOLOVERSE [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-clone" class="matrix-link">CLONE</a>
+<a href="#karma-clone" class="matrix-link">CLONE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-contagion" class="matrix-link">CONTAGION +5 +2 [TRAP CLASS]</a>
+<a href="#karma-contagion" class="matrix-link">CONTAGION +5 +2 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-crisis" class="matrix-link">CRISIS [CRISIS CLASS]</a>
+<a href="#karma-crisis" class="matrix-link">CRISIS [CRISIS CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-cyclone" class="matrix-link">CYCLONE</a>
+<a href="#karma-cyclone" class="matrix-link">CYCLONE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-cure" class="matrix-link">CURE [COUNTER CLASS LV1]</a>
+<a href="#karma-cure" class="matrix-link">CURE [COUNTER CLASS LV1]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX D -->
-<div id="crazy-8s-d"></div>
+<div id="karma-d"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents D">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: D</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-acid" class="matrix-link">DISCARD ACID [TRAP CLASS]</a>
+<a href="#karma-discard-acid" class="matrix-link">DISCARD ACID [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-amethyst" class="matrix-link">DISCARD AMETHYST [TRAP CLASS]</a>
+<a href="#karma-discard-amethyst" class="matrix-link">DISCARD AMETHYST [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-colour" class="matrix-link">DISCARD COLOUR</a>
+<a href="#karma-discard-colour" class="matrix-link">DISCARD COLOUR</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-chaos-cards" class="matrix-link">DISCARD CHAOS CARDS</a>
+<a href="#karma-discard-chaos-cards" class="matrix-link">DISCARD CHAOS CARDS</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-diamond" class="matrix-link">DISCARD DIAMOND [TRAP CLASS]</a>
+<a href="#karma-discard-diamond" class="matrix-link">DISCARD DIAMOND [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-emerald" class="matrix-link">DISCARD EMERALD [TRAP CLASS]</a>
+<a href="#karma-discard-emerald" class="matrix-link">DISCARD EMERALD [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-oak" class="matrix-link">DISCARD OAK [TRAP CLASS]</a>
+<a href="#karma-discard-oak" class="matrix-link">DISCARD OAK [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-poison" class="matrix-link">DISCARD POISON [TRAP CLASS]</a>
+<a href="#karma-discard-poison" class="matrix-link">DISCARD POISON [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-redwood" class="matrix-link">DISCARD REDWOOD [TRAP CLASS]</a>
+<a href="#karma-discard-redwood" class="matrix-link">DISCARD REDWOOD [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-rose" class="matrix-link">DISCARD ROSE [TRAP CLASS]</a>
+<a href="#karma-discard-rose" class="matrix-link">DISCARD ROSE [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-plague" class="matrix-link">DISCARD PLAGUE [TRAP CLASS]</a>
+<a href="#karma-discard-plague" class="matrix-link">DISCARD PLAGUE [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-stinger" class="matrix-link">DISCARD STINGER [TRAP CLASS]</a>
+<a href="#karma-discard-stinger" class="matrix-link">DISCARD STINGER [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-stone" class="matrix-link">DISCARD STONE [TRAP CLASS]</a>
+<a href="#karma-discard-stone" class="matrix-link">DISCARD STONE [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-toxin" class="matrix-link">DISCARD TOXIN [TRAP CLASS]</a>
+<a href="#karma-discard-toxin" class="matrix-link">DISCARD TOXIN [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-discard-venom" class="matrix-link">DISCARD VENOM [TRAP CLASS]</a>
+<a href="#karma-discard-venom" class="matrix-link">DISCARD VENOM [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-double-edged" class="matrix-link">DOUBLE EDGED</a>
+<a href="#karma-double-edged" class="matrix-link">DOUBLE EDGED</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-double-under" class="matrix-link">DOUBLE UNDER</a>
+<a href="#karma-double-under" class="matrix-link">DOUBLE UNDER</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX E -->
-<div id="crazy-8s-e"></div>
+<div id="karma-e"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents E">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: E</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-elegant-generosity" class="matrix-link">ELEGANT GENEROUSITY</a>
+<a href="#karma-elegant-generosity" class="matrix-link">ELEGANT GENEROUSITY</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-eliminator" class="matrix-link">ELIMINATOR [TRAP CLASS]</a>
+<a href="#karma-eliminator" class="matrix-link">ELIMINATOR [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-elixir" class="matrix-link">ELIXIR [TRAP CLASS]</a>
+<a href="#karma-elixir" class="matrix-link">ELIXIR [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-epidemic" class="matrix-link">EPIDEMIC +3 [TRAP CLASS]</a>
+<a href="#karma-epidemic" class="matrix-link">EPIDEMIC +3 [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX F -->
-<div id="crazy-8s-f"></div>
+<div id="karma-f"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents F">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: F</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-field-transformation" class="matrix-link">FIELD TRANSFORMATION [TRAP CLASS]</a>
+<a href="#karma-field-transformation" class="matrix-link">FIELD TRANSFORMATION [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-foresight" class="matrix-link">FORESIGHT [TRAP CLASS]</a>
+<a href="#karma-foresight" class="matrix-link">FORESIGHT [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX G -->
-<div id="crazy-8s-g"></div>
+<div id="karma-g"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents G">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: G</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-genetic-manipulation" class="matrix-link">GENETIC MANIPULATION</a>
+<a href="#karma-genetic-manipulation" class="matrix-link">GENETIC MANIPULATION</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX J -->
-<div id="crazy-8s-j"></div>
+<div id="karma-j"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents J">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: J</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-jacks-knight" class="matrix-link">JACK'S KNIGHT [ROYAL KNIGHT CLASS]</a>
+<a href="#karma-jacks-knight" class="matrix-link">JACK'S KNIGHT [ROYAL KNIGHT CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX K -->
-<div id="crazy-8s-k"></div>
+<div id="karma-k"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents K">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: K</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-kings-knight" class="matrix-link">KING'S KNIGHT [ROYAL KNIGHT CLASS]</a>
+<a href="#karma-kings-knight" class="matrix-link">KING'S KNIGHT [ROYAL KNIGHT CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX M -->
-<div id="crazy-8s-m"></div>
+<div id="karma-m"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents M">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: M</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-mercy" class="matrix-link">MERCY [INSTANT TRAP CLASS]</a>
+<a href="#karma-mercy" class="matrix-link">MERCY [INSTANT TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX N -->
-<div id="crazy-8s-n"></div>
+<div id="karma-n"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents N">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: N</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-not-me" class="matrix-link">NOT ME [COUNTER CLASS LV3]</a>
+<a href="#karma-not-me" class="matrix-link">NOT ME [COUNTER CLASS LV3]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-nou" class="matrix-link">NOU [COUNTER CLASS LV2]</a>
+<a href="#karma-nou" class="matrix-link">NOU [COUNTER CLASS LV2]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX O -->
-<div id="crazy-8s-n"></div>
+<div id="karma-n"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents O">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: O</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-outbreak" class="matrix-link">OUTBREAK [TRAP CLASS]</a>
+<a href="#karma-outbreak" class="matrix-link">OUTBREAK [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX P -->
-<div id="crazy-8s-p"></div>
+<div id="karma-p"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents P">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: P</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-paradigm-shift" class="matrix-link">PARADIGM SHIFT</a>
+<a href="#karma-paradigm-shift" class="matrix-link">PARADIGM SHIFT</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-pathogen" class="matrix-link">PATHOGEN +2 [TRAP CLASS]</a>
+<a href="#karma-pathogen" class="matrix-link">PATHOGEN +2 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-plague" class="matrix-link">PLAGUE +0 +2 [TRAP CLASS]</a>
+<a href="#karma-plague" class="matrix-link">PLAGUE +0 +2 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-plague-st" class="matrix-link">PLAGUE +0 +2 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-plague-st" class="matrix-link">PLAGUE +0 +2 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-poison" class="matrix-link">POISON +3 [TRAP CLASS]</a>
+<a href="#karma-poison" class="matrix-link">POISON +3 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-poison-rerelease" class="matrix-link">POISON +3 [RERELEASE] [TRAP CLASS]</a>
+<a href="#karma-poison-rerelease" class="matrix-link">POISON +3 [RERELEASE] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-poison-st" class="matrix-link">POISON +3 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-poison-st" class="matrix-link">POISON +3 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-project-insight" class="matrix-link">PROJECT INSIGHT</a>
+<a href="#karma-project-insight" class="matrix-link">PROJECT INSIGHT</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-pure-chaos" class="matrix-link">PURE CHAOS</a>
+<a href="#karma-pure-chaos" class="matrix-link">PURE CHAOS</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-pure-chaos-skip" class="matrix-link">PURE CHAOS SKIP</a>
+<a href="#karma-pure-chaos-skip" class="matrix-link">PURE CHAOS SKIP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-pure-chaos-reverse" class="matrix-link">PURE CHAOS REVERSE</a>
+<a href="#karma-pure-chaos-reverse" class="matrix-link">PURE CHAOS REVERSE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-pure-chaos-shuffle-hands" class="matrix-link">PURE CHAOS SHUFFLE HANDS</a>
+<a href="#karma-pure-chaos-shuffle-hands" class="matrix-link">PURE CHAOS SHUFFLE HANDS</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX Q -->
-<div id="crazy-8s-q"></div>
+<div id="karma-q"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents Q">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: Q</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-queens-knight" class="matrix-link">QUEEN'S KNIGHT [ROYAL KNIGHT CLASS]</a>
+<a href="#karma-queens-knight" class="matrix-link">QUEEN'S KNIGHT [ROYAL KNIGHT CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX R -->
-<div id="crazy-8s-r"></div>
+<div id="karma-r"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents R">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: R</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-resurrection" class="matrix-link">RESURRECTION [INSTANT TRAP CLASS]</a>
+<a href="#karma-resurrection" class="matrix-link">RESURRECTION [INSTANT TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-reverse-stun" class="matrix-link">REVERSE STUN</a>
+<a href="#karma-reverse-stun" class="matrix-link">REVERSE STUN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-roulette" class="matrix-link">ROULETTE</a>
+<a href="#karma-roulette" class="matrix-link">ROULETTE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-royal-knights-call-to-arms" class="matrix-link">ROYAL KNIGHTS - CALL TO ARMS [TRAP CLASS]</a>
+<a href="#karma-royal-knights-call-to-arms" class="matrix-link">ROYAL KNIGHTS - CALL TO ARMS [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX S -->
-<div id="crazy-8s-s"></div>
+<div id="karma-s"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents S">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: S</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-scavenger" class="matrix-link">SCAVENGER</a>
+<a href="#karma-scavenger" class="matrix-link">SCAVENGER</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-slap" class="matrix-link">SLAP</a>
+<a href="#karma-slap" class="matrix-link">SLAP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-snap" class="matrix-link">SNAP</a>
+<a href="#karma-snap" class="matrix-link">SNAP</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloversal-destruction" class="matrix-link">SOLOVERSAL DESTRUCTION [INSTANT TRAP CLASS]</a>
+<a href="#karma-soloversal-destruction" class="matrix-link">SOLOVERSAL DESTRUCTION [INSTANT TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloverse-1-of-3-sol" class="matrix-link">SOLOVERSE 1 OF 3: SOL [UNIFICATION CLASS]</a>
+<a href="#karma-soloverse-1-of-3-sol" class="matrix-link">SOLOVERSE 1 OF 3: SOL [UNIFICATION CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloverse-2-of-3-ove" class="matrix-link">SOLOVERSE 2 OF 3: OVE [UNIFICATION CLASS]</a>
+<a href="#karma-soloverse-2-of-3-ove" class="matrix-link">SOLOVERSE 2 OF 3: OVE [UNIFICATION CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-soloverse-3-of-3-rse" class="matrix-link">SOLOVERSE 3 OF 3: RSE [UNIFICATION CLASS]</a>
+<a href="#karma-soloverse-3-of-3-rse" class="matrix-link">SOLOVERSE 3 OF 3: RSE [UNIFICATION CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-state-of-flux" class="matrix-link">STATE OF FLUX</a>
+<a href="#karma-state-of-flux" class="matrix-link">STATE OF FLUX</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-stinger" class="matrix-link">STINGER +1 [TRAP CLASS]</a>
+<a href="#karma-stinger" class="matrix-link">STINGER +1 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-stinger-st" class="matrix-link">STINGER +1 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-stinger-st" class="matrix-link">STINGER +1 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-stun" class="matrix-link">STUN</a>
+<a href="#karma-stun" class="matrix-link">STUN</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-super-stun" class="matrix-link">SUPER STUN</a>
+<a href="#karma-super-stun" class="matrix-link">SUPER STUN</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX T -->
-<div id="crazy-8s-t"></div>
+<div id="karma-t"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents T">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: T</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-toxin" class="matrix-link">TOXIN +5 [TRAP CLASS]</a>
+<a href="#karma-toxin" class="matrix-link">TOXIN +5 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-toxin-st" class="matrix-link">TOXIN +5 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-toxin-st" class="matrix-link">TOXIN +5 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX U -->
-<div id="crazy-8s-u"></div>
+<div id="karma-u"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents U">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: U</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-united-we-fall" class="matrix-link">UNITED WE FALL</a>
+<a href="#karma-united-we-fall" class="matrix-link">UNITED WE FALL</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX V -->
-<div id="crazy-8s-v"></div>
+<div id="karma-v"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents V">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: V</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-vaccine" class="matrix-link">VACCINE</a>
+<a href="#karma-vaccine" class="matrix-link">VACCINE</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-venom" class="matrix-link">VENOM +2 [TRAP CLASS]</a>
+<a href="#karma-venom" class="matrix-link">VENOM +2 [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-venom-st" class="matrix-link">VENOM +2 [SPECIFIC TARGETED] [TRAP CLASS]</a>
+<a href="#karma-venom-st" class="matrix-link">VENOM +2 [SPECIFIC TARGETED] [TRAP CLASS]</a>
 </li>
 <li class="matrix-item-heading">
-<a href="#crazy-8s-virus" class="matrix-link">VIRUS +1 [TRAP CLASS]</a>
+<a href="#karma-virus" class="matrix-link">VIRUS +1 [TRAP CLASS]</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
 <!-- SUB-INDEX JUMP MATRIX W -->
-<div id="crazy-8s-w"></div>
+<div id="karma-w"></div>
 <nav class="matrix-toc-box" aria-label="Rulebook Table of Contents W">
 <h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS: W</span></h2>
 <ul class="matrix-toc-grid">
 <li class="matrix-item-heading">
-<a href="#crazy-8s-white-hole" class="matrix-link">WHITE HOLE</a>
+<a href="#karma-white-hole" class="matrix-link">WHITE HOLE</a>
 </li>
 </ul>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </nav>
 
-<div id="crazy-8s-direction-of-play">
+<div id="karma-direction-of-play">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -839,9 +842,9 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLES:</strong>
 <ul>
-<li><a href="#crazy-8s-reverse">Reverse</a>.</li>
-<li><a href="#crazy-8s-pure-chaos-reverse">Pure Chaos Reverse</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a>.</li>
+<li><a href="#karma-reverse">Reverse</a>.</li>
+<li><a href="#karma-pure-chaos-reverse">Pure Chaos Reverse</a>.</li>
+<li><a href="#karma-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a>.</li>
 </ul>
 </div>
 <div class="tip-box">
@@ -854,12 +857,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-play-to-the-side-of-the-discards">
+<div id="karma-play-to-the-side-of-the-discards">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -889,12 +892,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-recycle">
+<div id="karma-recycle">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -923,7 +926,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>This Can only be done once per Game [as indicated by Turning the Recycle Setup Card face-down. The <a href="#crazy-8s-scavenger">Scavenger</a> Chaos Card from the Core Game Can give You Options here].</li>
+<li>This Can only be done once per Game [as indicated by Turning the Recycle Setup Card face-down. The <a href="#karma-scavenger">Scavenger</a> Chaos Card from the Core Game Can give You Options here].</li>
 <li>If an Action Class or Chaos Card is revealed, they have no Effect [however all Chaos Cards allow the user of Recycle to Choose a Colour to Continue].</li>
 </ul>
 </div>
@@ -934,12 +937,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-soloversal-blueprint">
+<div id="karma-the-soloversal-blueprint">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -971,14 +974,14 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="a">
-<li><strong><span style="color: #3b82f6;">For Yourself:</span></strong> <a href="#crazy-8s-pure-chaos-any">Pure Chaos</a> Cards become any Chaos Card in the Game You want when Played for the Rest of the Game.</li>
-<li><strong><span style="color: #3b82f6;">Once per Game for each other Player:</span></strong> Any Chaos Card Played by any other Player is Played as a <a href="#crazy-8s-pure-chaos-any">Pure Chaos</a> Card for that Turn.</li> 
+<li><strong><span style="color: #3b82f6;">For Yourself:</span></strong> <a href="#karma-pure-chaos-any">Pure Chaos</a> Cards become any Chaos Card in the Game You want when Played for the Rest of the Game.</li>
+<li><strong><span style="color: #3b82f6;">Once per Game for each other Player:</span></strong> Any Chaos Card Played by any other Player is Played as a <a href="#karma-pure-chaos-any">Pure Chaos</a> Card for that Turn.</li> 
 </ol>
 </div>
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -991,12 +994,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-architectural-glitch">
+<div id="karma-architectural-glitch">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1034,7 +1037,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1052,12 +1055,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-soloverse-loophole">
+<div id="karma-the-soloverse-loophole">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1097,7 +1100,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation or the Moment of it's Special Victory Condition Activating***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation or the Moment of it's Special Victory Condition Activating***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1115,12 +1118,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-architects-source-code">
+<div id="karma-the-architects-source-code">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1176,7 +1179,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1200,12 +1203,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-architects-protocol">
+<div id="karma-the-architects-protocol">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1243,7 +1246,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1261,12 +1264,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloversal-engine-overdrive">
+<div id="karma-soloversal-engine-overdrive">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1302,7 +1305,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1320,12 +1323,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-defragmented-reality">
+<div id="karma-defragmented-reality">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1370,7 +1373,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1388,12 +1391,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-architects-quarantine">
+<div id="karma-the-architects-quarantine">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1442,7 +1445,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1460,12 +1463,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-architects-deletion">
+<div id="karma-the-architects-deletion">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1499,7 +1502,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** Only at the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a> by the <a href="#glossary:targeted">Targeted Player</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** Only at the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a> by the <a href="#glossary:targeted">Targeted Player</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1517,12 +1520,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-unstable-soloversal-paradox">
+<div id="karma-unstable-soloversal-paradox">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1585,12 +1588,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-the-architects-mirage">
+<div id="karma-the-architects-mirage">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1629,7 +1632,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1647,12 +1650,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloversal-singularity">
+<div id="karma-soloversal-singularity">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1700,12 +1703,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-system-absolute-zero">
+<div id="karma-system-absolute-zero">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1744,7 +1747,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#crazy-8s-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
+<li>This Can only be <a href="#glossary:counter">Countered</a> <strong>*** At the Moment of Activation ***</strong> by the Architect Chaos Card: <a href="#karma-unstable-soloversal-paradox">Unstable Soloversal Paradox</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -1762,12 +1765,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-repetition-stone">
+<div id="karma-repetition-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1846,7 +1849,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -1891,16 +1894,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/games/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/games/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-teleportation-stone">
+<div id="karma-teleportation-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -1972,7 +1975,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2017,16 +2020,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-illumination-stone">
+<div id="karma-illumination-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2117,7 +2120,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2162,16 +2165,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-unrestriction-stone">
+<div id="karma-unrestriction-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2256,7 +2259,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2301,16 +2304,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-substitution-stone">
+<div id="karma-substitution-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2375,7 +2378,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2420,16 +2423,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-duplication-stone">
+<div id="karma-duplication-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2461,7 +2464,7 @@ type: "cards"
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>If <a href="#glossary:respond-in-kind">Responding in Kind</a> with a Counter Class Chaos Card [i.e.: <a href="#crazy-8s-nou">Nou</a>], double the immediately previous <a href="#glossary:draw">Drawing</a> or DEALING Effect Card instead.</li>
+<li>If <a href="#glossary:respond-in-kind">Responding in Kind</a> with a Counter Class Chaos Card [i.e.: <a href="#karma-nou">Nou</a>], double the immediately previous <a href="#glossary:draw">Drawing</a> or DEALING Effect Card instead.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -2506,7 +2509,7 @@ type: "cards"
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>Card Effects like <a href="#crazy-8s-black-hole">Black Hole</a>.</li>
+<li>Card Effects like <a href="#karma-black-hole">Black Hole</a>.</li>
 </ul>
 </div>
 </li>
@@ -2552,16 +2555,16 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-crazy-8s-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
+<li>This Special Victory Condition now Activates with by possessing all 4 Ancient Stone Class Chaos Cards in Play [Compare <a href="/01-a-karma-game-rulebook" class="matrix-link">(01-A) Soloverse 01-A Crazy 8's Game Rulebook: Cataclysm Expansion Additional Setup Rules</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-addition">
+<div id="karma-field-of-addition">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2591,12 +2594,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-deception">
+<div id="karma-field-of-deception">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2626,18 +2629,18 @@ type: "cards"
 <ol type="a">
 <li>If the Player was in fact Cheating, They Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
 <li>If the Player was indeed telling the truth, the Challenging Player Must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
-<li>Finally, in the case of Chaos Draw Cards with a Challenge Note [such as <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a>], the above Penalty is applied on top of the existing Challenge Penalty for an Illegal Play of such a Card.</li>
+<li>Finally, in the case of Chaos Draw Cards with a Challenge Note [such as <a href="#karma-chaos-draw-4">Chaos Draw +4</a>], the above Penalty is applied on top of the existing Challenge Penalty for an Illegal Play of such a Card.</li>
 </ol>
 </li>
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-escalation">
+<div id="karma-field-of-escalation">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2667,12 +2670,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-normalisation">
+<div id="karma-field-of-normalisation">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2693,12 +2696,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-reduction">
+<div id="karma-field-of-reduction">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2728,12 +2731,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-replication">
+<div id="karma-field-of-replication">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2763,12 +2766,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-subtraction">
+<div id="karma-field-of-subtraction">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2798,12 +2801,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-of-succession">
+<div id="karma-field-of-succession">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -2833,140 +2836,161 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-draw-2">
+<div id="karma-0">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">"COLOURED" DRAW +2 [x2 Per Colour]:</h4>
+<h4 class="card-title">0 [x 2 Per Colour]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game, Core Extension & Coloured Extensions</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Counterable</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Next Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Self Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">2 x each: Steel, Poison, Venom, Carbon, Stinger & Toxin</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-1-steel-draw-2.webp">
+<img src="/assets/images/cards/00-core-game-0.webp">
 </div>
+</div>
+<div class="rules-box">
+<ol>
+<li>When Played, Burn the Discards.</li>
+</ol>
+</div>
+<div class="return-link-wrapper">
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+</div>
+</div>
+</div>
+
+<div id="karma-draw-2">
+<div class="rules-box">
+<div class="card-top-section">
+<div class="rules-box">
+<h4 class="card-title">DRAW +2 [x 12]:</h4>
+<ul>
+<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Single Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Stackable</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">2 x each: Steel, Poison, Venom, Carbon, Stinger & Toxin</span></strong></li>
+</ul>
+</div>
+<div class="image-container">
+<img src="/assets/images/cards/00-core-game-draw-plus-2.webp">
+</div>
+</div>
+<div class="rules-box">
+<ol>
+<li>When Played, the next Player must Draw 2 Cards and Skip Their Turn OR Respond in Kind [passing Stacked Effects onto the next Player].</li>
+</ol>
 </div>
 <div class="discards-box">
 <ul>
-<li>Acts as Draw +2.</li>
+<li>Then Reset the Discards.</li>
 </ul>
 </div>
-<div class="rules-box">
-<ol type="1">
-<li>The Next Player Must <a href="#glossary:draw">Draw</a> 2 Cards and <a href="#glossary:miss-their-turn">Miss Their Turn</a> or <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
-</ol>
-</div>
-<div class="compatibility-box">
-<strong>COMPATIBILITY NOTES:</strong>
+<div class="note-box">
+<strong>COMPATIBILITY NOTE:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
-<ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-</ul>
-</li>
+<li>CANNOT Stack with the Chaos Draw +4 Card [see: Apocalypse Expansion for options here].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-reverse">
+<div id="karma-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">REVERSE [x2 per Colour]:</h4>
+<h4 class="card-title">REVERSE [x 12]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game, Core Extension & Colour Extensions</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Group Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">2 x each: Steel, Poison, Venom, Carbon, Stinger & Toxin</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-12-poison-reverse.webp">
+<img src="/assets/images/cards/00-core-game-reverse.webp">
 </div>
 </div>
 <div class="rules-box">
 <ol>
-<li>When played, the Direction of Play Reverses.</li>
+<li>When Played, the Direction of Play Reverses.</li>
 </ol>
 </div>
 <div class="compatibility-box">
-<strong>COMPATIBILITY NOTES:</strong>
+<strong>COMPATIBILITY NOTE:</strong>
 <ul>
-<li>Compatible with all Reverse Symbol Cards [e.g.: <a href="#crazy-8s-pure-chaos-reverse">Pure Chaos Reverse</a> or <a href="#crazy-8s-chaos-draw-4-reverse">Chaos Draw +4 Reverse</a> (after the Primary <a href="#glossary:draw">Draw Effect</a> has been Resolved) ].</li>
+<li>Compatible with all Reverse Symbol Cards [e.g.: the Pure Chaos: Reverse or Chaos Draw +4: Reverse] after Their Primary Effects have been <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTES:</strong>
+<div class="discards-box">
 <ul>
-<li>Reverse’s Effect no longer works; however, You Can still match its Symbol.</li>
+<li>Then Reset the Discards.</li>
 </ul>
 </div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
+<div class="note-box">
+<strong>2 PLAYER GAME NOTE:</strong>
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Reverse’s Effect no longer works; however, You can still match its Symbol.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-skip">
+<div id="karma-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">SKIP [x2 per Colour]:</h4>
+<h4 class="card-title">SKIP [x 12]:</h4>
 <ul>
-<li><strong><span style="color: var(--color-card-class);">Core Game, Core Extension & Colour Extensions</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Action Class</span></strong></li>
-<li><strong><span style="color: var(--color-card-class);">Next Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">Single Targeting</span></strong></li>
+<li><strong><span style="color: var(--color-card-class);">2 x each: Steel, Poison, Venom, Carbon, Stinger & Toxin</span></strong></li>
 </ul>
 </div>
 <div class="image-container">
-<img src="/assets/images/cards/000-4-toxin-skip.webp">
+<img src="/assets/images/cards/00-core-game-skip.webp">
 </div>
 </div>
 <div class="rules-box">
 <ol>
-<li>When played, the next Player Must <a href="#glossary:miss-their-turn">Miss Their Turn</a>.</li>
+<li>When Played, the next Player Skips Their Turn.</li>
 </ol>
 </div>
 <div class="compatibility-box">
-<strong>COMPATIBILITY NOTES:</strong>
+<strong>COMPATIBILITY NOTE:</strong>
 <ul>
-<li>Compatible with all Skip Symbol Cards [e.g.: <a href="#crazy-8s-pure-chaos-skip">Pure Chaos Skip</a> or <a href="#crazy-8s-chaos-draw-4-skip">Chaos Draw +4 Skip</a> Chaos Cards (after the Primary <a href="#glossary:draw">Draw Effect</a> has been Resolved) ].</li>
+<li>Compatible with all Skip Symbol Cards [e.g.: the Pure Chaos Skip or Chaos Draw +4 Skip Chaos Cards] after Their Primary Effects have been <a href="#glossary:finalise">Finalised</a>.</li>
 </ul>
 </div>
-<div class="restriction-box">
-<strong>RESTRICTION NOTES:</strong>
+<div class="discards-box">
 <ul>
-<li>Cannot be <a href="#glossary:counter">Countered</a>.</li>
+<li>Then Reset the Discards.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-2-any" data-no-search>
-<div id="crazy-8s-chaos-draw-2">
+<div id="karma-chaos-draw-2-any" data-no-search>
+<div id="karma-chaos-draw-2">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3003,9 +3027,9 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
 </ul>
 </li>
 </ul>
@@ -3023,12 +3047,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-2-reverse">
+<div id="karma-chaos-draw-2-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3066,10 +3090,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>And any <a href="#karma-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3093,12 +3117,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-2-skip">
+<div id="karma-chaos-draw-2-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3136,10 +3160,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>And any <a href="#karma-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3163,12 +3187,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-2-specific-targeted">
+<div id="karma-chaos-draw-2-specific-targeted">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3205,10 +3229,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:karma-chaos-draw-2-specific-targeted,karma-chaos-draw-3-specific-targeted,karma-chaos-draw-4-specific-targeted,karma-chaos-draw-5-specific-targeted,karma-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
 </ul>
 </li>
 </ul>
@@ -3247,14 +3271,14 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-3-any" data-no-search>
-<div id="crazy-8s-chaos-draw-3">
+<div id="karma-chaos-draw-3-any" data-no-search>
+<div id="karma-chaos-draw-3">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3291,10 +3315,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
 </ul>
 </li>
 </ul>
@@ -3334,12 +3358,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-3-reverse">
+<div id="karma-chaos-draw-3-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3377,11 +3401,11 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>And any <a href="#karma-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3427,12 +3451,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-3-skip">
+<div id="karma-chaos-draw-3-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3470,11 +3494,11 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>And any <a href="#karma-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3520,12 +3544,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-3-specific-targeted">
+<div id="karma-chaos-draw-3-specific-targeted">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3562,11 +3586,11 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-draw-2">Coloured Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-2-any">Chaos Draw +2</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+<li><a href="#karma-draw-2">Coloured Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-2-any">Chaos Draw +2</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:karma-chaos-draw-2-specific-targeted,karma-chaos-draw-3-specific-targeted,karma-chaos-draw-4-specific-targeted,karma-chaos-draw-5-specific-targeted,karma-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
 </ul>
 </li>
 </ul>
@@ -3606,14 +3630,14 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-4-any">
-<div id="crazy-8s-chaos-draw-4">
+<div id="karma-chaos-draw-4-any">
+<div id="karma-chaos-draw-4">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3650,9 +3674,9 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
 </ul>
 </li>
 </ul>
@@ -3692,12 +3716,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-4-reverse">
+<div id="karma-chaos-draw-4-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3734,10 +3758,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#karma-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3783,12 +3807,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-4-skip">
+<div id="karma-chaos-draw-4-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3825,10 +3849,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#karma-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -3874,12 +3898,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-4-specific-targeted">
+<div id="karma-chaos-draw-4-specific-targeted">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -3916,10 +3940,10 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-3-any">Chaos Draw +3</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+<li><a href="#karma-chaos-draw-3-any">Chaos Draw +3</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:karma-chaos-draw-2-specific-targeted,karma-chaos-draw-3-specific-targeted,karma-chaos-draw-4-specific-targeted,karma-chaos-draw-5-specific-targeted,karma-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
 </ul>
 </li>
 </ul>
@@ -3959,14 +3983,14 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-5-any" data-no-search>
-<div id="crazy-8s-chaos-draw-5">
+<div id="karma-chaos-draw-5-any" data-no-search>
+<div id="karma-chaos-draw-5">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4003,8 +4027,8 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
 </ul>
 </li>
 </ul>
@@ -4044,12 +4068,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-5-reverse">
+<div id="karma-chaos-draw-5-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4087,9 +4111,9 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#karma-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -4135,12 +4159,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-5-skip">
+<div id="karma-chaos-draw-5-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4178,9 +4202,9 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>And any <a href="#karma-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -4226,12 +4250,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-5-specific-targeted">
+<div id="karma-chaos-draw-5-specific-targeted">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4268,9 +4292,9 @@ type: "cards"
 <ul>
 <li>Can be <a href="#glossary:stackable">Stacked</a> with any of the following:
 <ul>
-<li><a href="#crazy-8s-chaos-draw-4-any">Chaos Draw +4</a>.</li>
-<li><a href="#crazy-8s-chaos-draw-5-any">Chaos Draw +5</a>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+<li><a href="#karma-chaos-draw-4-any">Chaos Draw +4</a>.</li>
+<li><a href="#karma-chaos-draw-5-any">Chaos Draw +5</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:karma-chaos-draw-2-specific-targeted,karma-chaos-draw-3-specific-targeted,karma-chaos-draw-4-specific-targeted,karma-chaos-draw-5-specific-targeted,karma-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
 </ul>
 </li>
 </ul>
@@ -4310,14 +4334,14 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-10-any" data-no-search>
-<div id="crazy-8s-chaos-draw-10">
+<div id="karma-chaos-draw-10-any" data-no-search>
+<div id="karma-chaos-draw-10">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4352,7 +4376,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#karma-chaos-draw-10-any">Chaos Draw +10</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -4390,12 +4414,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-10-reverse">
+<div id="karma-chaos-draw-10-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4431,8 +4455,8 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
-<li>And any <a href="#crazy-8s-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#karma-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>And any <a href="#karma-reverse">Coloured Reverse</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -4478,12 +4502,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-10-skip">
+<div id="karma-chaos-draw-10-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4519,8 +4543,8 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
-<li>And any <a href="#crazy-8s-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
+<li>Can ONLY be <a href="#glossary:stackable">Stacked</a> with any <a href="#karma-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>And any <a href="#karma-skip">Coloured Skip</a> Action Class Cards after the <a href="#glossary:draw">Draw Effect</a> is Resolved.</li>
 </ul>
 </li>
 </ul>
@@ -4566,12 +4590,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-chaos-draw-10-specific-targeted">
+<div id="karma-chaos-draw-10-specific-targeted">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4606,8 +4630,8 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be <a href="#glossary:stackable">Stacked</a> with any <a href="#crazy-8s-chaos-draw-10-any">Chaos Draw +10</a>.</li>
-<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:crazy-8s-chaos-draw-2-specific-targeted,crazy-8s-chaos-draw-3-specific-targeted,crazy-8s-chaos-draw-4-specific-targeted,crazy-8s-chaos-draw-5-specific-targeted,crazy-8s-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
+<li>Can be <a href="#glossary:stackable">Stacked</a> with any <a href="#karma-chaos-draw-10-any">Chaos Draw +10</a>.</li>
+<li>Can Also be <a href="#glossary:stackable">Stacked</a> with <a href="#cards:karma-chaos-draw-2-specific-targeted,karma-chaos-draw-3-specific-targeted,karma-chaos-draw-4-specific-targeted,karma-chaos-draw-5-specific-targeted,karma-chaos-draw-10-specific-targeted">any Specific Targeted Chaos Draw</a> Card.</li>
 </ul>
 </li>
 </ul>
@@ -4647,13 +4671,13 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-acid">
+<div id="karma-acid">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4689,16 +4713,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-acid-st">
+<div id="karma-acid-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4734,16 +4758,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-ancient-inversion">
+<div id="karma-ancient-inversion">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4781,12 +4805,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-ancient-war">
+<div id="karma-ancient-war">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4841,12 +4865,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-anti-fun">
+<div id="karma-anti-fun">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4882,7 +4906,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -4890,17 +4914,17 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>This can be Pre-Emptively Countered, Officially, if <a href="#crazy-8s-nou">NOU</a> is Played Last.</li>
+<li>This can be Pre-Emptively Countered, Officially, if <a href="#karma-nou">NOU</a> is Played Last.</li>
 <li>But, there might be other, unofficial ways around it…</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-yellow">
+<div id="karma-antibiotic-yellow">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4940,12 +4964,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-red">
+<div id="karma-antibiotic-red">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -4985,12 +5009,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-purple">
+<div id="karma-antibiotic-purple">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5029,12 +5053,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-orange">
+<div id="karma-antibiotic-orange">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5074,12 +5098,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-green">
+<div id="karma-antibiotic-green">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5119,12 +5143,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibiotic-blue">
+<div id="karma-antibiotic-blue">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5171,12 +5195,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-yellow">
+<div id="karma-antibody-yellow">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5215,12 +5239,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-red">
+<div id="karma-antibody-red">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5259,12 +5283,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-purple">
+<div id="karma-antibody-purple">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5303,12 +5327,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-orange">
+<div id="karma-antibody-orange">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5347,12 +5371,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-green">
+<div id="karma-antibody-green">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5391,12 +5415,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-antibody-blue">
+<div id="karma-antibody-blue">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5441,12 +5465,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-assassin">
+<div id="karma-assassin">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5476,7 +5500,7 @@ type: "cards"
 <div class="two-player-note-box">
 <strong>2 PLAYER GAME NOTES:</strong>
 <ul>
-<li>Certain Chaos Cards have Their own 2 Player Game Note, and these Must be followed while only 2 Players are left due to being Removed from the Game [Example: <a href="#crazy-8s-reverse">Reverse</a>, <a href="#crazy-8s-chaos-draw-4-skip">Chaos Draw +4 Skip</a>, <a href="#crazy-8s-slap">Slap</a>, etc].</li>
+<li>Certain Chaos Cards have Their own 2 Player Game Note, and these Must be followed while only 2 Players are left due to being Removed from the Game [Example: <a href="#karma-reverse">Reverse</a>, <a href="#karma-chaos-draw-4-skip">Chaos Draw +4 Skip</a>, <a href="#karma-slap">Slap</a>, etc].</li>
 </ul>
 </div>
 <div class="advanced-box">
@@ -5496,12 +5520,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-badge-collector">
+<div id="karma-badge-collector">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5535,7 +5559,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -5545,12 +5569,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-black-hole">
+<div id="karma-black-hole">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5586,7 +5610,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -5597,12 +5621,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-black-knight">
+<div id="karma-black-knight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5646,7 +5670,7 @@ type: "cards"
 <li>Then continue Your Turn as normal.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -5661,7 +5685,7 @@ type: "cards"
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#karma-kings-knight">King's Knight</a>'s Effect.</li>
 <li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
 <li>You Cannot Go Out with this Card Effect.</li>
@@ -5674,12 +5698,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-bodyguard">
+<div id="karma-bodyguard">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5698,8 +5722,8 @@ type: "cards"
 <ol>
 <li>Choose one:
 <ol type="a">
-<li>When You are Self Targeted by an <a href="#crazy-8s-assassin">Assassin</a>, play this Card to save Yourself.</li>
-<li>If another Player is Self Targeted by an <a href="#crazy-8s-assassin">Assassin</a> on Their Turn [before they are Removed From the Game], You Can:
+<li>When You are Self Targeted by an <a href="#karma-assassin">Assassin</a>, play this Card to save Yourself.</li>
+<li>If another Player is Self Targeted by an <a href="#karma-assassin">Assassin</a> on Their Turn [before they are Removed From the Game], You Can:
 <ol type="i">
 <li>Offer Bodyguard as a private 1:1 trade to save Their life [if they have something to pay You with…].</li>
 <li>Be a hero and give it to them for free!</li>
@@ -5720,7 +5744,7 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>If You <a href="#glossary:draw">Draw</a> Bodyguard and reveal an <a href="#crazy-8s-assassin">Assassin</a> Trap Class Chaos Card in doing so, You May immediately Play it. This is a rare exception to the Pick Up/Put Down Rule for Chaos Cards [See: <a href="/01-a-crazy-8s-game-rulebook#pick-up-put-down" class="matrix-link">Crazy 8's Game Rulebook: How To Play: Rule 3: Note & Restriction]</a>.</li>
+<li>If You <a href="#glossary:draw">Draw</a> Bodyguard and reveal an <a href="#karma-assassin">Assassin</a> Trap Class Chaos Card in doing so, You May immediately Play it. This is a rare exception to the Pick Up/Put Down Rule for Chaos Cards [See: <a href="/01-a-karma-game-rulebook#pick-up-put-down" class="matrix-link">Crazy 8's Game Rulebook: How To Play: Rule 3: Note & Restriction]</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -5730,12 +5754,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-call-of-the-soloverse">
+<div id="karma-call-of-the-soloverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5765,7 +5789,7 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#karma-black-hole">Black Hole</a>, <a href="#karma-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the Call of the Soloverse Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
@@ -5785,12 +5809,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-clone">
+<div id="karma-clone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5808,7 +5832,7 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol type="1">
-<li>When played, it Copies the Previous Card played [be that a <a href="#crazy-8s-chaos-draw-4">Chaos Draw +4</a>, another Chaos Card or simply a Coloured Number or Action Class Card] as well as any Effects that Card might have.</li>
+<li>When played, it Copies the Previous Card played [be that a <a href="#karma-chaos-draw-4">Chaos Draw +4</a>, another Chaos Card or simply a Coloured Number or Action Class Card] as well as any Effects that Card might have.</li>
 <li>Follow the rules for the previous Card.</li>
 </ol>
 </div>
@@ -5822,7 +5846,7 @@ type: "cards"
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
 <li>When copying another Clone Chaos Card, redirect to the first non-Clone Chaos Card on the Discards.</li>
-<li>Can even copy the <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a> Chaos Cards by:
+<li>Can even copy the <a href="#karma-reverse-stun">Reverse Stun</a>, <a href="#karma-stun">Stun</a> and <a href="#karma-super-stun">Super Stun</a> Chaos Cards by:
 <ul>
 <li>Either Copying one that's been Deactivated and has been placed on the Discards</li>
 <li>Or by Stacking Clone on top of one of them in front of another Player.</li>
@@ -5831,12 +5855,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-contagion">
+<div id="karma-contagion">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5876,16 +5900,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-crisis">
+<div id="karma-crisis">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -5949,12 +5973,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-cyclone">
+<div id="karma-cyclone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6001,12 +6025,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-cure">
+<div id="karma-cure">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6025,7 +6049,7 @@ type: "cards"
 <ol type="1">
 <li>Choose one:
 <ol type="a">
-<li>Cancel the Activation of any <a href="#cards:crazy-8s-stinger,crazy-8s-venom,crazy-8s-poison,crazy-8s-toxin,crazy-8s-acid,crazy-8s-plague">Bio-Hazard</a>, <a href="#cards:crazy-8s-stinger-st,crazy-8s-venom-st,crazy-8s-poison-st,crazy-8s-toxin-st,crazy-8s-acid-st,crazy-8s-plague-st">Patient Zero</a> or <a href="#cards:crazy-8s-virus,crazy-8s-pathogen,crazy-8s-outbreak,crazy-8s-epidemic,crazy-8s-contagion,crazy-8s-pandemic">Pandemic</a> Expansion Trap Class Chaos Card and Remove it from the Game.</li>
+<li>Cancel the Activation of any <a href="#cards:karma-stinger,karma-venom,karma-poison,karma-toxin,karma-acid,karma-plague">Bio-Hazard</a>, <a href="#cards:karma-stinger-st,karma-venom-st,karma-poison-st,karma-toxin-st,karma-acid-st,karma-plague-st">Patient Zero</a> or <a href="#cards:karma-virus,karma-pathogen,karma-outbreak,karma-epidemic,karma-contagion,karma-pandemic">Pandemic</a> Expansion Trap Class Chaos Card and Remove it from the Game.</li>
 <li>Negate the <a href="#glossary:draw">Draw Effect</a> charged against You [<a href="#glossary:stackable">Stacked</a> or otherwise].</li>
 <li>On any <a href="#glossary:playable-turn">Playable Turn</a>, You May surrender Cure by Shuffling it into the Deck instead of playing a Card.</li>
 </ol>
@@ -6039,12 +6063,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-acid">
+<div id="karma-discard-acid">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6082,12 +6106,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-amethyst">
+<div id="karma-discard-amethyst">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6125,16 +6149,16 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-colour">
+<div id="karma-discard-colour">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
-<h4 class="card-title">DISCARD COLOUR [x3]:</h4>
+<h4 class="card-title">DISCARD COLOUR [x 3]:</h4>
 <ul>
 <li><strong><span style="color: var(--color-card-class);">Core Game</span></strong></li>
 <li><strong><span style="color: var(--color-card-class);">Normal Class</span></strong></li>
@@ -6146,38 +6170,90 @@ type: "cards"
 <img src="/assets/images/cards/00-core-game-discard-colour.webp">
 </div>
 </div>
-<div class="rules-box">
-<ol>
-<li>Choose one:
-<ol type="a">
-<li>Discard Colour's Effect:
-<ol type="i">
 <div class="discards-box">
 <ul>
 <li>Play to the side of the Discards.</li>
 </ul>
 </div>
-<li>Name a Colour used in the game; all Players in Play Order Discard every Card in Their Hand they have of that Colour.</li>
-<div class="discards-box">
+<div class="rules-box">
 <ul>
-<li>Then place this Card on top of the Discards.</li>
-<li>Choose a Colour to continue.</li>
+<li>When Played ALL Players in Play Order MUST do the Following:</li>
+</ul>
+<details class="rules-box">
+<summary><strong>1. Those finalising this Effect from Their Hand Cards:</strong></summary>
+<ol type="a">
+<li>USER:
+<ol type="i">
+<li>Choose a Colour.</li>
+</ol>
+</li>
+<li>ALL PLAYERS [if a Colour was Chosen]:
+<ol type="i">
+<li>If They CAN, Discard all matching Coloured Hand Cards.</li>
+<li>If They CANNOT Discard any matching Coloured Hand Cards, They share in Picking Up the Discards [see FAILURE TO DISCARD NOTE below].</li>
+</ol>
+</li>
+</ol>
+</details>
+<details class="rules-box">
+<summary><strong>2. Those finalising this Effect from Their Face-Up Table Cards [including if this was your last Hand Card]:</strong></summary>
+<ol type="a">
+<li>USER:
+<ol type="i">
+<li>If You CAN, Discard 1 Coloured Face-Up Table Card. This becomes the Colour Chosen.</li>
+<li>If You CANNOT Discard 1 Coloured Face-Up Table Card, Pick Up the Discards. No Colour is Chosen, and the other Players remain unaffected.</li>
+</ol>
+</li>
+<li>OTHER PLAYERS [if a Colour was Chosen]:
+<ol type="i">
+<li>If They CAN, Discard any matching Coloured Face-Up Table Card.</li>
+<li>If They CANNOT Discard any matching Coloured Face-Up Table Card, They share in Picking Up the Discards [see FAILURE TO DISCARD NOTE below].</li>
+</ol>
+</li>
+</ol>
+</details>
+<details class="rules-box">
+<summary><strong>3. Those finalising this Effect from Their Face-Down Table Cards [including if this was your last Face-Down Card]:</strong></summary>
+<ol type="a">
+<li>USER [Going First]: Discard any other Face-Down Card.
+<ol type="i">
+<li>If the Discarded Card is a Coloured Card, this is the Colour Chosen.</li>
+<li>If the Discarded Card is NOT a Coloured Card, Pick Up the Discards. No Colour is Chosen, and the other Players remain unaffected.</li>
+<li>If You CANNOT Discard another Face-Down Table Card, Pick Up the Discards. No Colour is Chosen, and the other Players remain unaffected.</li>
+</ol>
+</li>
+<li>OTHER PLAYERS [if a Colour was Chosen]: Discard any Face-Down Table Card.
+<ol type="i">
+<li>If the Discarded Card is NOT a matching Coloured Card, They share in Picking Up the Discards [see FAILURE TO DISCARD NOTE below].</li>
+</ol>
+</li>
+</ol>
+</details>
+</div>
+<div class="note-box">
+<strong>FAILURE TO DISCARD NOTE:</strong>
+<ul>
+<li>Only if a Colour was Chosen and after everyone has attempted to Discard matching Coloured Cards as outlined above, those that were NOT able to Discard matching Coloured Cards are to Pick Up, Shuffle and Deal the Discards equally to all Affected Player’s Hands.</li>
 </ul>
 </div>
-</ol>
-</li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
-</ol>
-</li>
-</ol>
+<div class="discards-box">
+<ul>
+<li>Then Burn the Discards.</li>
+</ul>
+</div>
+<div class="restriction-box">
+<strong>RESTRICTION NOTES:</strong>
+<ul>
+<li>CAN ONLY be used as a Pure Chaos Card from Your Hand Cards.</li>
+</ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-chaos-cards">
+<div id="karma-discard-chaos-cards">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6213,18 +6289,18 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-diamond">
+<div id="karma-discard-diamond">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6262,12 +6338,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-emerald">
+<div id="karma-discard-emerald">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6305,12 +6381,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-oak">
+<div id="karma-discard-oak">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6348,12 +6424,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-poison">
+<div id="karma-discard-poison">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6391,12 +6467,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-redwood">
+<div id="karma-discard-redwood">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6434,12 +6510,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-rose">
+<div id="karma-discard-rose">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6477,12 +6553,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-plague">
+<div id="karma-discard-plague">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6520,12 +6596,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-stinger">
+<div id="karma-discard-stinger">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6563,12 +6639,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-stone">
+<div id="karma-discard-stone">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6606,12 +6682,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-toxin">
+<div id="karma-discard-toxin">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6649,12 +6725,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-discard-venom">
+<div id="karma-discard-venom">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6692,12 +6768,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-double-edged">
+<div id="karma-double-edged">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6731,12 +6807,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-double-under">
+<div id="karma-double-under">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6760,7 +6836,7 @@ type: "cards"
 <li>Return Your entire Hand to the Deck, Shuffle it and <a href="#glossary:deal">Deal</a> the same number of Cards to Yourself.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -6771,12 +6847,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-elegant-generosity">
+<div id="karma-elegant-generosity">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6805,7 +6881,7 @@ type: "cards"
 <li>Discard Half Your remaining Cards [round up the Cards You keep] from Your Hand.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -6817,12 +6893,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-eliminator">
+<div id="karma-eliminator">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6861,12 +6937,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-elixir">
+<div id="karma-elixir">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6905,12 +6981,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-epidemic">
+<div id="karma-epidemic">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6947,16 +7023,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-field-transformation">
+<div id="karma-field-transformation">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -6990,12 +7066,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-foresight">
+<div id="karma-foresight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7028,12 +7104,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-genetic-manipulation">
+<div id="karma-genetic-manipulation">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7055,10 +7131,10 @@ type: "cards"
 <li>Before activating Genetic Manipulation, <a href="#glossary:deal">Deal</a> X amount of Cards to Yourself, depending on the relevant Game Expansion:
 <ul>
 <li><strong><span style="color: #3b82f6;">1 Card:</span></strong> Core Game or Core Extension.</li>
-<li><strong><span style="color: #3b82f6;">2 Cards:</span></strong> Apocalypse Expansion [<a href="#cards:chaos-draw-2,chaos-draw-2-reverse,chaos-draw-2-skip">Chaos Draw +2</a> & <a href="#cards:crazy-8s-chaos-draw-3,crazy-8s-chaos-draw-3-reverse,crazy-8s-chaos-draw-3-skip">Chaos Draw +3</a>].</li>
-<li><strong><span style="color: #3b82f6;">3 Cards:</span></strong> Warzone Expansion [<a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +2 Specific Targeted</a>, <a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +3 Specific Targeted</a> & <a href="#crazy-8s-chaos-draw-2-specific-targeted">Chaos Draw +4 Specific Targeted</a>].</li>
-<li><strong><span style="color: #3b82f6;">4 Cards:</span></strong> Devastation Expansion [<a href="#crazy-8s-chaos-draw-5">Chaos Draw +5</a> & <a href="#crazy-8s-chaos-draw-10">Chaos Draw +10</a>].</li>
-<li><strong><span style="color: var(--color-card-class);">5 Cards:</span></strong> Catastrophe Expansion [<a href="#crazy-8s-chaos-draw-5-specific-targeted">Chaos Draw +5</a> & <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a>].</li>
+<li><strong><span style="color: #3b82f6;">2 Cards:</span></strong> Apocalypse Expansion [<a href="#cards:chaos-draw-2,chaos-draw-2-reverse,chaos-draw-2-skip">Chaos Draw +2</a> & <a href="#cards:karma-chaos-draw-3,karma-chaos-draw-3-reverse,karma-chaos-draw-3-skip">Chaos Draw +3</a>].</li>
+<li><strong><span style="color: #3b82f6;">3 Cards:</span></strong> Warzone Expansion [<a href="#karma-chaos-draw-2-specific-targeted">Chaos Draw +2 Specific Targeted</a>, <a href="#karma-chaos-draw-2-specific-targeted">Chaos Draw +3 Specific Targeted</a> & <a href="#karma-chaos-draw-2-specific-targeted">Chaos Draw +4 Specific Targeted</a>].</li>
+<li><strong><span style="color: #3b82f6;">4 Cards:</span></strong> Devastation Expansion [<a href="#karma-chaos-draw-5">Chaos Draw +5</a> & <a href="#karma-chaos-draw-10">Chaos Draw +10</a>].</li>
+<li><strong><span style="color: var(--color-card-class);">5 Cards:</span></strong> Catastrophe Expansion [<a href="#karma-chaos-draw-5-specific-targeted">Chaos Draw +5</a> & <a href="#karma-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a>].</li>
 </ul>
 </li>
 <li>Following the Chaos Card Definitions that are outlined in this Soloverse Rulebook, Genetic Manipulation becomes the Chaos Card You named, for this Turn only.</li>
@@ -7083,7 +7159,7 @@ type: "cards"
 <div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Genetic Manipulation’s Effect Can be copied with <a href="#crazy-8s-clone">Clone</a>.</li>
+<li>Genetic Manipulation’s Effect Can be copied with <a href="#karma-clone">Clone</a>.</li>
 </ul>
 </div>
 <div class="restriction-box">
@@ -7093,12 +7169,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-jacks-knight">
+<div id="karma-jacks-knight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7135,7 +7211,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -7147,9 +7223,9 @@ type: "cards"
 <div class=example-box>
 <strong>EXAMPLES:</strong>
 <ul>
-<li>The Previous Player plays a Blue 4, so You Reveal Jack’s Knight to Play a Green 4, a Red 4, then a Red <a href="#crazy-8s-reverse">Reverse</a>.</li>
-<li>You are charged <a href="#crazy-8s-draw-2">Draw +2</a>, You reveal Jack’s Knight to play 3 additional <a href="#crazy-8s-draw-2">Draw +2</a>s.</li>
-<li>The previous Player received a <a href="#crazy-8s-skip">Skip</a>, now Your Turn, You Can reveal Jack’s Knight to play 3 additional <a href="#crazy-8s-skip">Skips</a> forcing the next 3 Players to <a href="glossary:miss-their-turn">Miss Their Turn</a>.</li> 
+<li>The Previous Player plays a Blue 4, so You Reveal Jack’s Knight to Play a Green 4, a Red 4, then a Red <a href="#karma-reverse">Reverse</a>.</li>
+<li>You are charged <a href="#karma-draw-2">Draw +2</a>, You reveal Jack’s Knight to play 3 additional <a href="#karma-draw-2">Draw +2</a>s.</li>
+<li>The previous Player received a <a href="#karma-skip">Skip</a>, now Your Turn, You Can reveal Jack’s Knight to play 3 additional <a href="#karma-skip">Skips</a> forcing the next 3 Players to <a href="glossary:miss-their-turn">Miss Their Turn</a>.</li> 
 </ul>
 </div>
 </li>
@@ -7165,12 +7241,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-kings-knight">
+<div id="karma-kings-knight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7206,7 +7282,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -7214,13 +7290,13 @@ type: "cards"
 <div class=compatibility-box>
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Can be used against all <a href="#glossary:draw">Draw Effect</a> Cards, regardless of if it’s an Action Class Card [e.g.: <a href="#crazy-8s-draw-2">"Coloured" Draw +2</a>] or Chaos Card [e.g.: <a href="#crazy-8s-slap">Slap</a>, <a href="#crazy-8s-united-we-fall">United We Fall</a>].</li>
+<li>Can be used against all <a href="#glossary:draw">Draw Effect</a> Cards, regardless of if it’s an Action Class Card [e.g.: <a href="#karma-draw-2">"Coloured" Draw +2</a>] or Chaos Card [e.g.: <a href="#karma-slap">Slap</a>, <a href="#karma-united-we-fall">United We Fall</a>].</li>
 </ul>
 </div>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
-<li>Being the Highest-Level Counter Class Chaos Card [Lv4], the next Player Cannot use another Counter Class Chaos Card [such as <a href="#crazy-8s-nou">Nou</a>] against King’s Knight.</li>
+<li>Being the Highest-Level Counter Class Chaos Card [Lv4], the next Player Cannot use another Counter Class Chaos Card [such as <a href="#karma-nou">Nou</a>] against King’s Knight.</li>
 <li>However, the next Player Can still <a href="#glossary:respond-in-kind">Respond in Kind</a>.</li>
 </ul>
 </div>
@@ -7233,7 +7309,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>LAST RESORT MEASURE EXCEPTION:</strong>
 <ul>
-<li>You May still Play <a href="#crazy-8s-queens-knight">Queen's Knight's</a> Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
+<li>You May still Play <a href="#karma-queens-knight">Queen's Knight's</a> Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
 </ul>
 </div>
 </li>
@@ -7250,12 +7326,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-mercy">
+<div id="karma-mercy">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7282,12 +7358,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-not-me">
+<div id="karma-not-me">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7311,7 +7387,7 @@ type: "cards"
 <li><strong><a href="#glossary:targeted">Group Targeted</a>:</strong> Reveal this Card to be shielded from the Effects.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -7326,7 +7402,7 @@ type: "cards"
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
 <li>Cannot <a href="#glossary:counter">Counter</a> <a href="#anti-fun">Anti-Fun<\a> if played as Your Last Card.</li>
-<li>Can <a href="#glossary:counter">Counter</a> <a href="#crazy-8s-nou">Nou</a>.</li>
+<li>Can <a href="#glossary:counter">Counter</a> <a href="#karma-nou">Nou</a>.</li>
 </ul>
 </div>
 <div class=restriction-box>
@@ -7336,12 +7412,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-nou">
+<div id="karma-nou">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7370,11 +7446,11 @@ type: "cards"
 <li><strong><span style="color: #3b82f6;">GROUP TARGETED:</span></strong> Reveal this Card to be shielded from the Effects.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Play this Card Last as a <a href="#crazy-8s-pure-chaos">Pure Chaos Card</a> to pre-emptively <a href="#glossary:counter">Counter</a> <a href="#crazy-8s-anti-fun"><a href="#anti-fun">Anti-Fun<\a></a> and perform an Official Undefeatable Victory!</li>
+<li>Play this Card Last as a <a href="#karma-pure-chaos">Pure Chaos Card</a> to pre-emptively <a href="#glossary:counter">Counter</a> <a href="#karma-anti-fun"><a href="#anti-fun">Anti-Fun<\a></a> and perform an Official Undefeatable Victory!</li>
 </ul>
 </div>
 </li>
@@ -7385,17 +7461,17 @@ type: "cards"
 <div class=restriction-box>
 <strong>RESTRICTION NOTES:</strong>
 <ul>
-<li>Cannot Counter <a href="#crazy-8s-not-me">Not Me</a>.</li>
-<li>NOT compatible with Action Class Cards [such as <a href="#crazy-8s-draw-2">Draw +2s</a>].</li>
+<li>Cannot Counter <a href="#karma-not-me">Not Me</a>.</li>
+<li>NOT compatible with Action Class Cards [such as <a href="#karma-draw-2">Draw +2s</a>].</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-outbreak">
+<div id="karma-outbreak">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7437,16 +7513,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pandemic">
+<div id="karma-pandemic">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7489,16 +7565,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-paradigm-shift">
+<div id="karma-paradigm-shift">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7533,12 +7609,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pathogen">
+<div id="karma-pathogen">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7575,16 +7651,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-plague">
+<div id="karma-plague">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7625,16 +7701,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-plague-st">
+<div id="karma-plague-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7670,16 +7746,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-poison">
+<div id="karma-poison">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7708,12 +7784,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-poison-rerelease">
+<div id="karma-poison-rerelease">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7749,16 +7825,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-poison-st">
+<div id="karma-poison-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7789,16 +7865,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-project-insight">
+<div id="karma-project-insight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7831,13 +7907,13 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pure-chaos-any" data-no-search>
-<div id="crazy-8s-pure-chaos">
+<div id="karma-pure-chaos-any" data-no-search>
+<div id="karma-pure-chaos">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7858,12 +7934,12 @@ type: "cards"
 </ol>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pure-chaos-reverse">
+<div id="karma-pure-chaos-reverse">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7905,12 +7981,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pure-chaos-skip">
+<div id="karma-pure-chaos-skip">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7946,12 +8022,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-pure-chaos-shuffle-hands">
+<div id="karma-pure-chaos-shuffle-hands">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -7988,13 +8064,13 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-queens-knight">
+<div id="karma-queens-knight">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8022,8 +8098,8 @@ type: "cards"
 </ul>
 </div>
 <li>Discard any Chaos Card in Your Hand.</li>
-<li>That Card now becomes a “Legally <a href="#glossary:stackable">Stackable</a>” <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted"</a> Card, continuing the <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> in Play.</li>
-<li>Follow the Rules for the <a href="#crazy-8s-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card.</li>
+<li>That Card now becomes a “Legally <a href="#glossary:stackable">Stackable</a>” <a href="#karma-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted"</a> Card, continuing the <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> in Play.</li>
+<li>Follow the Rules for the <a href="#karma-chaos-draw-10-specific-targeted">Chaos Draw +10 Specific Targeted</a> Card.</li>
 </ol>
 </li>
 <li>Queen's Knight's Taxes Effect:
@@ -8039,7 +8115,7 @@ type: "cards"
 <li>Follow the Rules for the Previous Card.</li>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -8058,7 +8134,7 @@ type: "cards"
 <div class="advanced-box">
 <strong>LAST RESORT MEASURE EXCEPTION:</strong>
 <ul>
-<li>You May still Play <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
+<li>You May still Play <a href="#karma-kings-knight">King's Knight</a>'s Effect this <a href="#glossary:draw">Draw</a> <a href="#glossary:stackable">Stack</a> if You have not yet done so.</li>
 </ul>
 </div>
 </li>
@@ -8068,19 +8144,19 @@ type: "cards"
 <strong>CLASS RESTRICTION NOTES:</strong>
 <ul>
 <li>Cannot be Your last Card.</li>
-<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#crazy-8s-kings-knight">King's Knight</a>'s Effect.</li>
+<li>Cannot be <a href="#glossary:counter">Countered</a>, Except by <a href="#karma-kings-knight">King's Knight</a>'s Effect.</li>
 <li>You Can only use one Royal Knight Effect per Turn, and it Can only be used once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the same Turn You activate a Royal Knight Class Chaos Card; and vice versa.</li>
 <li>You Cannot Go Out with this Card Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-resurrection">
+<div id="karma-resurrection">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8115,12 +8191,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-reverse-stun">
+<div id="karma-reverse-stun">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8146,7 +8222,7 @@ type: "cards"
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like Reverse Stun, <a href="#karma-stun">Stun</a> and <a href="#karma-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
 <li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
@@ -8165,16 +8241,16 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-stun">Stun</a>, <a href="#crazy-8s-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Reverse Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#karma-stun">Stun</a>, <a href="#karma-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-karma-karma-rules#karma-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Reverse Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:karma-skip,karma-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Reverse Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-reverse">Reverse Card</a>.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-karma-cards/karma-reverse">Reverse Card</a>.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -8192,12 +8268,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-roulette">
+<div id="karma-roulette">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8232,12 +8308,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-royal-knights-call-to-arms">
+<div id="karma-royal-knights-call-to-arms">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8280,12 +8356,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-scavenger">
+<div id="karma-scavenger">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8328,12 +8404,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-slap">
+<div id="karma-slap">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8356,11 +8432,11 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#crazy-8s-snap">Snap</a> Chaos Card].
+<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#karma-snap">Snap</a> Chaos Card].
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
-<li>Telling others to "Slap the Table!" is required to make both the Slap & <a href="#crazy-8s-snap">Snap</a> Chaos Cards work interchangably.</li>
+<li>Telling others to "Slap the Table!" is required to make both the Slap & <a href="#karma-snap">Snap</a> Chaos Cards work interchangably.</li>
 </ul>
 </div>
 </li>
@@ -8380,12 +8456,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-snap">
+<div id="karma-snap">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8408,11 +8484,11 @@ type: "cards"
 </div>
 <div class="rules-box">
 <ol>
-<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#crazy-8s-slap">Slap</a> Chaos Card].
+<li>Physically Slap the table and Yell: "Slap the Table!" [Just as You would do for the <a href="#karma-slap">Slap</a> Chaos Card].
 <div class="advanced-box">
 <strong>IMPORTANT:</strong>
 <ul>
-<li>Telling others to "Slap the Table!" is required to make both the <a href="#crazy-8s-slap">Slap</a> & Snap Chaos Cards work interchangably.</li>
+<li>Telling others to "Slap the Table!" is required to make both the <a href="#karma-slap">Slap</a> & Snap Chaos Cards work interchangably.</li>
 </ul>
 </div>
 <ol type="a">
@@ -8436,12 +8512,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloversal-destruction">
+<div id="karma-soloversal-destruction">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8466,7 +8542,7 @@ type: "cards"
 <li>Reveal the top Card:
 <ol type="a">
 <li>If that Card is any Chaos Card [including a face-up Trap Class Chaos Card], the Reality Bomb has been averted, for now... Remove Said Chaos Card from the Game [the cost of survival].</li>
-<li>If that Card is Any Other Type of Card... The Game Ends, and Everyone Loses!!! [See <a href="/01-a-crazy-8s-game-rulebook#victory-conditions-05" class="matrix-link">(01-A) Soloverse – Crazy 8’s (Game Rulebook): Victory Conditions: Rule 5].</a></li>
+<li>If that Card is Any Other Type of Card... The Game Ends, and Everyone Loses!!! [See <a href="/01-a-karma-game-rulebook#victory-conditions-05" class="matrix-link">(01-A) Soloverse – Crazy 8’s (Game Rulebook): Victory Conditions: Rule 5].</a></li>
 </ol>
 </li>
 </ol>
@@ -8490,12 +8566,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloverse-1-of-3-sol">
+<div id="karma-soloverse-1-of-3-sol">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8547,8 +8623,8 @@ type: "cards"
 <ul>
 <li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#karma-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:karma-soloverse-1-of-3-sol,karma-soloverse-2-of-3-ove,karma-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#karma-paradigm-shift">Paradigm Shift</a>, <a href="#karma-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
 <li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
@@ -8570,17 +8646,17 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#karma-black-hole">Black Hole</a>, <a href="#karma-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#karma-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloverse-2-of-3-ove">
+<div id="karma-soloverse-2-of-3-ove">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8631,8 +8707,8 @@ type: "cards"
 <ul>
 <li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#karma-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:karma-soloverse-1-of-3-sol,karma-soloverse-2-of-3-ove,karma-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#karma-paradigm-shift">Paradigm Shift</a>, <a href="#karma-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
 <li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
@@ -8654,17 +8730,17 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#karma-black-hole">Black Hole</a>, <a href="#karma-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#karma-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-soloverse-3-of-3-sol">
+<div id="karma-soloverse-3-of-3-sol">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8720,8 +8796,8 @@ type: "cards"
 <ul>
 <li>All Unification Class Card Effects Cannot be <a href="#glossary:counter">Countered</a>, Including Their Special Victory Condition.</li>
 <li>Cannot be played as a Pure Chaos Card.</li>
-<li>Cannot even be Discarded, by any means [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>].</li>
-<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:crazy-8s-soloverse-1-of-3-sol,crazy-8s-soloverse-2-of-3-ove,crazy-8s-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#crazy-8s-paradigm-shift">Paradigm Shift</a>, <a href="#crazy-8s-double-under">Double Under</a>, etc…].</li>
+<li>Cannot even be Discarded, by any means [e.g.: <a href="#karma-black-hole">Black Hole</a>].</li>
+<li>They Cannot leave Player’s Hands, except by Card Swapping Effects [e.g.: A <a href="#cards:karma-soloverse-1-of-3-sol,karma-soloverse-2-of-3-ove,karma-soloverse-3-of-3-rse">Unification Class Chaos Card Effect</a>, <a href="#karma-paradigm-shift">Paradigm Shift</a>, <a href="#karma-double-under">Double Under</a>, etc…].</li>
 <li>You Can only use 1 Unification Effect per Turn, and it Can only be used Once each Turn; however, You Can use it on additional Turns afterwards.</li>
 <li>You Cannot use another Chaos Card on the Same Turn You activate a Unification Class Chaos Card; and vice versa.</li>
 <li>All Unification Class Chaos Cards Cannot Affect the same Players two Activations in a row; regardless of who is the User and who is the <a href="#glossary:targeted">Target</a>.</li>
@@ -8743,17 +8819,17 @@ type: "cards"
 <strong>PENALTY NOTES:</strong>
 <ul>
 <li>There are 3 Unification Class Chaos Cards in the Deck at the Start of the game. If the Deck does NOT contain the correct amount of Unification Class Chaos Cards when compared to the amount revealed, someone has played Theirs incorrectly – either by Discarding or NOT Revealing it.</li>
-<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#crazy-8s-black-hole">Black Hole</a>, <a href="#crazy-8s-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#crazy-8s-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>If someone is found to have either Illegally Discarded [e.g.: <a href="#karma-black-hole">Black Hole</a>, <a href="#karma-discard-chaos-cards">Discard Chaos Cards</a>] or NOT Revealed Their Unification Class Chaos Card [during the Effect of the <a href="#karma-call-of-the-soloverse">Call of the Soloverse</a> Trap Class Chaos Card], they Must Forfeit Their next 5 <a href="#glossary:playable-turn">Playable Turns</a>.</li>
 <li>Then Retrieve the Unification Class Chaos Card from the Discards and give it to a Player with the Least amount of Unification Class Chaos Cards in Their Hand.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-state-of-flux">
+<div id="karma-state-of-flux">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8793,12 +8869,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-stinger">
+<div id="karma-stinger">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8829,16 +8905,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-stinger-st">
+<div id="karma-stinger-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8874,16 +8950,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-stun">
+<div id="karma-stun">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8909,7 +8985,7 @@ type: "cards"
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, Stun and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#karma-reverse-stun">Reverse Stun</a>, Stun and <a href="#karma-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
 <li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
@@ -8928,16 +9004,16 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#karma-reverse-stun">Reverse Stun</a>, <a href="#karma-super-stun">Super Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-karma-karma-rules#karma-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:karma-skip,karma-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-skip">Skip</a> Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-karma-cards/karma-skip">Skip</a> Card.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -8955,12 +9031,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-super-stun">
+<div id="karma-super-stun">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -8986,7 +9062,7 @@ type: "cards"
 <div class="tip-box">
 <strong>TIP:</strong>
 <ul>
-<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and <a href="#crazy-8s-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
+<li>When <a href="#glossary:stackable">Stacking</a> Chaos Cards Like <a href="#karma-reverse-stun">Reverse Stun</a>, <a href="#karma-stun">Stun</a> and <a href="#karma-super-stun">Super Stun</a>, literally Pile the Cards on top of each other in front of the <a href="#glossary:targeted">Targeted</a> Player.</li>
 <li>Then when Their next <a href="#glossary:playable-turn">Playable Turn</a> arrives, only <a href="#glossary:deactivate">Deactivate</a> the Top Card.</li>
 </ul>
 </div>
@@ -9005,16 +9081,16 @@ type: "cards"
 <div class="compatibility-box">
 <strong>COMPATIBILITY NOTES:</strong>
 <ul>
-<li>Not only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#crazy-8s-reverse-stun">Reverse Stun</a>, <a href="#crazy-8s-stun">Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
-<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-crazy-8s-crazy-8s-rules#crazy-8s-important-notes-03">Important Notes: Rule 3</a>].
+<li>Not only does Super Stun <a href="#glossary:stackable">Stack</a> with itself, but it also <a href="#glossary:stackable">Stacks</a> with <a href="#karma-reverse-stun">Reverse Stun</a>, <a href="#karma-stun">Stun</a> and other Card Effects that prevent <a href="#glossary:playable-turn">Playable Turns</a>.</li>
+<li>When this happens, the last Card played Must be <a href="#glossary:finalise">Finalised</a> before the previous one can be [See: <a href="/games/01-a-karma-karma-rules#karma-important-notes-03">Important Notes: Rule 3</a>].
 <div class="example-box">
 <strong>EXAMPLE:</strong>
 <ul>
-<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:crazy-8s-skip,crazy-8s-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
+<li>If the <a href="#glossary:targeted">Targeted</a> Player has a <a href="#cards:karma-skip,karma-pure-chaos-skip">Skip</a> or <a href="#glossary:draw">Draw Effect</a> Card used on them before Stun can <a href="#glossary:deactivate">Deactivate</a>, it will delay This Card's <a href="#glossary:deactivate">Deactivation</a> for each additional Card Effect.</li>
 </ul>
 </div>
 </li>
-<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-crazy-8s-cards/crazy-8s-skip">Skip</a> Card.</li>
+<li>Once <a href="#glossary:finalise">Finalised</a>, and a Colour is Chosen, the Next Player May Play any Coloured <a href="#/games/01-a-karma-cards/karma-skip">Skip</a> Card.</li>
 </ul>
 </div>
 <div class="two-player-note-box">
@@ -9032,12 +9108,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-toxin-st">
+<div id="karma-toxin-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9073,16 +9149,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-united-we-fall">
+<div id="karma-united-we-fall">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9116,12 +9192,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-vaccine">
+<div id="karma-vaccine">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9157,12 +9233,12 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-venom">
+<div id="karma-venom">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9198,16 +9274,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-venom-st">
+<div id="karma-venom-st">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9243,16 +9319,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-virus">
+<div id="karma-virus">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9289,16 +9365,16 @@ type: "cards"
 <div class="advanced-box">
 <strong>COUNTERING NOTES:</strong>
 <ul>
-<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#crazy-8s-cure">Cure's</a> Effect.</li>
+<li>Can only be <a href="#glossary:counter">Countered</a> by <a href="#karma-cure">Cure's</a> Effect.</li>
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>
 
-<div id="crazy-8s-white-hole">
+<div id="karma-white-hole">
 <div class="rules-box">
 <div class="card-top-section">
 <div class="rules-box">
@@ -9333,7 +9409,7 @@ type: "cards"
 </div>
 </ol>
 </li>
-<li>Or simply Play as any Type of <a href="#crazy-8s-pure-chaos-any">Pure Chaos Card</a>.</li>
+<li>Or simply Play as any Type of <a href="#karma-pure-chaos-any">Pure Chaos Card</a>.</li>
 </ol>
 </li>
 </ol>
@@ -9344,7 +9420,7 @@ type: "cards"
 </ul>
 </div>
 <div class="return-link-wrapper">
-<a href="#crazy-8s-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
+<a href="#karma-cards-contents" class="return-link">🔝 Return to 📋 RULEBOOK CONTENTS A-Z</a>
 </div>
 </div>
 </div>

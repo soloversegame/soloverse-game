@@ -239,6 +239,34 @@ const renderedGames = await Promise.all(
     };
   })
 );
+
+// 4. Pre-evaluate component availability metrics to keep the HTML template clean
+const finalizedGames = renderedGames.map((game) => {
+  const componentCount = [
+    game.RulesComponent,
+    game.CardsComponent,
+    game.SoloComponent,
+    game.VariationComponent,
+    game.TeamComponent,
+  ].filter(Boolean).length;
+
+  const isSingleColumnDefault = componentCount <= 1;
+
+  let initialLayout = "rules-cards";
+  if (isSingleColumnDefault) {
+    if (game.RulesComponent) initialLayout = "rules-only";
+    else if (game.CardsComponent) initialLayout = "cards-only";
+    else if (game.SoloComponent) initialLayout = "solo-only";
+    else if (game.VariationComponent) initialLayout = "variation-only";
+    else if (game.TeamComponent) initialLayout = "team-only";
+  }
+
+  return {
+    ...game,
+    isSingleColumnDefault,
+    initialLayout
+  };
+});
 ---
 
 <!DOCTYPE html>
@@ -398,73 +426,51 @@ const renderedGames = await Promise.all(
                 <div 
                     id={`vault-${game.id}`} 
                     class={`game-panel ${index === 0 ? '' : 'hidden'}`} 
-                    data-active-layout={game.initialLayout}
+                    data-game-id={game.id}
+                    data-main-slot={game.defaultMain}
+                    data-side-slot={game.defaultSide}
                 >
-                   <div class="panel-accent-header" style={`border-left: 6px solid ${game.boxColor}; background: #16171e; padding: 15px; border-radius: 4px; margin-bottom: 20px;`}>
+                    <div class="panel-accent-header" style={`border-left: 6px solid ${game.boxColor}; background: #16171e; padding: 15px; border-radius: 4px; margin-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;`}>
                         <h2 style="margin: 0; color: #fff;">{game.title} - Operational Database</h2>
-                    
+    
                         {!game.isSingleColumnDefault && (
-                            <div style="position: relative;" class="layout-menu-container">
-                                <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
-                                    📋 View Options
-                                </button>
-
-                                {/* Stylized Dropdown Container matching your native rules layout cleanly */}
-                                <div class="layout-dropdown rules-popup-box hidden">
-                                    <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
-                                        Select Layout Matrix
+                            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                                {/* MAIN VIEW SELECTOR */}
+                                <div style="position: relative;" class="layout-menu-container">
+                                    <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
+                                        📖 Main View
+                                    </button>
+                                    <div class="layout-dropdown rules-popup-box hidden">
+                                        <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
+                                            Select Main Panel
+                                        </div>
+                                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                                            {Rules && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="rules">📜 Game Rulebook</button>}
+                                            {Cards && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="cards">🃏 Card Definitions</button>}
+                                            {hasSoloCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="solo">🕹️ Solo Mode</button>}
+                                            {hasVariationCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="variation">🃏 Variations</button>}
+                                            {hasTeamCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="main" data-slot="team">🤝 Team Rules</button>}
+                                        </div>
                                     </div>
-                                    <div style="display: flex; flex-direction: column; gap: 8px;">
-                                        {Rules && Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-cards">
-                                                Standard: Game + Cards
-                                            </button>
-                                        )}
-                                        {hasSoloCapability && Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="solo-cards">
-                                                Solo Mode + Cards
-                                            </button>
-                                        )}
-                                        {Rules && hasSoloCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-solo">
-                                                Game + Solo Mode
-                                            </button>
-                                        )}
-                                        {Rules && hasVariationCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-variation">
-                                                Game + Game Variation Rules
-                                            </button>
-                                        )}
-                                        {Rules && hasTeamCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-team">
-                                                Game + Team Rules
-                                            </button>
-                                        )}
-                                        {Rules && (
-                                            <button class="layout-opt-btn popup-item" data-view="rules-only">
-                                                Only Game Rules
-                                            </button>
-                                        )}
-                                        {Cards && (
-                                            <button class="layout-opt-btn popup-item" data-view="cards-only">
-                                                Only Card Definitions
-                                            </button>
-                                        )}
-                                        {hasSoloCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="solo-only">
-                                                Only Solo Mode
-                                            </button>
-                                        )}
-                                        {hasVariationCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="variation-only">
-                                                Only Variation Rules
-                                            </button>
-                                        )}
-                                        {hasTeamCapability && (
-                                            <button class="layout-opt-btn popup-item" data-view="team-only">
-                                                Only Team Rules
-                                            </button>
-                                        )}
+                                </div>
+
+                                {/* SIDE VIEW SELECTOR */}
+                                <div style="position: relative;" class="layout-menu-container">
+                                    <button class="theme-btn layout-trigger-btn" style="border-color: #3a3f54;">
+                                        📑 Side View
+                                    </button>
+                                    <div class="layout-dropdown rules-popup-box hidden">
+                                        <div style="font-size: 0.8rem; font-weight: 700; color: #a4a6b5; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; padding-left: 4px;">
+                                            Select Side Panel
+                                        </div>
+                                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                                            <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="none">❌ None (Single View)</button>
+                                            {Rules && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="rules">📜 Game Rulebook</button>}
+                                            {Cards && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="cards">🃏 Card Definitions</button>}
+                                            {hasSoloCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="solo">🕹️ Solo Mode</button>}
+                                            {hasVariationCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="variation">🃏 Variations</button>}
+                                            {hasTeamCapability && <button class="layout-opt-btn slot-opt-btn popup-item" data-target-pane="side" data-slot="team">🤝 Team Rules</button>}
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -826,12 +832,79 @@ const renderedGames = await Promise.all(
                 }
             });
         }
+
+        // ==========================================
+        // 7. SPLIT VIEW MEMORY ENGINE (PER GAME PANEL)
+        // ==========================================
+
+        const STORAGE_KEY = "soloverse_split_views";
+        const savedViews = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+        function applyPanelSlots(panel, mainSlot, sideSlot) {
+            // Prevent duplicate pane selection (if user picks the same slot for both, close side view)
+            if (mainSlot === sideSlot) sideSlot = "none";
+
+            panel.setAttribute("data-main-slot", mainSlot);
+            panel.setAttribute("data-side-slot", sideSlot);
+
+            // Highlight active buttons in both dropdowns
+            panel.querySelectorAll(".slot-opt-btn").forEach((btn) => {
+                const pane = btn.getAttribute("data-target-pane");
+                const slot = btn.getAttribute("data-slot");
+                const isActive = (pane === "main" && slot === mainSlot) || (pane === "side" && slot === sideSlot);
+                btn.classList.toggle("active-opt", isActive);
+            });
+        }
+
+        // 1. Restore saved views per game on page load
+        document.querySelectorAll(".game-panel").forEach((panel) => {
+            const gameId = panel.getAttribute("data-game-id");
+            const defaultMain = panel.getAttribute("data-main-slot") || "rules";
+            const defaultSide = panel.getAttribute("data-side-slot") || "cards";
+            const saved = savedViews[gameId];
+
+            applyPanelSlots(
+                panel,
+                saved?.main || defaultMain,
+                saved?.side || defaultSide
+            );
+        });
+
+        // 2. Handle Main / Side dropdown clicks and save per game
+        document.querySelectorAll(".slot-opt-btn").forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                const panel = btn.closest(".game-panel");
+                const gameId = panel.getAttribute("data-game-id");
+                const targetPane = btn.getAttribute("data-target-pane");
+                const chosenSlot = btn.getAttribute("data-slot");
+
+                let mainSlot = panel.getAttribute("data-main-slot");
+                let sideSlot = panel.getAttribute("data-side-slot");
+
+                if (targetPane === "main") mainSlot = chosenSlot;
+                if (targetPane === "side") sideSlot = chosenSlot;
+
+                applyPanelSlots(panel, mainSlot, sideSlot);
+
+                // Save to localStorage for this specific game
+                savedViews[gameId] = {
+                    main: panel.getAttribute("data-main-slot"),
+                    side: panel.getAttribute("data-side-slot"),
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(savedViews));
+
+                // Close dropdown menu
+                btn.closest(".layout-dropdown")?.classList.add("hidden");
+            });
+        });
+
     </script>
 
 </body>
 </html>
 
-=== FILE: src/styles/global.css ===
+=== FILE: src/styles.css ===
 
 .hero-center {
   display: flex;
@@ -1025,59 +1098,38 @@ header {
   }
 }
 
-/* INTERACTIVE RENDERING STATE ENGINE CONTROLLER (2-COLUMN SPLIT VIEWS) */
-[data-active-layout="rules-cards"] .view-slot-rules,
-[data-active-layout="rules-cards"] .view-slot-cards { display: flex !important; }
-
-[data-active-layout="solo-cards"] .view-slot-solo,
-[data-active-layout="solo-cards"] .view-slot-cards { display: flex !important; }
-
-[data-active-layout="rules-solo"] .view-slot-rules,
-[data-active-layout="rules-solo"] .view-slot-solo { display: flex !important; }
-
-[data-active-layout="rules-variation"] .view-slot-rules,
-[data-active-layout="rules-variation"] .view-slot-variation { display: flex !important; }
-
-[data-active-layout="rules-team"] .view-slot-rules,
-[data-active-layout="rules-team"] .view-slot-team { display: flex !important; }
-
-/* AUTOMATIC SINGLE-COLUMN DROPOUT MECHANICS */
-.split-view.flex-layout-engine.single-column {
+/* MAIN SLOT VISIBILITY & POSITION */
+[data-main-slot="rules"] .view-slot-rules,
+[data-main-slot="cards"] .view-slot-cards,
+[data-main-slot="solo"] .view-slot-solo,
+[data-main-slot="variation"] .view-slot-variation,
+[data-main-slot="team"] .view-slot-team {
   display: flex !important;
-  flex-direction: column !important;
-  height: auto !important;
+  order: 1;
 }
-.split-view.flex-layout-engine.single-column .content-block {
+
+/* SIDE SLOT VISIBILITY & POSITION */
+[data-side-slot="rules"] .view-slot-rules,
+[data-side-slot="cards"] .view-slot-cards,
+[data-side-slot="solo"] .view-slot-solo,
+[data-side-slot="variation"] .view-slot-variation,
+[data-side-slot="team"] .view-slot-team {
   display: flex !important;
+  order: 2;
+}
+
+/* SINGLE-COLUMN EXPANSION WHEN SIDE VIEW IS INACTIVE ("none") */
+[data-side-slot="none"] .content-block {
+  flex: 1 1 100% !important;
   overflow-y: visible !important;
   height: auto !important;
   box-shadow: none !important;
 }
 
-/* Explicit single-view rules when manually toggled from options dropdown */
-[data-active-layout="rules-only"] .view-slot-rules { display: flex !important; flex: 1 1 100% !important; }
-[data-active-layout="cards-only"] .view-slot-cards { display: flex !important; flex: 1 1 100% !important; }
-[data-active-layout="solo-only"] .view-slot-solo { display: flex !important; flex: 1 1 100% !important; }
-[data-active-layout="variation-only"] .view-slot-variation { display: flex !important; flex: 1 1 100% !important; }
-[data-active-layout="team-only"] .view-slot-team { display: flex !important; flex: 1 1 100% !important; }
-
-[data-active-layout="rules-only"] .split-view.flex-layout-engine,
-[data-active-layout="cards-only"] .split-view.flex-layout-engine,
-[data-active-layout="solo-only"] .split-view.flex-layout-engine,
-[data-active-layout="variation-only"] .split-view.flex-layout-engine
-[data-active-layout="team-only"] .split-view.flex-layout-engine {
+[data-side-slot="none"] .split-view.flex-layout-engine {
   display: flex !important;
   flex-direction: column !important;
   height: auto !important;
-}
-[data-active-layout="rules-only"] .content-block,
-[data-active-layout="cards-only"] .content-block,
-[data-active-layout="solo-only"] .content-block,
-[data-active-layout="variation-only"] .content-block,
-[data-active-layout="team-only"] .content-block {
-  overflow-y: visible !important;
-  height: auto !important;
-  box-shadow: none !important;
 }
 
 /* ==========================================================================
@@ -1406,6 +1458,13 @@ header {
   background: #2a2d3d !important;
   border-color: #3b82f6 !important;
   color: #3b82f6 !important;
+}
+
+.layout-opt-btn.active-opt {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.18);
+  color: #ffffff;
+  font-weight: 600;
 }
 
 /* ==========================================================================
@@ -1927,7 +1986,71 @@ header {
   }
 }
 
-=== FILE: src/data/GlossaryModal.astro ===
+=== FILE: src/games/[slug].astro ===
+
+---
+import '../../styles/global.css';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const games = await getCollection('games');
+  return games.map((game) => ({
+    params: { slug: game.id },
+    props: { game },
+  }));
+}
+
+const { game } = Astro.props;
+const { Content } = await render(game);
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{game.data.title}</title>
+  </head>
+  <body>
+    <div class="vault-container">
+      <div class="game-panel">
+        <div class="content-block">
+          <article class="text-layer">
+            <Content />
+          </article>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+=== FILE: src/layouts/layout.astro ===
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro Basics</title>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>
+
+=== FILE: src/components/GlossaryModal ===
 
 ---
 // src/components/GlossaryModal.astro
@@ -2241,1842 +2364,214 @@ header {
   });
 </script>
 
-=== FILE: src/data/glossary.ts ===
+=== FILE: src/components/RulebookSearch.astro ===
 
- export interface Subtype {
-  name: string;
-  description: string;
-  nested?: string[]; // Optional nested bullet points
-}
+---
+// src/components/RulebookSearch.astro
+---
 
-export interface GlossaryEntry {
-  title: string;
-  definition: string;
-  subtypes?: Subtype[]; // The '?' means other terms don't need this field at all
-  example?: string; // Optional field—no nulls needed on other terms
-  searchable?: boolean; // Optional field to indicate if the term should be searchable
-}
+<div class="soloverse-search-wrapper">
+  <div class="search-controls-row">
+    <select class="soloverse-game-filter" aria-label="Filter by game">
+      <option value="all">All Games & Glossary</option>
+      <option value="glossary">Glossary Terms Only</option>
+    </select>
 
-export const glossary: Record<string, GlossaryEntry> = {
-  "draw": {
-    title: "Draw",
-    definition: "Take Cards from the Deck, while following Trap Effects."
-  },
-  "deal": {
-    title: "Deal",
-    definition: "Take Cards from the Deck, while ignoring all Trap Effects."
-  },
-  "playable-turn": {
-    title: "Playable Turn",
-    definition: "Start Your Turn while NOT facing Card Effects, allowing You to chose any Card You want to Play."
-  },
-  "miss-their-turn": {
-    title: "Miss Their Turn",
-    definition: "A Card Effect that prevents You from Playing that Turn. Generally additional Effects like Draw Effects are added, but not always."
-  },
-  // Complex term with subtypes and nested lists
-  "targeted": {
-    title: "Targeted",
-    definition: "A Card Effect that affects another Player or Card Effect.",
-    subtypes: [
-      {
-        name: "Targeting Types",
-        description: "",
-        nested: [
-          '<strong>Self Targeting:</strong> Only You are affected.',
-          '<strong>Next Targeting:</strong> The Next Player in Play Order.',
-          '<strong>Group Targeting:</strong> Everyone in the Game.',
-          '<strong>Specific Targeting:</strong> A Specific Player of Your Choice.'
-        ]
-      },
-      {
-        name: "Unique Targeting Types",
-        description: "",
-        nested: [
-          '<strong>Victory Targeting:</strong> This is what <strong>"Anti-Fun"</strong> uses to stop someone from Winning.',
-          '<strong>Unknown Targeting:</strong> Multiple Targeting Types available.',
-          '<strong>Assassin Targeting:</strong> Only Targets the Effects of the Assassin Chaos Card.',
-          '<strong>Conceptual Targeting:</strong> Targets the Rules of the Game.'
-        ]
-      }
-    ]
-  },
-  "stackable": {
-    title: "Stackable",
-    definition: "A Card that can be Played to continue and build the Effect onto another Player."
-  },
-  "respond-in-kind": {
-    title: "Respond in Kind",
-    definition: 'The action of placing a Playable Card that allows You to <a href="#glossary:stackable">Stack</a> an Effect onto another Player or <a href="#glossary:counter">Counter</a> that Effect back at the previous Player. Responding in Kind is NOT considered a Playable Turn.'
-  },
-  "counter": {
-    title: "Counter",
-    definition: "A Card Effect that generally throws a Counterable Effect back at the Player that Targeted You. Some Counter Effects prevent certain Game Conditions.",
-    example: '<strong>"Anti-Fun"</strong> allows You to cancel a Player\'s Win.'
-  },
-  "reveal": {
-    title: "Reveal",
-    definition: "Show a Card from Your Hand, generally to Activate a Counter Effect.",
-    example: '<strong>"Nou"</strong> allows You to Reveal it to be excluded from a Group Targeting Effect.'
-  },
-  "deactivate": {
-    title: "Deactivate",
-    definition: "A sub-stage of certain Card Effects that sits between Their Activation and Finalisation. These Chaos Card Effects stay in Play, then, when certain Conditions have been fulfilled, They Deactivate. At which point They are Finalised and placed on the Discards."
-  },
-  "finalise": {
-    title: "Finalise",
-    definition: "The resolution of Card Effects."
-  },
-  "emulated": {
-    title: "Emulated",
-    definition: "A Card Property, Class, or Targeting Type that a Card officially operates as in a specific Game Mode, even if the physical Card's printed icon or layout does not display it.",
-    example: 'In <strong>Deck-Builder</strong>, <strong>"Discard Chaos Cards"</strong> is Emulated as <strong>Specific Targeting</strong>; in 2-Player <strong>Crazy 8\'s</strong>, a Card placed upside-down in the Deck is Emulated as a <strong>Trap Class</strong> Chaos Card.'
-  },
-  "what-are-the-coloured-boxes": {
-    title: "What are the Coloured Boxes?",
-    definition: "Please note that each Box represents part of the Soloverse, that is to say, different Games You can Play with this one Deck. Soloverse allows you to focus on a Game Style that Suits Your Group the Most. Here at Soloverse, however, we recommend beginning with [01-A] Crazy 8's [Tutorial] as that's the Game Everyone knows.",
-    searchable: false
-  },
-  "how-to-use-the-rulebook-hub": {
-    title: "How to Use the Rulebook Hub",
-    definition: "Once a Game has been selected from the Coloured Boxes below, You will find 2 specific Rulebook Types split across the Screen:",
-    subtypes: [
-      {
-        name: "Rulebook Types",
-        description: "",
-        nested: [
-          '<strong>On the Left/Top:</strong> XX Soloverse - GAME NAME [Game Rulebook]. This Rulebook explains how to Play the Chosen Game.',
-          '<strong>On the Right/Bottom:</strong> XX Soloverse - GAME NAME [Definitions Rulebook]. This Rulebook explains what each Card in the Game does.'
-        ]
-      },
-      {
-        name: "Further Notes",
-        description: "",
-        nested: [
-          'Since my Card Rules are Digital, I am able to alter their Definitions, both allowing me to Balance them & allow Me to add more Game Modes over Time, expanding how much fun You can have in the Soloverse!',
-          'Also know that each additional Game that has been added to the Game, has kept the Card Definitions as close to the Originals in Crazy 8\'s as possible.'
-        ]
-      }
-    ],
-    searchable: false
-  },
-  "how-to-use-the-search-function": {
-    title: "How to Use the Search Function",
-    definition: "We have also added 2 \"SEARCH\" Bars, one above the Coloured Boxes and one below the Coloured Boxes [but also above the Rulebooks themselves]. This allows You to Search for any Glossary Term or Card Definition across all of the Soloverse Games. You can even filter these results by the specific Game that You are Playing without needing to use the Rulebook itself.",
-    searchable: false
-  },
-  "how-to-use-the-modal-windows": {
-    title: "Popup Window Reference Links",
-    definition: "Just like these Introductory Notes, Inside these Rulebooks are Links to Glossary Terms and Card Definitions. Clicking on these Links will open a Popup Window with the Definition of the Glossary Term or full Definition Rules for the Card Name You Clicked on.",
-    searchable: false
-  },
-  "how-to-use-the-split-screen-function": {
-    title: "How to Use the Split Screen Rulebook Function",
-    definition: "Finally, You'll also find a \"VIEW OPTIONS\" Button on the Top Right of each Rulebook Title. This Button will allow you to choose a variety of Rulebook View Layouts, including:",
-    subtypes: [
-      {
-        name: "Rulebook Types",
-        description: "",
-        nested: [
-          '<strong>Standard: Game Rules and Card Rules</strong> This is the Default Layout, and is the most useful for referencing both the Game Rules and the Card Definitions at the same time while learning the Game Basics.',
-          '<strong>Only Game Rules:</strong> Just the Specific Game\'s Rules.',
-          '<strong>Only Card Definitions:</strong> Just the Specific Game\'s Card Definitions. You will mostly likely end up only needing this Rulebook after You\'ve Learned the Game Rules.'
-        ]
-      },
-    ],
-    searchable: false
-  },
-  "deck-builder-level-up-deck": {
-    title: "What is Your Level Up Deck?",
-    definition: "A Side Deck consisting of [from Bottom to Top]: A random Chaos Draw +5, A random Chaos Draw +4, A random Chaos Draw +3. A random Chaos Draw +2. You May only Flip over the Top Card of Your Level Up Deck.",
-  },
-  "deck-builder-personal-deck": {
-    title: "What is Your Personal Deck?",
-    definition: "Your own Deck that starts with the Numbers 0-9, Reverse, Skip and Draw +2. It is upgraded by Buying Chaos Cards and Higher XP Cards from the 4 Tiered-Trade Rows and by Scrapping Lower Valued Cards.",
-  },
-  "deck-builder-draw": {
-    title: "Draw",
-    definition: "Take Cards from Your Personal Deck."
-  },
-  "deck-builder-personal-discards": {
-    title: "What are Your Personal Discards?",
-    definition: "Your own Discard Pile where the Cards You Buy, You Play and Discard go to. When Your Personal Deck is empty, Shuffle Your Personal Discards to re-form Your Personal Deck.",
-  },
-  "deck-builder-discard": {
-    title: "Discarding in the Deck-Builder",
-    definition: "Separate from Playing, Discarded Cards go to Your Personal Discards. Discarding Chaos Cards is considered a Cost to Buy from the Tiered 3-4 Trade Rows and Level Up Deck. As the Name suggests, you do not Play These Chaos Cards, but Discard them. Therefore You do not also receive Their Effects.",
-  },
-  "deck-builder-scrap": {
-    title: "Scrapping in the Deck-Builder",
-    definition: "Scrapping a Card removes it from the Game. Scrapping Lower Valued Cards from Your Personal Deck Strengthens it. Scrapping High Valued Cards from the Trade Rows before an Opponent can Claim it is highly Strategic.",
-  },
-  "deck-builder-table-card": {
-    title: "Table Cards in the Deck-Builder",
-    definition: "These Cards are Played face-up in front of You when either Gained from the Trade Rows or Drawn from the Deck. They will stay there until Activated or Discard by another Card Effect.",
+    <div class="search-input-box">
+      <span class="search-icon">🔍</span>
+      <input
+        type="search"
+        class="soloverse-search-input"
+        placeholder="Search terms, cards, or rules..."
+        autocomplete="off"
+      />
+      <button class="soloverse-search-clear" aria-label="Clear search" style="display: none;">✕</button>
+    </div>
+  </div>
+
+  <div class="soloverse-search-results search-results-dropdown hidden"></div>
+</div>
+
+<script>
+  import { glossary } from "../data/glossary";
+
+  interface SearchItem {
+    type: "glossary" | "section";
+    gameId: string;
+    key: string;
+    title: string;
+    subtitle: string;
+    searchText: string;
   }
-};
 
-=== FILE: src/content/games/02-karma-rules.md ===
+  function buildSearchData() {
+    const items: SearchItem[] = [];
+    const games: { id: string; name: string }[] = [];
+    const seenKeys = new Set<string>();
 
----
-gameId: "02-karma"
-title: "02 Soloverse Karma Game Rules"
-type: "rules"
----
+    // 1. Index all Glossary terms from glossary.ts
+    for (const [key, entry] of Object.entries(glossary)) {
+      if (entry.searchable === false) continue; // Skip non-searchable help entries
+      const plainDef = entry.definition.replace(/<[^>]*>/g, " ");
+      const subText = entry.subtypes
+        ? entry.subtypes.map((s) => `${s.name} ${s.description} ${(s.nested || []).join(" ")}`).join(" ")
+        : "";
 
-<div class="meta-tag">👥 Ages 8+, 2-10 Players • v14.0.0</div>
+      items.push({
+        type: "glossary",
+        gameId: "glossary",
+        key,
+        title: entry.title,
+        subtitle: "Glossary Term",
+        searchText: `${entry.title} ${plainDef} ${subText}`.toLowerCase(),
+      });
+    }
 
-<!-- INDEX JUMP MATRIX A-Z -->
-<nav class="matrix-toc-box" aria-label="Platform Navigation">
-<a href="/" class="hub-link-button">📂 Return to Rulebook Hub</a>
-</nav>
+    // 2. Index all rendered Cards & Rule sections from the DOM
+    document.querySelectorAll(".vault-panels-holder .game-panel").forEach((panel) => {
+      const panelId = panel.id;
+      const gameHeading = panel.querySelector(".panel-accent-header h2")?.textContent || "";
+      const gameName = gameHeading.replace(" - Operational Database", "").trim();
 
-<div id="karma-game-rules-contents"></div>
-<div class="matrix-toc-box">
-<h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS:</span></h2>
-<ul class="matrix-toc-sub-grid">
-<li class="matrix-item-heading">
-<a href="#karma-object" class="matrix-link">OBJECT</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-setup" class="matrix-link">SETUP</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-expansion-setup" class="matrix-link">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-how-to-play" class="matrix-link">HOW TO PLAY</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-going-out" class="matrix-link">GOING OUT</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-finishing-the-game" class="matrix-link">FINISHING THE GAME</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-victory-conditions" class="matrix-link">VICTORY CONDITIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-scoring-winning" class="matrix-link">SCORING - WINNING THE GAME</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-important-notes" class="matrix-link">IMPORTANT NOTES</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-turn-overview-definitions" class="matrix-link">TURN OVERVIEW</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-compat-expansions" class="matrix-link">COMPATIBLE EXPANSIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-glossary" class="matrix-link">GLOSSARY</a>
-</li>
-</ul>
-</div>
+      if (panelId && gameName) {
+        games.push({ id: panelId, name: gameName });
+      }
 
-<!-- OBJECT -->
-<div id="karma-object">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">OBJECT</span></h4>
-<div class="rules-box">
-<ul>
-<li>This game follows and enhances Karma’s style of “Card Shedding” Play, meaning Players have to get rid of their Cards and the Game continues until the last Player is left – who is the only Loser.</li>
-<li>For those wanting a more Decisive Victory, see: <a href="#karma-scoring-winning">Scoring – Winning The Game</a>.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      panel.querySelectorAll("[id]").forEach((el) => {
+        const id = el.id;
+        if (!id || id.startsWith("vault-") || id.endsWith("-contents") || el.hasAttribute("data-no-search") || seenKeys.has(id)) return;
 
-<!-- SETUP -->
-<div id="karma-setup">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">SETUP</span></h4>
-<div class="rules-box">
-<ol>
-<li>Then choose which Optional Expansions will be used in the Game.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>If you have added any <a href="#karma-compat-expansions">Optional Expansions</a>, check if they have any <a href="#karma-expansion-setup">Additional Setup Rules</a>.</li>
-</ul>
-</div>
-</li>
-<li>Choose who <a href="#glossary:deal">Deals</a> first [alternate the Dealer clockwise after each game].</li>
-<li>Shuffle the Deck and <a href="#glossary:deal">Deal</a> one Card Face-Down to all Players, repeating until everyone has 6 Cards Face-Down in front of them.</li>
-<li>Then do so again but with Face-Up Cards and place them on top of Player’s Face-Down Cards.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>Your Face-Up and Face-Down Cards now form Your “Table Cards”.</li>
-</ul>
-</div>
-</li>
-<li>Next, <a href="#glossary:deal">Deal</a> 15 Cards to all Players, one Card at a time to form Player’s Hands.</li>
-<li>And finally, place the Deck in the middle of the Table, leaving room for the Discards to go beside it.</li>
-<li>Place the <a href="#card:karma-direction-of-play">Direction Of Play [Blue/Clockwise Side]</a> and the <a href="#card:karma-play-to-the-side-of-the-discards">Play To The Side Of The Discards</a> Chaos Cards Face-Up on either side of the Discards, where everyone can see them [Remember to Flip the <a href="#card:karma-direction-of-play">Direction Of Play</a> Chaos Card it every time a Reverse Effect Activates].</li>
-<li>If using the Core Extension, place <a href="#card:karma-recycle">Recycle</a> Chaos Card Face-Up next to the Deck and Discards, where all Players can reach it.</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        const isCard = el.querySelector(".rules-box") !== null;
+        const isBox = /-(box)$/.test(el.className);
+        const isHeading = /^H[2-4]$/.test(el.tagName);
 
-<div class="image-container">
-<img 
-src="/assets/images/layouts/hand-shedder-setup.webp" 
-alt="Soloverse Karma Game Setup Grid Diagram" 
-loading="lazy"
-/>
-<div class="image-caption">Game Layout.</div>
-</div>
+        if (!isCard && !isBox && !isHeading) return;
 
-<!-- EXPANSION SETUP -->
-<div id="karma-expansion-setup">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
-<div class="rules-box">
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>For a Full List of Compatible Expansions, see <a href="#karma-compat-expansions">Compatible Expansions</a>.</li>
-<li>The following list shows any Compatible Expansions that require additional Setup beyond simply adding to the Deck before initial Shuffling and <a href="#glossary:deal">Dealing</a>.</li>
-</ul>
-</div>
-<ol>
-<strong>OBLIVION EXPANSION:</strong>
-<ol>
-<li>Choose whether or not to include the <a href="#card:karma-royal-knights-call-to-arms">Royal Knights - A Call to Arms</a> Revealing Trap Class Chaos Card.</li>
-</ol>
-<strong>SINGULARITY EXPANSION:</strong>
-<ol>
-<li>Choose whether or not to include the <a href="#card:karma-call-of-the-soloverse">Call of the Soloverse</a> Revealing Trap Class Chaos Card.
-<div class="tip-box">
-<strong>TIP NOTES:</strong>
-<ul>
-<li>Shuffle these 3 Cards into the Deck separately to each other to avoid Drawing more than 1 of them in succession.</li>
-</ul>
-</div>
-</li>
-</ol>
-<strong>BIO-HAZARD EXPANSION:</strong>
-<ol>
-<li>Remove both <a href="#card:karma-poison">Poison</a> Trap Class Chaos Cards from the Core Game, as they have been re-released with a new design in this Expansion Pack.</li>
-</ol>
-<strong>COLOURED EXTENSIONS:</strong>
-<ol>
-<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add them to the Deck before initial Shuffling and Dealing.
-<div class="note-box">
-<strong>TIP:</strong>
-<ul>
-<li>Keep to any 6-8 Colours for a normal game. Add additional Colours if playing with a larger number of Players or if an extended game time is desired.</li>
-</ul>
-</div>
-</li>
-</ol>
-<strong>CONTINGENCY I &amp; II EXPANSIONS:</strong>
-<ol>
-<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add the corresponding Trap Class Chaos Cards for those Colours from the Contingency I &amp; II Expansions to the Deck before initial Shuffling and Dealing.</li>
-</ol>
-<strong>CATACLYSM EXPANSION:</strong>
-<ol>
-<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
-<li>Shuffle the Cataclysm Side Deck and Deal all 6 Ancient Stone Class Chaos Cards, one at a time, Face-Up in front of all Players.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>Ignore if some miss out or if some have more than one [everyone should have a chance over the game].</li>
-</ul>
-</div>
-</li>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTE:</strong>
-<ul>
-<li>Remove the Unrestriction Stone and Deal 2 Ancient Stone Class Chaos Cards to both Players.</li>
-</ul>
-</div>
-</ol>
-<strong>FIELD DECK EXPANSION:</strong>
-<ol>
-<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
-<li>Take all Field Class Chaos Cards and form the Field Deck by Shuffling it.</li>
-<li>Flip the Top Card of the Field Deck over to form the Field Discards before starting Play.</li>
-</ol>
-<strong>ARCHITECT EXPANSION:</strong>
-<ol>
-<li>Take all Architect Class Chaos Cards and Shuffle them and Deal 1 face-down to each Player.</li>
-</ol>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        const headingEl = isHeading ? el : el.querySelector("h2, h3, h4, strong");
+        const rawTitle = headingEl?.textContent?.replace(/:\s*$/, "").trim() || id;
+        const bodyText = el.textContent || "";
 
-<!-- HOW TO PLAY -->
-<div id="karma-how-to-play">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">HOW TO PLAY</span></h4>
-<div class="rules-box">
-<ol>
-<li>The Player with the Lowest Valued Card goes first by Playing it to the Discards in the middle.
-<ul>
-<li>The Value of the Numbers from Highest to Lowest, naturally, is 9 to 0.</li>
-<li>The Value of the Colours from Highest to Lowest goes from:<br>
-<span style="color: #0000ff;">Dark Blue</span> &gt; <span style="color: #8cfffb;">Light Blue</span> &gt; <span style="color: #0ed145;">Dark Green</span> &gt; <span style="color: #aded8f;">Light Green</span> &gt; <span style="color: #fff200;">Yellow</span> &gt; <span style="color: #ff7f27;">Orange</span> &gt;<br>
-<span style="color: #84471a;">Dark Brown</span> &gt; <span style="color: #b97a56;">Light Brown</span> &gt; <span style="color: #ec1c24;">Red</span> &gt; <span style="color: #ffaec8;">Pink</span> &gt; <span style="color: #9d00ff;">Dark Purple</span> &gt; <span style="color: #b497ef;">Light Purple</span> &gt; <span style="color: #9e9e9e;">Grey</span>.</li>
-</ul>
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>Colours no longer have any impact on the game.</li>
-</ul>
-</div>
-</li>
-<li>Then, clockwise, each Player Plays:
-<ol type="a">
-<li>One or more numbered cards of the same value that is Equal to or Higher than the previous Card Played, and places it on the Discards.</li>
-<li>Or an Action Class Card:
-<ol type="i">
-<li><a href="#card:karma-reverse">Reverse</a>.</li>
-<li><a href="#card:karma-skip">Skip</a>.</li>
-<li><a href="#card:karma-draw-2">Draw +2</a>.</li>
-</ol>
-</li>
-<li>Or a Powerful Chaos Card [according to its Entry in the Definitions Rulebook].</li>
-<li>If a Player cannot Play an Equal or Higher Number Card, an Action Class Card or a Chaos Card, They must pick up the entire Discards [ending Their Turn].</li>
-</ol>
-</li>
-</ol>
-<div class="advanced-box">
-<strong>IMPORTANT NOTES:</strong>
-<ul>
-<li><strong>4-of-a-Kind:</strong> Playing 4 of the same valued Numbered Cards over one or more turns will become a 4-of-a-Kind which will “Burn the Discards”.
-<ul>
-<li><strong><span style="color: #3b82f6;">DEFINITION: BURN THE DISCARDS:</span></strong> Remove the entire Discards from the Game, creating the “Burn Deck”.</li>
-</ul>
-</li>
-<li>All Action Cards and most Chaos Cards will also “Reset the Discards” after Their Effects have been Finalised.
-<ul>
-<li><strong><span style="color: #3b82f6;">DEFINITION: RESET THE DISCARDS:</span></strong> The next Player may Play any Numbered Valued Card They wish, no matter how Low [or High…]. But do NOT Remove the Discards from the Game.</li>
-</ul>
-</li>
-<li>Some Chaos Cards also allow You to Burn the Discards.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>All Pure Chaos and Chaos Draw Cards further give You the CHOICE of either Burning or Resetting the Discards after Their other Effects have Finalised.</li>
-</ul>
-</div>
-</li>
-<li>All <a href="#glossary:draw">Draw</a> and <a href="#glossary:deal">Deal Effect</a> Cards cause You to take Cards from the Deck.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>If facing <a href="#glossary:draw">Draw</a> or Chaos Card Effects while on Your Face-Down Table Cards, You may Play one at random; in the hopes You Play a <a href="#glossary:counter">Counter Class Card</a> or even increasing the <a href="#glossary:stackable">Stack</a>. If Your Card’s Effects CANNOT be finalised, finalise the <a href="#glossary:draw">Draw</a> or Chaos Card Effect You were facing, then <a href="#glossary:draw">Draw</a> 2 Cards as a penalty, and finally, Pickup the entire Discards.</li>
-</ul>
-</div>
-</li>
-</ul>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        seenKeys.add(id);
+        items.push({
+          type: "section",
+          gameId: panelId,
+          key: id,
+          title: rawTitle,
+          subtitle: isCard ? `Card • ${gameName}` : `Rule • ${gameName}`,
+          searchText: `${rawTitle} ${gameName} ${bodyText}`.toLowerCase(),
+        });
+      });
+    });
 
-<!-- GOING OUT -->
-<div id="karma-going-out">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">GOING OUT</span></h4>
-<div class="rules-box">
-<ol>
-<li>Once a Player has cleared Their Hand Cards, They must now work on Their Face-Up Table Cards.
-<ol type="a">
-<li>If one of these is Playable You may do so normally.</li>
-<li>If none of Your Cards are Playable, Pick Up the entire Discards. Once You have cleared out Your Hand Cards again, continue with Your Face-Up Table Cards.</li>
-</ol>
-</li>
-<li>Once You have cleared out Your Face-Up Table Cards, You must now Play Your Face-Down Table Cards, Blindly!
-<ol type="a">
-<li>If Your Number Card is Higher than the previous Card [or a Chaos Card that CAN be finalised (NOT guaranteed) ], Play continues as normal.</li>
-<li>If Your Face-Down Number Card is not Higher [or a Chaos Card that CANNOT be Finalised], <a href="#glossary:draw">Draw</a> 2 Cards as a penalty, and finally, Pickup the entire Discards.</li>
-<li>Once You have cleared out Your Hand again, continue with Your Face-Down Table Cards.</li>
-</ol>
-</li>
-<li>Once You have Discarded all Your Hand, Face-Up and Face-Down Table Cards, You are Out of the Game, but CAN still be Targeted by Group Targeting Chaos Cards and the Fan Favourite: <a href="#card:karma-anti-fun">Anti-Fun</a>.</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+    return { items, games };
+  }
 
-<!-- FINISHING THE GAME -->
-<div id="karma-finishing-the-game">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">FINISHING THE GAME</span></h4>
-<div class="rules-box">
-<ol>
-<li>Play continues until only one Player has Cards remaining, who is declared the Loser!
-<ul>
-<li>Unless, of course, You are playing for Points, see <a href="#karma-scoring-winning">Scoring – Winning The Game</a>.</li>
-</ul>
-</li>
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>When You have successfully Played Your last Card [Table Card or otherwise], You are now waiting to see who loses [but while You wait, You are still Open to Attack from Group Targeting Cards].</li>
-<li>If the Deck runs out AND You are unable to Draw or Deal a Card from it ignore the remaining Cards You were supposed to Draw or Deal and continue Playing.</li>
-</ul>
-</div>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+  function initAllSearchBars() {
+    const { items: searchIndex, games } = buildSearchData();
 
-<!-- VICTORY CONDITIONS -->
-<div id="karma-victory-conditions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
-<div class="rules-box">
-<div id="karma-victory-conditions-01">
-<ol>
-<li>Possessing no cards at the end of Your turn.
-<ul>
-<li>You are out of the Game but again, CAN still be Targeted by Group Targeting Chaos Cards.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-victory-conditions-02">
-<ol start="2">
-<li>If the last card Played has a <a href="#glossary:draw">Draw</a> Effect, continue Play until someone is forced to <a href="#glossary:draw">Draw</a> cards.
-<ul>
-<li>Someone must <a href="#glossary:draw">Draw</a> from the last <a href="#glossary:draw">Draw</a> Effect Card.</li>
-<li>If You <a href="#glossary:play">Play</a> a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal</a> Effect Card as Your last Card and a Player/s Respond in Kind, and in doing so, brings the <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal</a> Effect back to You, with nothing to defend Yourself with You must bear the consequences of the <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal</a> Effect You initiated.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>There is also the possibility of the Drawer obtaining <a href="#card:karma-anti-fun">Anti-Fun</a> for example, that can still be used to negate You Going Out. It is also a possibility that while Drawing with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw</a> Effect Chaos Card could charge everyone, including you, Card/s that would also cancel You Going Out.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-victory-conditions-03">
-<ol start="3">
-<li>Special Victory Conditions.
-<ul>
-<li>Some Expansions have Special Victory Conditions that exceed the normal means of Winning. For example:
-<ul>
-<li>The Singularity Expansion allows You to collect all 3 Unification Class Chaos Cards.</li>
-<li>While the Crisis Expansion Crisis Class Chaos Cards allow for many different Special Victory Conditions.</li>
-<li>Finally, the Cataclysm Expansion allows You to collect all 6 Ancient Stone Class Chaos Cards.</li>
-</ul>
-</li>
-<li>In any of these situations, doing so automatically, and instantly, Wins You the game!</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-victory-conditions-04">
-<ol start="4">
-<li>The game ends Without a Clear Winner.
-<ol type="a">
-<li>The Doomsday Expansion Pack has the <a href="#card:karma-soloversal-destruction">Soloversal Destruction</a> Chaos Card that can cause Everyone to lose.</li>
-<li>In any situation without a clear Winner:
-<ul>
-<li>The Player with the least number of Cards Wins.<br>
-If Scoring, do so normally [but do not count your own Cards].</li>
-<li>If more than one Player has equal Cards to Win, They Draw.<br>
-If Scoring, count the other winning Player’s Cards as well [but not your own].</li>
-</ul>
-</li>
-</ol>
-</li>
-</ol>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+    document.querySelectorAll(".soloverse-search-wrapper").forEach((wrapper) => {
+      const input = wrapper.querySelector(".soloverse-search-input") as HTMLInputElement | null;
+      const filterSelect = wrapper.querySelector(".soloverse-game-filter") as HTMLSelectElement | null;
+      const clearBtn = wrapper.querySelector(".soloverse-search-clear") as HTMLButtonElement | null;
+      const resultsBox = wrapper.querySelector(".soloverse-search-results") as HTMLElement | null;
 
-<!-- TEAM GAMEPLAY -->
-<div id="karma-team-gameplay">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">TEAM GAMEPLAY</span></h4>
-<div class="rules-box">
-<p><strong>TEAM GAMEPLAY SETUP:</strong></p>
-<ul>
-<li>Divide the Players into Teams of 2 [i.e., 4 Players = 2 Teams of 2, 6 Players = 3 Teams of 2, etc.].</li>
-<li>Team Members sit directly opposite to each other, so that Turn Order alternates between Teams.</li>
-</ul>
-<p><strong>TEAM GAMEPLAY RULES:</strong></p>
-<ul>
-<li>All normal Rules apply, except as noted below.</li>
-<li>Teams combine Their Scores at the end of each Round.</li>
-<li>If You Play a Card with a Directional Effect, the Direction of Play applies to ALL Players, including Your Team-Mate.</li>
-<li>You may target Your Team-Mate with Card Effects if You wish [e.g., to help them get rid of Cards, or to trigger a Combo].</li>
-<li>Team-Mates may NOT show each other Their Hands or discuss specific Cards in Their Hands, unless a Card Effect allows it.</li>
-<li>General strategy talk [e.g., “I need help” or “I’m close to going out”] is allowed, as long as specific Cards are not named.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      if (!input || !filterSelect || !clearBtn || !resultsBox) return;
 
-<!-- TEAM TRADING -->
-<div id="karma-team-trading">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">TEAM TRADING</span></h4>
-<div class="rules-box">
-<ul>
-<li>Once per Turn, BEFORE You Play a Card, You may Trade 1 Card Face-Down with Your Team-Mate.</li>
-<li>Both Players select 1 Card from Their Hand and place it Face-Down in front of Them.</li>
-<li>Once both Players have selected a Card, they simultaneously pick up the Card traded to Them.</li>
-<li>You may NOT trade if either You or Your Team-Mate has only 1 Card remaining in Your Hand.</li>
-<li>You may NOT trade if You have already Played a Card on Your Turn.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      // Populate dynamic game options for this search bar instance
+      filterSelect.querySelectorAll('option[data-dynamic="true"]').forEach((opt) => opt.remove());
+      games.forEach((g) => {
+        const opt = document.createElement("option");
+        opt.value = g.id;
+        opt.textContent = g.name;
+        opt.setAttribute("data-dynamic", "true");
+        filterSelect.appendChild(opt);
+      });
 
-<!-- TEAM SPECIAL VICTORY CONDITIONS CHANGES -->
-<div id="karma-team-special-victory">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">TEAM SPECIAL VICTORY CONDITIONS CHANGES</span></h4>
-<div class="rules-box">
-<ul>
-<li>To win in Team Gameplay, BOTH Team-Mates must empty Their Hands and Table Cards.</li>
-<li>When the first Team-Mate empties Their Hand and Table Cards:
-<ol>
-<li>They are NOT out of the Game yet; instead, They remain in the Turn Order.</li>
-<li>On Their Turn, They Draw 1 Card from the Deck and immediately Play it if possible [or add it to Their Hand if it cannot be Played].</li>
-<li>If the Deck is empty, They simply Skip Their Turn until Their Team-Mate also goes out, or until a Card Effect gives Them Cards.</li>
-</ol>
-</li>
-<li>Special Victory Conditions still apply to the FINAL Card Played by the SECOND Team-Mate to go out.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      function runSearch() {
+        const query = input!.value.trim().toLowerCase();
+        const selectedGame = filterSelect!.value;
+        clearBtn!.style.display = query.length > 0 ? "block" : "none";
 
-<!-- SCORING - WINNING THE GAME -->
-<div id="karma-scoring-winning">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING - WINNING THE GAME</span></h4>
-<div class="rules-box">
-<ul>
-<li>As soon as one Player gets rid of all of Their Cards, that Player wins the Round and the remaining Players count up the Points of the Cards left in Their Hands and Table Cards.</li>
-<li>These Points are awarded to the Winner of the Round, according to the following table:</li>
-</ul>
-<div class="table-container">
-<table>
-<thead>
-<tr>
-<th>Card Type</th>
-<th>Points</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>All Number Cards [0-9]</td>
-<td>Face Value</td>
-</tr>
-<tr>
-<td><a href="#card:karma-draw-2">Draw +2</a></td>
-<td>20 Points</td>
-</tr>
-<tr>
-<td><a href="#card:karma-reverse">Reverse</a></td>
-<td>20 Points</td>
-</tr>
-<tr>
-<td><a href="#card:karma-skip">Skip</a></td>
-<td>20 Points</td>
-</tr>
-<tr>
-<td>Chaos Cards</td>
-<td>50 Points</td>
-</tr>
-<tr>
-<td><a href="#glossary:pure-chaos">Pure Chaos Cards</a></td>
-<td>50 Points</td>
-</tr>
-</tbody>
-</table>
-</div>
-<ul>
-<li>The first Player to reach 500 Points wins the Game!</li>
-</ul>
-<div class="note-box">
-<strong>ALTERNATIVE SCORING:</strong>
-<ul>
-<li>Instead of awarding Points to the Winner, each Player adds the Points remaining in Their own Hand and Table Cards to Their own running total.</li>
-<li>Once a Player reaches 500 Points, the Game ends and the Player with the LOWEST total Points is declared the Winner!</li>
-</ul>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        if (query.length < 2) {
+          resultsBox!.classList.add("hidden");
+          resultsBox!.innerHTML = "";
+          return;
+        }
 
-<!-- IMPORTANT NOTES -->
-<div id="karma-important-notes">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
-<div class="rules-box">
-<ul>
-<li><strong>Card Text Overrides Rules:</strong> Whenever the text on a Card contradicts the general Game Rules, the Card text takes precedence.</li>
-<li><strong>Stacking Effects:</strong> Unless stated otherwise on the Card or in its Definitions entry, similar Card Effects [such as <a href="#glossary:draw">Draw</a> Effects] may be stacked according to the Stacking Rules in the Definitions Rulebook.</li>
-<li><strong>Simultaneous Effects:</strong> If multiple Card Effects trigger at the exact same time, the Active Player decides the order in which They resolve, unless a Card states otherwise.</li>
-<li><strong>Empty Deck:</strong> Unless a specific rule states otherwise [such as <a href="#karma-victory-conditions">Victory Conditions</a>], if the Deck runs out of Cards during normal play, shuffle the Burn Deck [if permitted] or continue play without Drawing until a Card Effect replenishes the Deck.</li>
-<li><strong>Hand Limit:</strong> While the Deck still has Cards, You must always maintain at least 15 Cards in Your Hand by Drawing back up to 15 after Playing Cards. There is no maximum Hand Limit if Card Effects cause You to hold more than 15 Cards.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        const matches = searchIndex
+          .filter((item) => {
+            if (selectedGame === "glossary" && item.gameId !== "glossary") return false;
+            if (selectedGame !== "all" && selectedGame !== "glossary") {
+              if (item.gameId !== selectedGame && item.gameId !== "glossary") return false;
+            }
+            return item.searchText.includes(query);
+          })
+          .sort((a, b) => {
+            const aTitle = a.title.toLowerCase().includes(query) ? 0 : 1;
+            const bTitle = b.title.toLowerCase().includes(query) ? 0 : 1;
+            return aTitle - bTitle;
+          })
+          .slice(0, 15);
 
-<!-- TURN OVERVIEW -->
-<div id="karma-turn-overview-definitions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW</span></h4>
-<div class="rules-box">
-<ol>
-<li><strong>Start of Turn:</strong> Resolve any "Start of Turn" Trap, Field, or Ongoing Effects that apply to You.</li>
-<li><strong>Optional Team Trade:</strong> If playing <a href="#karma-team-gameplay">Team Gameplay</a>, You may perform 1 Face-Down <a href="#karma-team-trading">Team Trade</a> with Your Team-Mate before Playing any Cards.</li>
-<li><strong>Play Phase:</strong>
-<ul>
-<li>Play one or more matching Number Cards [Equal to or Higher than the top Discard], an Action Class Card, or a Chaos Card; <strong>OR</strong></li>
-<li>If You cannot Play [or choose not to], pick up the entire Discards and skip straight to the End of Turn.</li>
-</ul>
-</li>
-<li><strong>Resolve Effects:</strong> Finalise all Card Effects, Counters, Stacks, and Burns/Resets triggered by the Card(s) You Played.</li>
-<li><strong>Refill Hand:</strong> If You Played from Your Hand and the Deck still has Cards, Draw until You have at least 15 Cards in Hand.</li>
-<li><strong>End of Turn:</strong> Resolve any "End of Turn" Effects, then pass play to the next Player in the current <a href="#card:karma-direction-of-play">Direction Of Play</a>.</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        if (matches.length === 0) {
+          resultsBox!.innerHTML = `<div class="search-empty">No matching rules, cards, or glossary terms found.</div>`;
+        } else {
+          resultsBox!.innerHTML = matches
+            .map(
+              (m) => `
+              <button type="button" class="search-result-item" data-type="${m.type}" data-key="${m.key}" data-title="${m.title.replace(/"/g, "&quot;")}">
+                <span class="search-result-title">${m.title}</span>
+                <span class="search-result-badge ${m.type}">${m.subtitle}</span>
+              </button>
+            `
+            )
+            .join("");
+        }
 
-<!-- COMPATIBLE EXPANSIONS -->
-<div id="karma-compat-expansions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h4>
-<div class="rules-box">
-<ul>
-<li class="matrix-item-heading">
-<a href="/games/00-b-full-game-contents">See Here for Full Game Contents.</a>
-</li>
-<li>Core Game [176 Cards].
-<div class="image-container">
-<div class="image-caption">Core Game Icon.</div>
-<img src="/assets/images/expansion-icons/00-core-game.webp">
-</div>
-</li>
-<li>Core Extension [45 Cards].
-<div class="image-container">
-<div class="image-caption">Core Extension Icon.</div>
-<img src="/assets/images/expansion-icons/01-core-extension.webp">
-</div>
-</li>
-<li>Core Booster [31 Cards].
-<div class="image-container">
-<div class="image-caption">Core Booster Icon.</div>
-<img src="/assets/images/expansion-icons/17-core-booster.webp">
-</div>
-</li>
-<li>Apocalypse Expansion [18 Cards].
-<div class="image-container">
-<div class="image-caption">Apocalypse Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/02-apocalypse-expansion.webp">
-</div>
-</li>
-<li>Warzone Expansion [9 Cards].
-<div class="image-container">
-<div class="image-caption">Warzone Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/03-warzone-expansion.webp">
-</div>
-</li>
-<li>Devastation Expansion [12 Cards].
-<div class="image-container">
-<div class="image-caption">Devastation Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/04-devastation-expansion.webp">
-</div>
-</li>
-<li>Catastophe Expansion [4 Cards].
-<div class="image-container">
-<div class="image-caption">Catastrophe Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/05-catastrophe-expansion.webp">
-</div>
-</li>
-<li>Oblivion Expansion [5 Cards].
-<div class="image-container">
-<div class="image-caption">Oblivion Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/06-oblivion-expansion.webp">
-</div>
-</li>
-<li>Singularity Expansion [4 Cards].
-<div class="image-container">
-<div class="image-caption">Singularity Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/07-singularity-expansion.webp">
-</div>
-</li>
-<li>Crisis Expansion [12 Cards].
-<div class="image-container">
-<div class="image-caption">Crisis Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/08-crisis-expansion.webp">
-</div>
-</li>
-<li>Bio-Hazard Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Bio-Hazard Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.webp">
-</div>
-</li>
-<li>Patient Zero Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Patient Zero Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/10-patient-zero-expansion.webp">
-</div>
-</li>
-<li>Pandemic Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Pandemic Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/11-pandemic-expansion.webp">
-</div>
-</li>
-<li>Containment Expansion [17 Cards].
-<div class="image-container">
-<div class="image-caption">Containment Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/12-containment-expansion.webp">
-</div>
-</li>
-<li>Contingency I Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Contingency Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/13-contingency-i-expansion.webp">
-</div>
-</li>
-<li>All Colour Extensions [26 Cards per Colour Set].
-</li>
-<li>Contingency II Expansion [7 Cards].
-<div class="image-container">
-<div class="image-caption">Contingency II Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.webp">
-</div>
-</li>
-<li>Doomsday Expansion [10 Cards].
-<div class="image-container">
-<div class="image-caption">Doomsday Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/15-doomsday-expansion.webp">
-</div>
-</li>
-<li>Cataclysm Expansion [10 Cards].
-<div class="image-container">
-<div class="image-caption">Cataclysm Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/16-cataclysm-expansion.webp">
-</div>
-</li>
-<li>Field Deck Expansion [11 Cards].
-<div class="image-container">
-<div class="image-caption">Field Deck Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/18-field-deck-expansion.webp">
-</div>
-</li>
-<li>And, the Architect of the Soloverse Expansion [13 Cards].
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>These Cards are Borderless with Full-Colour "Galaxy" Backgrounds. They do not have an Expansion Icon, but They do say "THE ARCHITECT OF THE SOLOVERSE" on each Card.</li>
-</ul>
-</div>
-<div class="image-container">
-<div class="image-caption">One of the Architect of the Soloverse Cards.</div>
-<img src="/assets/images/cards/19-the-architects-source-code.webp">
-</div>
-</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        resultsBox!.classList.remove("hidden");
+      }
 
-<!-- GLOSSARY -->
-<div id="karma-glossary">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
-<div class="rules-box">
-<ul>
-<li><strong>Burn the Discards:</strong> Remove the entire Discards from the Game, placing them face-down into the Burn Deck.</li>
-<li><strong>Counter:</strong> A Card or Effect played out of turn to negate, redirect, or alter an incoming Card Effect.</li>
-<li><strong>Deal:</strong> Distribute Cards one at a time from the Deck to the specified Players.</li>
-<li><strong>Draw:</strong> Take the specified number of Cards from the top of the Deck into Your Hand.</li>
-<li><strong>Play:</strong> Place a valid Card from Your Hand [or Table Cards] onto the Discards to trigger its value or effect.</li>
-<li><strong>Reset the Discards:</strong> Leave the current Discards in place, but reset the required Number Value so the next Player may play any Numbered Card [0–9], Action Card, or Chaos Card.</li>
-<li><strong>Table Cards:</strong> The 6 Face-Down Cards and 6 Face-Up Cards dealt in front of each Player during Setup, played only after the Deck and Your Hand are empty.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      input.addEventListener("input", runSearch);
+      filterSelect.addEventListener("change", runSearch);
 
--------------------------------------------------------
+      clearBtn.addEventListener("click", () => {
+        input.value = "";
+        clearBtn.style.display = "none";
+        resultsBox.classList.add("hidden");
+        resultsBox.innerHTML = "";
+        input.focus();
+      });
 
-<div class="meta-tag">👥 Ages 7+, 3-10 Players • v14.0.0</div>
+      resultsBox.addEventListener("click", (e) => {
+        const target = e.target as HTMLElement;
+        const btn = target.closest(".search-result-item") as HTMLButtonElement | null;
+        if (!btn) return;
 
-<!-- INDEX JUMP MATRIX A-Z -->
-<nav class="matrix-toc-box" aria-label="Rulebook Table of Contents Matrix">
-<nav class="matrix-toc-box" aria-label="Platform Navigation">
-<a href="/" class="hub-link-button">📂 Return to Rulebook Hub</a>
-</nav>
+        const type = btn.getAttribute("data-type");
+        const key = btn.getAttribute("data-key");
+        const title = btn.getAttribute("data-title") || "";
+        if (!type || !key) return;
 
-<div id="karma-game-rules-contents"></div>
-<div class="matrix-toc-box">
-<h2 class="matrix-toc-title">📋 <span style="color: #3b82f6;">RULEBOOK CONTENTS:</span></h2>
-<ul class="matrix-toc-sub-grid">
-<li class="matrix-item-heading">
-<a href="#karma-object" class="matrix-link">OBJECT</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-setup" class="matrix-link">SETUP</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-expansion-setup" class="matrix-link">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-how-to-play" class="matrix-link">HOW TO PLAY</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-victory-conditions" class="matrix-link">VICTORY CONDITIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-scoring" class="matrix-link">SCORING</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-scoring-winning" class="matrix-link">SCORING - WINNING THE GAME</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-important-notes" class="matrix-link">IMPORTANT NOTES</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-turn-overview-definitions" class="matrix-link">TURN OVERVIEW</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-compat-expansions" class="matrix-link">COMPATIBLE EXPANSIONS</a>
-</li>
-<li class="matrix-item-heading">
-<a href="#karma-glossary" class="matrix-link">GLOSSARY</a>
-</li>
-</ul>
-</nav>
+        const tempLink = document.createElement("a");
+        tempLink.href = type === "glossary" ? `#glossary:${key}` : `#card:${key}`;
+        tempLink.textContent = title;
+        tempLink.style.display = "none";
+        document.body.appendChild(tempLink);
+        tempLink.click();
+        tempLink.remove();
 
-<!-- OBJECT -->
-<div id="karma-object">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">OBJECT</span></h4>
-<div class="rules-box">
-<ul>
-<li>This game follows the Crazy 8’s style of “Card Shedding” play.</li>
-<li>Therefore: Be the first Player to get rid of all your Cards.</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+        resultsBox.classList.add("hidden");
+      });
 
-<!-- SETUP -->
-<div id="karma-setup">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">SETUP</span></h4>
-<div class="rules-box">
-<ol>
-<li>As a group choose whether to use the Core Game Extension and any Optional Expansion or Coloured Extension Packs.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>If you have added any optional Expansions, check if they have any Additional Setup Rules.</li>
-</ul>
-</div>
-</li>
-<li>Choose who <a href="#glossary:deal">Deals</a> first [alternate the Dealer clockwise after each game].</li>
-<li>As a group, help Shuffle the Deck, then the Dealer <a href="#glossary:deal">Deals</a> Each Player 7 Cards face-down [watch out for the face-up Trap Class Chaos Cards – return them randomly to the Deck before continuing to <a href="#glossary:deal">Deal</a>].</li>
-<li>Place the remainder of the Cards face-down as a Deck.</li>
-<li>Place the <a href="#card:karma-direction-of-play">Direction of Play [Blue Side Up]</a> and the <a href="#card:karma-play-to-the-side-of-the-discards">Play to the Side of the Discards</a> Setup Cards face-up on either side of the Discards, where everyone can see them [Remember to Flip the <a href="#card:karma-direction-of-play">Direction of Play</a> Setup Card it every time a Reverse Effect Activates].</li>
-<li>If using the Core Extension, place "Recycle" Setup Card face-up next to the Deck and Discards, where all Players can reach it.</li>
-<li>Flip the top Card of the Deck over to begin the Discards:
-<ol type="a">
-<li>If any Action Class Cards are turned over at this stage, follow their rules.</li>
-<li>If any Chaos Card is turned over [including if a Trap Class Chaos Card is revealed in doing so], return it randomly to the Deck and Flip another Card.</li>
-</ol>
-</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
+      document.addEventListener("click", (e) => {
+        const target = e.target as HTMLElement;
+        if (!wrapper.contains(target)) {
+          resultsBox.classList.add("hidden");
+        }
+      });
+    });
+  }
 
-<div class="image-container">
-<img 
-src="/assets/images/layouts/hand-shedder-setup.webp" 
-alt="Soloverse Deck-Builder Game Setup Grid Diagram" 
-loading="lazy"
-/>
-<div class="image-caption">Game Layout.</div>
-</div>
-
-<!-- EXPANSION SETUP -->
-<div id="karma-expansion-setup">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
-<div class="rules-box">
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>For a Full List of Compatible Expansions, see <a href="#karma-compat-expansions">Compatible Expansions</a>.</li>
-<li>The following list shows any Compatible Expansions that require additional Setup beyond simply adding to the Deck before initial Shuffling and <a href="#glossary:deal">Dealing</a>.</li>
-</ul>
-</div>
-<ol>
-<strong>OBIVION EXPANSION:</strong>
-<ol>
-<li>Choose whether or not to include the <a href="#card:karma-royal-knights-call-to-arms">Royal Knights - A Call to Arms</a> Revealing Trap Class Chaos Card.</li>
-</ol>
-<strong>SINGULARITY EXPANSION:</strong>
-<ol>
-<li>Choose whether or not to include the <a href="#card:karma-call-of-the-soloverse">Call of the Soloverse</a> Revealing Trap Class Chaos Card.
-<div class="tip-box">
-<strong>TIP NOTES:</strong>
-<ul>
-<li>Shuffle these 3 Cards into the Deck separately to each other to avoid Drawing more than 1 of them in succession.</li>
-</ul>
-</div>
-</li>
-</ol>
-<strong>BIO-HAZARD EXPANSION:</strong>
-<ol>
-<li>Remove both <a href="#card:karma-poison">Poison</a> Trap Class Chaos Cards from the Core Game, as they have been re-released with a new design in this Expansion Pack.</li>
-</ol>
-<strong>COLOURED EXTENSIONS:</strong>
-<ol>
-<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add them to the Deck before initial Shuffling and Dealing.
-<div class="note-box">
-<strong>TIP:</strong>
-<ul>
-<li>Keep to any 6-8 Colours for a normal game. Add additional Colours if playing with a larger number of Players or if an extended game time is desired.</li>
-</ul>
-</div>
-</li>
-</ol>
-<strong>CONTINGENCY I & II EXPANSIONS:</strong>
-<ol>
-<li>As a Group, decide Which Base Colours and/or Colour Extensions You will use and add the corresponding Trap Class Chaos Cards for those Colours from the Contingency I & II Expansions to the Deck before initial Shuffling and Dealing.</li>
-</ol>
-<strong>CATACLYSM EXPANSION:</strong>
-<ol>
-<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
-<li>Shuffle the Cataclysm Side Deck and Deal all 6 Ancient Stone Class Chaos Cards, one at a time, Face-Up in front of all Players.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>Ignore if some miss out or if some have more than one [everyone should have a chance over the game].</li>
-</ul>
-</div>
-</li>
-<div class="two-player-note-box">
-<strong>2 PLAYER GAME NOTE:</strong>
-<ul>
-<li>Remove the Unrestriction Stone and Deal 2 Ancient Stone Class Chaos Cards to both Players.</li>
-</ul>
-</div>
-</ol>
-<strong>FIELD DECK EXPANSION:</strong>
-<ol>
-<li>Add all Trap Class Chaos Cards to the Deck before initial Shuffling and Dealing.</li>
-<li>Take all Field Class Chaos Cards and form the Field Deck by Shuffling it.</li>
-<li>Flip the Top Card of the Field Deck over to form the Field Discards before starting Play.</li>
-</ol>
-<strong>ARCHITECT EXPANSION:</strong>
-<ol>
-<li>Take all Architect Class Chaos Cards and Shuffle them and Deal 1 face-down to each Player.</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- HOW TO PLAY -->
-<div id="karma-how-to-play">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">HOW TO PLAY</span></h4>
-<div class="rules-box">
-<ol>
-<li>Play starts clockwise from the Dealer.</li>
-<li>On your Turn, you must play a minimum of 1 Card from your Hand by matching it to the Card on top of Discards either by Colour or Symbol, or by playing a Chaos Card [if able].
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>Chaos Cards can affect how many Cards you can play on your Turn.</li>
-</ul>
-</div>
-</li>
-<li>If you don’t have a playable Card, as outlined above, you must <a href="#glossary:draw">Draw</a> a Card from the Deck.
-<div class="note-box" id="pick-up-put-down">
-<strong>PICK-UP/PUT-DOWN RULE:</strong>
-<ul>
-<li>If the Card you picked up is a playable Coloured Card, feel free to play it now. Otherwise, play moves on to the next person.</li>
-</ul>
-</div>
-<div class="restriction-box">
-<strong>PICK-UP/PUT-DOWN RESTRICTION:</strong>
-<ul>
-<li>Chaos Cards cannot be played via the Pick-Up/Put-Down Rule [Some exceptions apply].</li>
-</ul>
-</div>
-</li>
-<li>You may also choose not to play a playable Card from your Hand [such as keeping a Chaos Card up your sleeve for later]. If so, you must <a href="#glossary:draw">Draw</a> a Card from the Deck. The Pick-Up/Put-Down Rule applies here as well; however, you may not play any other Card from your Hand after <a href="#glossary:draw">Drawing</a>.</li>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- VICTORY CONDITIONS -->
-<div id="karma-victory-conditions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
-<div class="rules-box">
-<div id="victory-conditions-01">
-<ol>
-<li>While placing your second last Card, choose whether to indicate that you have one Card left to the group or not by stating “Solo!”
-<ul>
-<li>While it is common courtesy to announce your last Card, I am not forcing a Rule to do so. Therefore, you are encouraged to use the tactic of hiding this information.</li>
-<li>However, if you do not and another Player notices before the next Player plays or DRAWS a Card, they can still call you out on it by saying “Solo!”. If they do, you must <a href="#glossary:draw">Draw</a> 2 Cards.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="victory-conditions-02">
-<ol start="2">
-<li>Possessing no Cards at the end of your Turn.
-<ul>
-<li>If at the end of your Turn you still have no Cards, the game ends and you win!</li>
-<li>Points can be scored if desired [see: <a href="#karma-scoring">Scoring</a>], and play can restart if desired.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="victory-conditions-03">
-<ol start="3">
-<li>If the last Card played in a round has a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a>, continue play until someone is forced to <a href="#glossary:draw">Draw</a> Cards.
-<ul>
-<li>Someone must <a href="#glossary:draw">Draw</a> from the last <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> Card. Until that happens, You Going Out is not guaranteed...</li>
-<li>If you play a <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> Card as your last Card and a Player/s <a href="#glossary:respond-in-kind">Respond in Kind</a>, and in doing so, brings the <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> back to you, with nothing to defend yourself with you must bear the consequences of the <a href="#glossary:draw">Draw</a> or <a href="#glossary:deal">Deal Effect</a> you initiated, cancelling You Going Out.
-<div class="note-box">
-<strong>NOTE:</strong>
-<ul>
-<li>There is also the possibility of the Drawer obtaining <a href="#card:karma-anti-fun">Anti-Fun</a> for example, that can still be used to negate You Going Out. It is also a possibility that while <a href="#glossary:draw">Drawing</a> with certain Expansions that a Group Targeting <a href="#glossary:draw">Draw Effect</a> Chaos Card could charge everyone, including you, Card/s that would also cancel You Going Out.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="victory-conditions-04">
-<ol start="4">
-<li>The game ends Without a Clear Winner.
-<ol type="a">
-<li>In any situation without a clear Winner:
-<ul>
-<li>The Player with the least number of Cards Wins.</li>
-<li>If more than one Player has equal Cards to Win, They Draw.</li>
-</ul>
-</li>
-</ol>
-</li>
-</ol>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- SCORING -->
-<div id="karma-scoring">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING</span></h4>
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>If you feel up to it, mix things up by tracking your progress by accumulating your score as rounds progress.</li>
-</ul>
-</div>
-<div class="rules-box">
-<ul>
-<li>The first Player to get rid of all their Cards in a round receives points for all Cards left in their opponent’s Hands as follows:
-
-<div style="overflow-x: auto; margin: 15px 0; border: 1px solid var(--text-divider); border-radius: 8px;">
-<table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem;">
-<thead>
-<tr style="background: var(--bg-main-box); border-bottom: 2px solid var(--text-divider);">
-<th style="padding: 12px; font-weight: 700; color: var(--text-primary);">Card Type</th>
-<th style="padding: 12px; font-weight: 700; color: var(--text-primary);">Point Value</th>
-</tr>
-</thead>
-<tbody>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Number [0-9]</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">10 Points</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Action Class Cards</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">20 Points</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Standard Chaos Cards &amp; Chaos Draw +4’s</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">50 Points</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Core Game &amp; Core Game Extension Chaos Cards</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">100 Points</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Expansion Chaos Cards</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">150 Points</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--text-divider);">
-<td style="padding: 10px 12px; color: var(--text-secondary);">Singularity Expansion Chaos Cards</td>
-<td style="padding: 10px 12px; font-weight: 700; color: var(--color-link);">200 Points</td>
-</tr>
-</tbody>
-</table>
-</div>
-</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-
-<!-- SCORING: WINNING THE GAME -->
-<div id="karma-scoring-winning">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING - WINNING THE GAME</span></h4>
-<div class="rules-box">
-<div class="note-box">
-<strong>NOTE:</strong> The number of Chaos Cards will speed up Points collection.
-</div>
-<div class="rules-box">
-<ul>
-<li><strong>OPTION 1: Standard Game:</strong>
-<ul>
-<li>The winner is the first Player to reach 3,000 points.</li>
-<li>The more Players you have the longer the game takes, but the more points you’ll earn for winning. So, keeping a set Score Target allows for faster “Scoring Wins” the more Players you have, speeding up total play time.</li>
-</ul>
-</li>
-</ul>
-</div>
-<div class="rules-box">
-<ul>
-<li><strong>OPTION 2: Extended Game:</strong>
-<ul>
-<li>The winner is the first Player to reach 3,000-7,000 points depending on the number of Players.</li>
-<li>Starting at 3,000 for 3 Players, increase the Victory Points required by 500 for every additional player [e.g.: 4 Players will be 3,500, 5 Players will be 4,000, 6 Players will be 4,500, etc... but keep a Maximum of 7,000 even if playing with more than the recommended maximum of 10 Players].</li>
-<li>
-The more Players you have the longer the game takes, but the more points you’ll earn for winning. However, for a serious game, increasing the Score Target allows for incrementally slower “Scoring Wins” the more Players you have, extending total play time.</li>
-</ul>
-</li>
-</ul>
-</div>
-<div class="rules-box">
-<ul>
-<li><strong>OPTION 3: Last Player Standing:</strong>
-<ul>
-<li>There is no winner for Rounds. As play continues and Players Go Out, they are permanently exited from the game [as opposed to Remove from Game Effects of Expansion Chaos Cards (e.g. : Assassin from the Doomsday Expansion) ] until the last Player is left.</li>
-<li>A Point is given for every Player left in the game when you go out.</li>
-<li>The Last Player Standing has Points deducted based on the Number of other Players in the Game.<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-</li>Players cannot obtain a Negative Score.</li>
-</ul>
-</div>
-</li>
-<li>Play continues until a Player Scores the Required Total [the recommendation is 3 x the Number of Players in the game].</li>
-</ul>
-</li>
-</ul>
-</div>
-<div class="rules-box">
-<ul>
-<li><strong>TOURNAMENT:</strong>
-<ul>
-<li>The first Player to reach one of the above Point requirements earns 1 Credit. Rounds progress until one Player earns a total of 3 Credits [for the truly devoted, you could always agree to a larger figure ahead of playing].</li>
-</ul>
-</li>
-</ul>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- IMPORTANT NOTES SECTION -->
-<div id="karma-important-notes">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
-<div class="rules-box">
-<div id="karma-important-notes-01">
-<ol>
-<li><strong>Never Re-Shuffle the Discards into the Deck as this has the potential for the game to not end.</strong>
-<ul>
-<li>If the Deck runs out of Drawable Cards, the Game Ends and everyone loses! [e.g.: (01-A) Soloverse (Crazy 8's) (Game Rulebook): Victory Conditions: Rule 5].
-<div class="tip-box">
-<strong>TIP:</strong>
-<ul>
-<li>“The <a href="#card:karma-recycle">Recycle</a> Setup Card from the Core Extension can give you options here.”</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-<div id="karma-important-notes-02">
-<li><strong>There is a difference between <a href="#glossary:deal">Deal Effects</a> and <a href="#glossary:draw">Draw Effects</a>:</strong>
-<ul>
-<li>All <a href="#glossary:deal">Deal Effects</a> [including the initial <a href="#glossary:deal">Deal</a>] ignore all Trap Effects [return them to the Deck if Revealed].</li>
-<li>All <a href="#glossary:draw">Draw Effects</a> follow Trap Effects.</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-03">
-<li><strong>In some cases, Card Effects can Override and/or Delay others.</strong>
-<ul>
-<li>When this happens, the last Card Always takes Priority.
-<div class="example-box">
-<strong>EXAMPLES:</strong>
-<ul>
-<li>If the <a href="#card:karma-stun">Stun</a> Chaos Card is in play and <a href="#card:karma-vaccine">Vaccine</a> is played, the <a href="#card:karma-stun">Stun</a> Chaos Card cannot Deactivate [and Stun its target’s Turn] until <a href="#card:karma-vaccine">Vaccine</a> has finished.</li>
-<li>If the <a href="#card:karma-vaccine">Vaccine</a> Chaos Card is in play and its User <a href="#glossary:miss-their-turn">Misses Thier Next Turn</a>, the <a href="#card:karma-vaccine">Vaccine</a> Chaos Card cannot Deactivate [allowing Chaos Cards to be played/activated again] due to its User not having a <a href="#glossary:playable-turn">Playable Turn</a> that round.</li>
-</ul>
-</div>
-</li>
-</ul>
-</div>
-<div id="karma-important-notes-04">
-<li><strong>Playable Turn Notes:</strong>
-<ul>
-<li>A <a href="#glossary:playable-turn">Playable Turn</a> describes a Turn that the Player can freely choose for themselves what Card to play.</li>
-<li>A <a href="#glossary:playable-turn">Playable Turn</a> does not describe a Turn where a Player is facing Card Effects.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>Such as having their Turn Skipped or needing to <a href="#glossary:respond-in-kind">Respond in Kind</a> to <a href="#glossary:stackable">Stacked</a> <a href="#glossary:draw">Draw Effects</a>.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-05">
-<li><strong>Turn Order x Discard Timing:</strong>
-<ul>
-<li>It is important to follow the Turn Order when such events like Group Discarding occurs.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>Playing the <a href="#card:karma-discard-chaos-cards">Discard Chaos Cards</a> Chaos Card when you only have Chaos Cards left and you expect to win. Technically, in most cases, the User is last to Discard. Meaning, another Player could Discard their Chaos Cards and beat you to the Win.
-<div class="tip-box">
-<strong>TIP:</strong>
-<ul>
-<li>“Unless someone else who hasn’t had to Discard yet still has an <a href="#card:karma-anti-fun">Anti-Fun</a> Chaos Card.”</li>
-</ul>
-</div>
-</li>
-<li>Chaos Cards that force all Players to Group Discard 1 more Cards. Observing the Turn Order grants the last Player [in most cases the User] the advantage to choose the Card that continues play.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-06">
-<li><strong>Trap Class Chaos Card Notes:</strong>
-<ul>
-<li>All Trap Class Chaos Cards are Dual-Sided and therefore appear face-up in the Deck when Shuffled.</li>
-<li>When revealed, remove it from the Deck temporarily and follow its Effects.</li>
-<li>All are Reshuffled back into the Deck after all Effects have been resolved.</li>
-<li>If any are revealed while <a href="#glossary:deal">Dealing</a> [including during the initial Flip to form the Discards], return them randomly to the Deck.</li>
-<li>Some have Instant Effects that must be Finalised before continuing [e.g.: <a href="#card:karma-mercy">Mercy</a>] and therefore prevent additional Trap Class Chaos Cards from being Activated.</li>
-<li>All Trap Class Chaos Cards cannot be <a href="#glossary:counter">Countered</a>, unless specified [including Trap Class Chaos Cards from Expansions].</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-07">
-<li><strong>Multiple Trap Class Chaos Card Activations:</strong>
-<ul>
-<li>If multiple Trap Class Chaos Cards are triggered during <a href="#glossary:draw">Drawing</a>, place the latest Trap Class Chaos Card on top of the previous and complete its Effects first.</li>
-<li>Place each Trap Class Chaos Card in a separate “used pile” as their Effects are Finalised before returning to the previous Trap Class Chaos Card.</li>
-<li>Then Shuffle all Trap Class Chaos Cards back into the Deck once all Effects have been Finalised.</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-08">
-<li><strong>Some Cards have Secondary Effect Icons:</strong>
-<ul>
-<li>Their details will list these Effects First, in Order of Priority and Second, in the Order they Happen.
-<div class="example-box">
-<strong>EXAMPLES:</strong>
-<ul>
-<li>In the case of the <a href="#card:karma-chaos-draw-4">Chaos Draw +4</a> Chaos Card, the <a href="#glossary:draw">Draw +4 Effect</a> is the Primary Effect, while the Reverse Effect happens first.</li>
-<li>After the Direction of Play Reverses, the previous Player must deal with the Primary <a href="#glossary:draw">Draw Effect</a> by <a href="#glossary:draw">Drawing</a> or <a href="#glossary:respond-in-kind">Responding in Kind</a>.</li>
-<li>However, once the Primary <a href="#glossary:draw">Draw Effect</a> has been resolved, the next Player can act upon the Secondary Reverse Effect.</li>
-<li>Even if the <a href="#card:karma-chaos-draw-4">Chaos Draw +4</a> was called Blue, the next Player can play any <a href="#card:karma-reverse">Coloured Reverse</a>.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</div>
-<div id="karma-important-notes-09">
-<li><strong>Counter Class Chaos Card Levels:</strong>
-<ul>
-<li>Each Counter Class Chaos Card will have its own Level [e.g.: Lv1, Lv3, etc]. </li>
-<li>With some exceptions, any Counter Class Chaos Card can be <a href="#glossary:counter">Countered</a> back at you, IF the Responding Counter Class Chaos Card is the Same Level or Higher.
-<div class="example-box">
-<strong>EXAMPLES:</strong>
-<ul>
-<li>Compare <a href="#card:karma-nou">NOU</a> [a Lv2 Counter Class Chaos Card from the Core Game] and <a href="#card:karma-not-me">NOT ME</a> [a Lv3 Counter Class Chaos Card from the Core Extension].</li>
-<li><a href="#card:karma-not-me">NOT ME</a> [Lv3] can Counter Itself &amp; <a href="#card:karma-nou">NOU</a> [Lv2].</li>
-<li>Whereas <a href="#card:karma-nou">NOU</a> [Lv2] can Counter Itself but cannot Counter <a href="#card:karma-not-me">NOT ME</a> [Lv3].</li>
-</ul>
-</div>
-<div class="advanced-box">
-<strong>IMPORTANT:</strong>
-<ul>
-<li>Keep in mind that there are Specifically <a href="#glossary:counter">Countered</a> situations that contradict this Important Note.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li><a href="#card:karma-anti-fun">Anti-Fun</a> [a Level 1 Counter Class Chaos Card from the Core Game]. Despite all other Counter Class Chaos Cards having a higher Level, only <a href="#card:karma-nou">NOU</a> can Counter <a href="#card:karma-anti-fun">Anti-Fun</a> if played as your last Card.</li>
-</ul>
-</div>
-</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</div>
-</ol>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- TURN OVERVIEW DEFINITIONS SECTION -->
-<div id="karma-turn-overview-definitions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
-<div class="rules-box">
-<div class="tip-box">
-[“These Turn Overview Definitions will almost never be needed, but in instances where disputes arise, they will come in Handy”].
-</div>
-<div class="rules-box">
-<h3 class="rulebook-subheading">OPENING PHASE:</h3>
-<strong>Definition:</strong>
-<ul>
-<li>After the previous Player’s End Phase, but before your Turn actually starts.</li>
-</ul>
-<strong>Required For:</strong>
-<ol>
-<li>Carry Over Effects:
-<ul>
-<li>Some Card Effects Carry Over between Player's Turns and Activate during the Opening Phase of the next Player’s Turn [“As in you face them before your Turn actually starts”].
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li><a href="#card:karma-draw-2">Coloured Draw +2</a> &amp; <a href="#card:karma-chaos-draw-4">Chaos Draw +4</a> from the Core Game.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-<li>Activate Before Starting Your Turn:
-<ul>
-<li>Certain Chaos Cards activate in the Opening Phase if they state: Activate before you start a <a href="#glossary:playable-turn">Playable Turn</a>. Your turn’s Main Phase only starts after such Chaos Cards’ Effects are activated.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>A lot of Expansion Chaos Cards use this Effect such as the Royal Knight Class <a href="#card:karma-jacks-knight">Jack's Knight</a> from the Oblivion Expansion. It changes the rules for your Main Phase, allowing 3 playable Cards to be played instead of just 1.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</div>
-<div class="rules-box">
-<h3 class="rulebook-subheading">MAIN PHASE:</h3>
-<strong>Definition:</strong>
-<ul>
-<li>Basically, your actual Turn; the Card or Cards you play.</li>
-</ul>
-</div>
-<div class="rules-box">
-<h3 class="rulebook-subheading">END PHASE:</h3>
-<strong>Definition:</strong>
-<ul>
-<li>The last step in your Turn; it sits between your Main Phase and the next Player’s Opening Phase.</li>
-</ul>
-<strong>Required For:</strong>
-<ol>
-<li>Effect Finalisation: The last step in your Turn after playing a Card.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>After activating a Chaos Card, you will usually need to Choose a Colour to Continue, and this designates the start of your End Phase.</li>
-</ul>
-</div>
-</li>
-<li>Victory Conditions: Victory Conditions are checked during this Phase.</li>
-<li>Chaos Card Activation: “Most Cards do not use this, but one does come to mind.”
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li>That example is the Counter Class Chaos Card: <a href="#card:karma-anti-fun">Anti-Fun</a>, from the Core Game. It is technically during your End Phase, in response to your Victory Condition of No Cards Left, that any Opponent can use it to force you to <a href="#glossary:deal">Deal</a> 5 extra Cards to yourself. At this point, your Victory Condition checks for No Cards Left, finds Cards and cancels itself, completing your Turn’s End Phase.</li>
-</ul>
-</div>
-</li>
-<li>Carry Over Effects: Many Effects are forwarded onto the next Player’s Opening Phase [see: Opening Phase above].</li>
-</li>Such Carry Over Effects cause the Next Player to not have a <a href="#glossary:playable-turn">Playable Turn</a>
-</ol>
-</div>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
-</div>
-</div>
-</div>
-
-<!-- COMPATIBLE EXPANSIONS -->
-<div id="karma-compat-expansions">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h4>
-<div class="rules-box">
-<ul>
-<li class="matrix-item-heading">
-<a href="/games/00-b-full-game-contents">See Here for Full Game Contents.</a>
-</li>
-<li>Core Game [176 Cards].
-<div class="image-container">
-<div class="image-caption">Core Game Icon.</div>
-<img src="/assets/images/expansion-icons/00-core-game.webp">
-</div>
-</li>
-<li>Core Extension [45 Cards].
-<div class="image-container">
-<div class="image-caption">Core Extension Icon.</div>
-<img src="/assets/images/expansion-icons/01-core-extension.webp">
-</div>
-</li>
-<li>Core Booster [31 Cards].
-<div class="image-container">
-<div class="image-caption">Core Booster Icon.</div>
-<img src="/assets/images/expansion-icons/17-core-booster.webp">
-</div>
-</li>
-<li>Apocalypse Expansion [18 Cards].
-<div class="image-container">
-<div class="image-caption">Apocalypse Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/02-apocalypse-expansion.webp">
-</div>
-</li>
-<li>Warzone Expansion [9 Cards].
-<div class="image-container">
-<div class="image-caption">Warzone Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/03-warzone-expansion.webp">
-</div>
-</li>
-<li>Devastation Expansion [12 Cards].
-<div class="image-container">
-<div class="image-caption">Devastation Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/04-devastation-expansion.webp">
-</div>
-</li>
-<li>Catastophe Expansion [4 Cards].
-<div class="image-container">
-<div class="image-caption">Catastrophe Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/05-catastrophe-expansion.webp">
-</div>
-</li>
-<li>Oblivion Expansion [5 Cards].
-<div class="image-container">
-<div class="image-caption">Oblivion Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/06-oblivion-expansion.webp">
-</div>
-</li>
-<li>Singularity Expansion [4 Cards].
-<div class="image-container">
-<div class="image-caption">Singularity Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/07-singularity-expansion.webp">
-</div>
-</li>
-<li>Crisis Expansion [12 Cards].
-<div class="image-container">
-<div class="image-caption">Crisis Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/08-crisis-expansion.webp">
-</div>
-</li>
-<li>Bio-Hazard Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Bio-Hazard Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/09-bio-hazard-expansion.webp">
-</div>
-</li>
-<li>Patient Zero Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Patient Zero Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/10-patient-zero-expansion.webp">
-</div>
-</li>
-<li>Pandemic Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Pandemic Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/11-pandemic-expansion.webp">
-</div>
-</li>
-<li>Containment Expansion [17 Cards].
-<div class="image-container">
-<div class="image-caption">Containment Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/12-containment-expansion.webp">
-</div>
-</li>
-<li>Contingency I Expansion [6 Cards].
-<div class="image-container">
-<div class="image-caption">Contingency Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/13-contingency-i-expansion.webp">
-</div>
-</li>
-<li>All Colour Extensions [26 Cards per Colour Set].
-</li>
-<li>Contingency II Expansion [7 Cards].
-<div class="image-container">
-<div class="image-caption">Contingency II Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/14-contingency-ii-expansion.webp">
-</div>
-</li>
-<li>Doomsday Expansion [10 Cards].
-<div class="image-container">
-<div class="image-caption">Doomsday Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/15-doomsday-expansion.webp">
-</div>
-</li>
-<li>Cataclysm Expansion [10 Cards].
-<div class="image-container">
-<div class="image-caption">Cataclysm Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/16-cataclysm-expansion.webp">
-</div>
-</li>
-<li>Field Deck Expansion [11 Cards].
-<div class="image-container">
-<div class="image-caption">Field Deck Expansion Icon.</div>
-<img src="/assets/images/expansion-icons/18-field-deck-expansion.webp">
-</div>
-</li>
-<li>And, the Architect of the Soloverse Expansion [13 Cards].
-<div class="note-box">
-<strong>NOTES:</strong>
-<ul>
-<li>These Cards are Borderless with Full-Colour "Galaxy" Backgrounds. They do not have an Expansion Icon, but They do say "THE ARCHITECT OF THE SOLOVERSE" on each Card.</li>
-</ul>
-</div>
-<div class="image-container">
-<div class="image-caption">One of the Architect of the Soloverse Cards.</div>
-<img src="/assets/images/cards/19-the-architects-source-code.webp">
-</div>
-</li>
-</ul>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents</a>
-</div>
-</div>
-</div>
-</div>
-
-<!-- GLOSSARY NOTES SECTION -->
-<div id="karma-glossary">
-<div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
-<div class="rules-box">
-<div id="karma-glossary-draw">
-<ol start="1">
-<li>DRAW:
-<ul>
-<li>Take Cards from the Deck, while following Trap Effects.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-deal">
-<ol start="2">
-<li>DEAL:
-<ul>
-<li>Take Cards from the Deck, while ignoring all Trap Effects.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-playable-turn">
-<ol start="3">
-<li>PLAYABLE TURN:
-<ul>
-<li>Start Your Turn while NOT facing Card Effects, allowing You to chose any Card You want to Play.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-miss-their-turn">
-<ol start="4">
-<li><strong>MISS THEIR TURN:</strong>
-<ul>
-<li>A Card Effect that prevents You from Playing that Turn.</li>
-<li>Generally additional Effects like Draw Effects are added, but not always.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-targeted">
-<ol start="5">
-<li><strong>TARGETED:</strong>
-<ul>
-<li>A Card Effect that affects another Player or Card Effect.</li>
-<li>Targeting Types:
-<ul>
-<li>Self Targeting: Only You are affected.</li>
-<li>Next Targeting: The Next Player in Play Order.</li>
-<li>Group Targeting: Everyone in the Game.</li>
-<li>Specific Targeting: A Specific Player of Your Choice.</li>
-</ul>
-</li>
-<li>Unique Targeting Types:
-<ul>
-<li>Victory Targeting: This is what <a href="#card:karma-anti-fun">Anti-Fun</a> uses to stop someone from Winning.</li>
-<li>Unknown Targeting: Multiple Targeting Types available.</li>
-<li>Assassin Targeting: Only Targets the Effects of the Assassin Chaos Card.</li>
-<li>Restriction Targeting: Targets the Restrictions of Chaos Cards.</li>
-<li>Conceptual Targeting: Targets the Rules of the Game.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-stackable">
-<ol start="6">
-<li><strong>STACKABLE:</strong>
-<ul>
-<li>A Card that can be Played to continue and build the Effect onto another Player.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-respond-in-kind">
-<ol start="7">
-<li>RESPOND IN KIND:
-<ul>
-<li>The action of placing a Playable Card that allows You to STACK an Effect onto another Player or COUNTER that Effect back at the previous Player.</li>
-<li>Responding in Kind is NOT considered a Playable Turn.</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-glossary-counter">
-<ol start="8">
-<li><strong>COUNTER:</strong>
-<ul>
-<li>A Card Effect that generally throws a COUNTERABLE Effect back at the Player that Targeted You.</li>
-<li>Some COUNTER Effects prevent certain Game Conditions or Trap Effects.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li><a href="#card:karma-anti-fun">Anti-Fun</a> allows You to cancel a Player's Win.</li>
-<li><a href="#card:karma-cure">Cure</a> allows You to cancel a Trap Class Chaos Card from any of the: Bio-Hazard, Patient Zero or Pandemic Expansions and remove it from the Game.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</ol>
-</div>
-<div id="karma-reveal">
-<ol start="9">
-<li><strong>REVEAL:</strong>
-<ul>
-<li>Show a Card from Your Hand, generally to Activate a Counter Effect.
-<div class="example-box">
-<strong>EXAMPLE:</strong>
-<ul>
-<li><a href="#card:karma-nou">Nou</a> allows You to Reveal it to exclude Yourself from a Group Targeting Effect.</li>
-</ul>
-</div>
-</li>
-</ul>
-</li>
-</ol>
-</div>
-<div class="return-link-wrapper">
-<a href="#karma-game-rules-contents" class="return-link">🔝 Return to Rulebook Contents List</a>
-</div>
-</div>
-</div>
+  initAllSearchBars();
+  document.addEventListener("astro:page-load", initAllSearchBars);
+</script>

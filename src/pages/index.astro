@@ -4,6 +4,7 @@ import '../styles/global.css';
 import { getCollection, render } from 'astro:content';
 import GlossaryModal from '../components/GlossaryModal.astro';
 import RulebookSearch from '../components/RulebookSearch.astro';
+import { Smartphone, Download, BookOpen } from 'lucide-astro';
 
 // 1. Pull your markdown collection files natively
 const allGameFiles = await getCollection('games');
@@ -275,6 +276,10 @@ const finalizedGames = renderedGames.map((game) => {
     <title>Soloverse Rulebook Hub</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#0f1015" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 
     <!-- Pure, native PWA registration. No custom code download hooks to break on mobile webviews -->
     <script is:inline>
@@ -321,11 +326,11 @@ const finalizedGames = renderedGames.map((game) => {
 
     <div class="offline-sync-wrapper" style="display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 15px auto 25px auto;">
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-            <button id="manual-install-btn" class="theme-btn" style="border-color: #10b981; background: #16171e;">
-                📲 Install App
+            <button id="manual-install-btn" class="theme-btn" style="border-color: #10b981; background: #16171e; display: inline-flex; align-items: center; gap: 8px;">
+                <Smartphone size={17} /> Install App
             </button>
-            <button id="download-offline-btn" class="theme-btn" style="border-color: #3b82f6; background: #16171e;">
-                📥 Download All Offline Assets
+            <button id="download-offline-btn" class="theme-btn" style="border-color: #3b82f6; background: #16171e; display: inline-flex; align-items: center; gap: 8px;">
+                <Download size={17} /> Download All Offline Assets
             </button>
         </div>
         <span id="offline-sync-status" style="font-size: 0.82rem; color: #a4a6b5; min-height: 1.2em; text-align: center;"></span>
@@ -395,8 +400,9 @@ const finalizedGames = renderedGames.map((game) => {
                     </div>
                     
                     <div class="box-contents">
-                        <p style="margin: 0; padding: 10px; color: #ced4da; font-size: 0.9rem;">
-                            👉 Tap to open the live Rulebook and Card Database interface.
+                        <p style="margin: 0; padding: 10px; color: #ced4da; font-size: 0.9rem; display: flex; align-items: center; gap: 8px;">
+                            <BookOpen size={16} style="color: #60a5fa; flex-shrink: 0;" />
+                            <span>Tap to open the live Rulebook and Card Database interface.</span>
                         </p>
                     </div>
                 </button>

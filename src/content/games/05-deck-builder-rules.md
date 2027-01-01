@@ -53,7 +53,7 @@ type: "rules"
 <!-- OBJECT -->
 <div id="deck-builder-object">
 <div class="rules-box">
-<h4>OBJECT</h4>
+<h2>OBJECT</h2>
 <div class="rules-box">
 <ul>
 <li>This new Rulebook allows you to convert your Soloverse Game into a Deck-Builder Style Game.</li>
@@ -85,7 +85,7 @@ type: "rules"
 <!-- SETUP -->
 <div id="deck-builder-setup">
 <div class="rules-box">
-<h4>SETUP</h4>
+<h2>SETUP</h2>
 <div class="rules-box">
 <ol>
 <li>To begin with, Decide on the Victory Condition, either:
@@ -195,7 +195,7 @@ loading="lazy"
 <!-- EXPANSION SETUP -->
 <div id="deck-builder-expansion-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -234,7 +234,7 @@ loading="lazy"
 <!-- HOW TO PLAY -->
 <div id="deck-builder-how-to-play">
 <div class="rules-box">
-<h4>HOW TO PLAY</h4>
+<h2>HOW TO PLAY</h2>
 <div class="rules-box">
 <ol>
 <li>On Your Turn, play Cards from your Hand in front of you. Once this is done, you cannot put it back in your Hand.
@@ -315,7 +315,7 @@ loading="lazy"
 <!-- HOW TO PLAY: LEVEL UP -->
 <div id="deck-builder-levelling-up">
 <div class="rules-box">
-<h4>HOW TO PLAY: LEVELLING UP</h4>
+<h2>HOW TO PLAY: LEVELLING UP</h2>
 <div class="rules-box">
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -398,7 +398,7 @@ loading="lazy"
 <!-- VICTORY CONDITIONS -->
 <div id="deck-builder-victory-conditions">
 <div class="rules-box">
-<h4>VICTORY CONDITIONS</h4>
+<h2>VICTORY CONDITIONS</h2>
 <div class="rules-box">
 <div id="deck-builder-victory-conditions-rule-1">
 <ol start="1">
@@ -447,7 +447,7 @@ loading="lazy"
 <!-- IMPORTANT NOTES SECTION -->
 <div id="deck-builder-important-notes">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
+<h2><span style="color: #3b82f6;">IMPORTANT NOTES</span></h2>
 <div class="rules-box">
 <div id="deck-builder-important-notes-01">
 <ol>
@@ -570,7 +570,7 @@ loading="lazy"
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="deck-builder-turn-overview-definitions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
+<h2><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h2>
 <div class="rules-box">
 <div class="tip-box">
 [“These Turn Overview Definitions will almost never be needed, but in instances where disputes arise, they will come in Handy”].
@@ -633,7 +633,7 @@ loading="lazy"
 <!-- COMPATIBLE EXPANSIONS -->
 <div id="deck-builder-compat-expansions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <ul>
 <li class="matrix-item-heading">
@@ -734,7 +734,7 @@ loading="lazy"
 <!-- GLOSSARY NOTES SECTION -->
 <div id="deck-builder-glossary">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
+<h2><span style="color: #3b82f6;">GLOSSARY</span></h2>
 <div class="rules-box">
 <div id="deck-builder-glossary-draw">
 <ol start="1">

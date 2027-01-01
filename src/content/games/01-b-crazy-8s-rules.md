@@ -55,7 +55,7 @@ type: "rules"
 <!-- OBJECT -->
 <div id="crazy-8s-object">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">OBJECT</span></h4>
+<h2><span style="color: #3b82f6;">OBJECT</span></h2>
 <div class="rules-box">
 <ul>
 <li>This game follows the Crazy 8’s style of “Card Shedding” play.</li>
@@ -71,7 +71,7 @@ type: "rules"
 <!-- SETUP -->
 <div id="crazy-8s-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SETUP</span></h4>
+<h2><span style="color: #3b82f6;">SETUP</span></h2>
 <div class="rules-box">
 <ol>
 <li>As a group choose whether to use the Core Game Extension and any Optional Expansion or Coloured Extension Packs.
@@ -113,7 +113,7 @@ loading="lazy"
 <!-- EXPANSION SETUP -->
 <div id="crazy-8s-expansion-setup">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">ADDITIONAL SETUP FOR COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <div class="note-box">
 <strong>NOTES:</strong>
@@ -195,7 +195,7 @@ loading="lazy"
 <!-- HOW TO PLAY -->
 <div id="crazy-8s-how-to-play">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">HOW TO PLAY</span></h4>
+<h2><span style="color: #3b82f6;">HOW TO PLAY</span></h2>
 <div class="rules-box">
 <ol>
 <li>Play starts clockwise from the Dealer.</li>
@@ -233,7 +233,7 @@ loading="lazy"
 <!-- VICTORY CONDITIONS -->
 <div id="crazy-8s-victory-conditions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h4>
+<h2><span style="color: #3b82f6;">VICTORY CONDITIONS</span></h2>
 <div class="rules-box">
 <div id="crazy-8s-victory-conditions-01">
 <ol>
@@ -300,7 +300,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- SCORING -->
 <div id="crazy-8s-scoring">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING</span></h4>
+<h2><span style="color: #3b82f6;">SCORING</span></h2>
 <div class="note-box">
 <strong>NOTES:</strong>
 <ul>
@@ -360,7 +360,7 @@ If Scoring, count the other winning Player’s Cards as well [but not your own].
 <!-- SCORING: WINNING THE GAME -->
 <div id="crazy-8s-scoring-winning">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">SCORING - WINNING THE GAME</span></h4>
+<h2><span style="color: #3b82f6;">SCORING - WINNING THE GAME</span></h2>
 <div class="rules-box">
 <div class="note-box">
 <strong>NOTE:</strong> The number of Chaos Cards will speed up Points collection.
@@ -424,7 +424,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <!-- IMPORTANT NOTES SECTION -->
 <div id="crazy-8s-important-notes">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">IMPORTANT NOTES</span></h4>
+<h2><span style="color: #3b82f6;">IMPORTANT NOTES</span></h2>
 <div class="rules-box">
 <div id="crazy-8s-important-notes-01">
 <ol>
@@ -578,7 +578,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <!-- TURN OVERVIEW DEFINITIONS SECTION -->
 <div id="crazy-8s-turn-overview-definitions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h4>
+<h2><span style="color: #3b82f6;">TURN OVERVIEW DEFINITIONS</span></h2>
 <div class="rules-box">
 <div class="tip-box">
 [“These Turn Overview Definitions will almost never be needed, but in instances where disputes arise, they will come in Handy”].
@@ -662,7 +662,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <!-- COMPATIBLE EXPANSIONS -->
 <div id="crazy-8s-compat-expansions">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h4>
+<h2><span style="color: #3b82f6;">COMPATIBLE EXPANSIONS</span></h2>
 <div class="rules-box">
 <ul>
 <li class="matrix-item-heading">
@@ -807,7 +807,7 @@ The more Players you have the longer the game takes, but the more points you’l
 <!-- GLOSSARY NOTES SECTION -->
 <div id="crazy-8s-glossary">
 <div class="rules-box">
-<h4><span style="color: #3b82f6;">GLOSSARY</span></h4>
+<h2><span style="color: #3b82f6;">GLOSSARY</span></h2>
 <div class="rules-box">
 <div id="crazy-8s-glossary-draw">
 <ol start="1">
